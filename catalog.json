@@ -92,7 +92,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-11-28T20:25:16+00:00",
+ "generated_at": "2026-11-28T22:17:21+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -719,56 +719,56 @@
   }
  ],
  "store_latest": {
-  "tag_name": "v4.7.1",
-  "name": "Aether Launcher 4.7.1",
-  "body": "## Aether Launcher 4.7.1 – Pro-Codes & Ruhe bei der Wunschliste ⭐\n\n- **Pro-Codes einlösen:** Unter Einstellungen → ⭐ Pro kannst du einen Pro-Code eingeben. Jeder Code funktioniert nur ein einziges Mal und schaltet Pro dauerhaft für dein Konto frei – in allen Aether-Apps ohne Zeitlimit (Aether Focus, Aether Rig, …).\n- **Codes erstellen (Team):** Owner und Co-Owner erstellen im Team-Tab neue Codes, kopieren sie mit einem Klick und sehen, welcher Code schon eingelöst wurde. Unbenutzte Codes lassen sich sperren.\n- **Wunschlisten-Meldung nur noch einmal:** „Jetzt verfügbar“ kam bisher bei jedem Start erneut. Jetzt meldet der Launcher jede App von deiner Wunschliste genau einmal – und gar nicht, wenn sie schon installiert ist.\n\n**Downloads**\n- 🪟 Windows: `Aether-Launcher-Setup.exe`\n- 🍎 Mac mit Apple-Chip (ab macOS 11): `Aether-Launcher-mac-arm64.dmg`\n- 🍎 Mac mit Intel (ab macOS 10.15): `Aether-Launcher-mac-intel.dmg`\n",
-  "html_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/tag/v4.7.1",
-  "published_at": "2026-11-28T15:16:36Z",
-  "created_at": "2026-11-28T03:41:18Z",
+  "tag_name": "v4.8.0",
+  "name": "Aether Launcher 4.8.0",
+  "body": "## Aether Launcher 4.8.0 – Energiesparmodus 🔋\n\n- **Energiesparmodus:** Wenn du den Launcher 5 Minuten nicht benutzt (oder er versteckt im Hintergrund läuft), hält er Live-Hintergrund und Animationen an und fragt nur noch selten nach Einladungen, Benachrichtigungen und Updates. Das spart Strom, Akku und Rechenleistung – gerade während du spielst. Bei der nächsten Mausbewegung ist sofort alles wieder da, Verpasstes wird nachgeladen.\n- Downloads, Installationen und laufende Beta-Spiele werden nie gebremst.\n- Abschaltbar unter Einstellungen → Darstellung → Energiesparen.\n- Auch im Normalbetrieb sparsamer: Der Katalog wird alle 30 statt alle 10 Sekunden auf Neuigkeiten geprüft.\n- Intern auf den neuen Kontonamen **AetherSoftwareInc** umgestellt.\n\n**Downloads**\n- 🪟 Windows: `Aether-Launcher-Setup.exe`\n- 🍎 Mac mit Apple-Chip (ab macOS 11): `Aether-Launcher-mac-arm64.dmg`\n- 🍎 Mac mit Intel (ab macOS 10.15): `Aether-Launcher-mac-intel.dmg`\n",
+  "html_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/tag/v4.8.0",
+  "published_at": "2026-11-28T22:17:08Z",
+  "created_at": "2026-11-28T20:25:16Z",
   "prerelease": false,
   "draft": false,
   "assets": [
    {
     "name": "Aether-Launcher-mac-arm64.dmg",
     "size": 20718753,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.7.1/Aether-Launcher-mac-arm64.dmg",
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.8.0/Aether-Launcher-mac-arm64.dmg",
     "digest": "sha256:59f55950ed363bc441b05aaec7df9e40d5986ee155a0b3969359cb3117a8eb0f",
-    "download_count": 1
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-arm64.zip",
-    "size": 18978952,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.7.1/Aether-Launcher-mac-arm64.zip",
-    "digest": "sha256:a5213130bf6aab1e3d367d01be966fc02bb78539720b881ebc92514afe24b900",
-    "download_count": 2
+    "size": 18985206,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.8.0/Aether-Launcher-mac-arm64.zip",
+    "digest": "sha256:617804941e84ad53638dd02d2ba6e5c79eb4d9df5b2e89c31f5d552f7c2dd8ab",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-intel.dmg",
     "size": 22649261,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.7.1/Aether-Launcher-mac-intel.dmg",
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.8.0/Aether-Launcher-mac-intel.dmg",
     "digest": "sha256:8b1bbdcfbdbe3352b84053a7ce6ba1e26c2dc79effb7d4d445cdb3413ae45df1",
-    "download_count": 1
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-intel.zip",
-    "size": 19934822,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.7.1/Aether-Launcher-mac-intel.zip",
-    "digest": "sha256:5eb9ca3303727b8cf0e9e8c59d2ed64dfb556398219d37f048ca8c8ac27ac5f8",
-    "download_count": 1
+    "size": 19941477,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.8.0/Aether-Launcher-mac-intel.zip",
+    "digest": "sha256:2738f35e6291e892ec5636b8d2a583b9d187a25421b03903ce59f917fc68a7aa",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-Setup.exe",
-    "size": 18132883,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.7.1/Aether-Launcher-Setup.exe",
-    "digest": "sha256:b74acedd0c4f0539d4d6959eed58e7af13bb91027631336d24e566eed0fdf6fc",
-    "download_count": 2
+    "size": 18140022,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.8.0/Aether-Launcher-Setup.exe",
+    "digest": "sha256:a2c5730abdfdc519518863e88ca949248dbc40ec37f45e49ae9a2baeb889342e",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher.exe",
-    "size": 21635935,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.7.1/Aether-Launcher.exe",
-    "digest": "sha256:0f9a424de50cdc44c8d94fb282f57957e61d9db1494aaaa52f2bf4624b338355",
-    "download_count": 1
+    "size": 21641382,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.8.0/Aether-Launcher.exe",
+    "digest": "sha256:263a421e958946591e78da09d4e32f405a8ea6115a16482de56b2d741e4f4c77",
+    "download_count": 0
    }
   ]
  }
