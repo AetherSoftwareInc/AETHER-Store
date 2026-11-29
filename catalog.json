@@ -92,7 +92,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-11-29T17:50:03+00:00",
+ "generated_at": "2026-11-29T18:06:38+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -804,56 +804,42 @@
   }
  ],
  "store_latest": {
-  "tag_name": "v4.8.0",
-  "name": "Aether Launcher 4.8.0",
-  "body": "## Aether Launcher 4.8.0 – Energiesparmodus 🔋\n\n- **Energiesparmodus:** Wenn du den Launcher 5 Minuten nicht benutzt (oder er versteckt im Hintergrund läuft), hält er Live-Hintergrund und Animationen an und fragt nur noch selten nach Einladungen, Benachrichtigungen und Updates. Das spart Strom, Akku und Rechenleistung – gerade während du spielst. Bei der nächsten Mausbewegung ist sofort alles wieder da, Verpasstes wird nachgeladen.\n- Downloads, Installationen und laufende Beta-Spiele werden nie gebremst.\n- Abschaltbar unter Einstellungen → Darstellung → Energiesparen.\n- Auch im Normalbetrieb sparsamer: Der Katalog wird alle 30 statt alle 10 Sekunden auf Neuigkeiten geprüft.\n- Intern auf den neuen Kontonamen **AetherSoftwareInc** umgestellt.\n\n**Downloads**\n- 🪟 Windows: `Aether-Launcher-Setup.exe`\n- 🍎 Mac mit Apple-Chip (ab macOS 11): `Aether-Launcher-mac-arm64.dmg`\n- 🍎 Mac mit Intel (ab macOS 10.15): `Aether-Launcher-mac-intel.dmg`\n",
-  "html_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/tag/v4.8.0",
-  "published_at": "2026-11-28T22:17:08Z",
-  "created_at": "2026-11-28T20:25:16Z",
+  "tag_name": "v5.2.0",
+  "name": "Aether Launcher 5.2.0",
+  "body": "## Aether Launcher 5.2.0 – Neu gebaut, neues Design, neue Funktionen 🚀\n\n- **Unter der Haube neu (5.0):** Die Oberfläche wurde komplett neu geordnet – schneller, stabiler und Grundlage für alles Weitere.\n- **Neues Design (5.1):** Einheitlicher Look, neue Entdecken-Seite und überarbeitete Darstellung.\n- **Spiele-Bibliothek:** Optional erkennt der Launcher deine Steam-, Epic- und Xbox-Spiele und startet sie direkt.\n- **Erfolge & Level:** Abzeichen sammeln und im Profil aufsteigen.\n- **Freundes-Chat:** Private Nachrichten an Freunde – mit Sperren-Funktion.\n- **Absturzberichte:** Stürzt eine App ab, kannst du einen Bericht schicken – erst nach Vorschau und deiner Zustimmung.\n- **Updates im Leerlauf:** Apps können sich automatisch aktualisieren, nie während ein Spiel läuft.\n- **Nutzungszahlen (freiwillig, anonym):** Hilft uns zu sehen, welche Bereiche genutzt werden – abschaltbar.\n\n**Downloads**\n- 🪟 Windows: `Aether-Launcher-Setup.exe`\n- 🍎 Mac: Version 5.2 folgt – bis dahin bleibt der Mac auf 4.8 (DMGs unten).\n",
+  "html_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/tag/v5.2.0",
+  "published_at": "2026-11-29T18:06:23Z",
+  "created_at": "2026-11-29T17:50:03Z",
   "prerelease": false,
   "draft": false,
   "assets": [
    {
     "name": "Aether-Launcher-mac-arm64.dmg",
     "size": 20718753,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.8.0/Aether-Launcher-mac-arm64.dmg",
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v5.2.0/Aether-Launcher-mac-arm64.dmg",
     "digest": "sha256:59f55950ed363bc441b05aaec7df9e40d5986ee155a0b3969359cb3117a8eb0f",
     "download_count": 0
    },
    {
-    "name": "Aether-Launcher-mac-arm64.zip",
-    "size": 18985206,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.8.0/Aether-Launcher-mac-arm64.zip",
-    "digest": "sha256:617804941e84ad53638dd02d2ba6e5c79eb4d9df5b2e89c31f5d552f7c2dd8ab",
-    "download_count": 1
-   },
-   {
     "name": "Aether-Launcher-mac-intel.dmg",
     "size": 22649261,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.8.0/Aether-Launcher-mac-intel.dmg",
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v5.2.0/Aether-Launcher-mac-intel.dmg",
     "digest": "sha256:8b1bbdcfbdbe3352b84053a7ce6ba1e26c2dc79effb7d4d445cdb3413ae45df1",
     "download_count": 0
    },
    {
-    "name": "Aether-Launcher-mac-intel.zip",
-    "size": 19941477,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.8.0/Aether-Launcher-mac-intel.zip",
-    "digest": "sha256:2738f35e6291e892ec5636b8d2a583b9d187a25421b03903ce59f917fc68a7aa",
-    "download_count": 1
-   },
-   {
     "name": "Aether-Launcher-Setup.exe",
-    "size": 18140022,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.8.0/Aether-Launcher-Setup.exe",
-    "digest": "sha256:a2c5730abdfdc519518863e88ca949248dbc40ec37f45e49ae9a2baeb889342e",
-    "download_count": 3
+    "size": 18260182,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v5.2.0/Aether-Launcher-Setup.exe",
+    "digest": "sha256:b34a5d81b4fbd1d9c50b07f3c1f60deec76f94ccdacdf72d58c909a8b1a607e5",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher.exe",
-    "size": 21641382,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v4.8.0/Aether-Launcher.exe",
-    "digest": "sha256:263a421e958946591e78da09d4e32f405a8ea6115a16482de56b2d741e4f4c77",
-    "download_count": 1
+    "size": 21785635,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v5.2.0/Aether-Launcher.exe",
+    "digest": "sha256:eed2ac03fce4d64ac04976732553d3b9857fc08e18d7e68992bcf7194e22b6a2",
+    "download_count": 0
    }
   ]
  }
