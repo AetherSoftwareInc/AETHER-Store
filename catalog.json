@@ -92,9 +92,22 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-11-29T23:22:56+00:00",
+ "generated_at": "2026-12-01T06:13:51+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
+  {
+   "name": "AETHER-Content",
+   "full_name": "AetherSoftwareInc/AETHER-Content",
+   "description": "Optionale Inhaltspakete für den Aether Launcher",
+   "html_url": "https://github.com/AetherSoftwareInc/AETHER-Content",
+   "homepage": null,
+   "language": null,
+   "topics": [],
+   "stargazers_count": 0,
+   "pushed_at": "2026-11-30T21:34:16Z",
+   "releases": [],
+   "screenshots": []
+  },
   {
    "name": "AETHER-Replay",
    "full_name": "AetherSoftwareInc/AETHER-Replay",
