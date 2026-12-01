@@ -1330,5 +1330,339 @@
     "download_count": 0
    }
   ]
- }
+ },
+ "apps": [
+  {
+   "id": "aether-replay",
+   "name": "AETHER Replay",
+   "tab": "aether",
+   "beschreibung": "Aether Replay – Gaming-Clips mit einem Tastendruck: Rückblick-Aufnahme, Editor, 9:16 für TikTok/Shorts/Reels, Discord unter 10 MB.",
+   "version": "1.2.0",
+   "download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.2.0/AETHER-Replay.exe",
+   "sha256": "ae748536ae219cb01de3a70bb67b14f414ce1e111407147959544aebf665a080",
+   "groesse_mb": 25.5,
+   "asset_name": "AETHER-Replay.exe",
+   "mac_assets": {},
+   "changelog": "## Aether Replay 1.2.0\n\nWindows ist zuerst verfügbar. Die Mac-Pakete folgen nach den Mac-Tests.\n\n- Neuer Editor mit Audiowellenform, Markern, Rückgängig/Wiederholen und gespeicherten Entwürfen.\n- Mehrclip-Montage in 16:9 und 9:16 sowie Highlight-Studio für gespeicherte Clips und Marker.\n- Automatische Clips und Aufnahmemarker für englische Fortschrittsmeldungen im lokalen Log der Minecraft Java Edition. Einrichtung unter Einstellungen.\n- Windows-Fensteraufnahme mit Vorschau. Beim Schließen oder Minimieren des Fensters pausiert die Aufnahme.\n- Separate Facecam-Datei im Editor, SRT-Import, Untertitelsuche und MP4-Untertitel. Lokale Transkription benötigt whisper-cli und ein Modell.\n- Hotkeys für 15-, 30- und 90-Sekunden-Clips, Wiederherstellung unterbrochener Langaufnahmen, Export-Größenlimits und Mikrofon-Rauschunterdrückung.",
+   "published_at": "2026-11-28T23:56:04Z",
+   "tag": "v1.2.0",
+   "repo": "AetherSoftwareInc/AETHER-Replay",
+   "repo_url": "https://github.com/AetherSoftwareInc/AETHER-Replay",
+   "release_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/tag/v1.2.0",
+   "homepage": "",
+   "language": "",
+   "topics": [
+    "aether",
+    "clips",
+    "gaming",
+    "replay",
+    "screen-recorder",
+    "windows"
+   ],
+   "stars": 0,
+   "downloads": 3,
+   "icon_emoji": "📦",
+   "shots": [
+    {
+     "name": "01-aufnahme.png",
+     "sha": "4985fb260df47ab74f663165bc70dc018290ea0a",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/01-aufnahme.png"
+    },
+    {
+     "name": "02-galerie.png",
+     "sha": "be736491c89a7e96cd96c583b12b3103c72fc5b3",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/02-galerie.png"
+    },
+    {
+     "name": "03-editor.png",
+     "sha": "b244dcfb029e813b94a34c2fa4d1d7a5dd6e91b8",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/03-editor.png"
+    },
+    {
+     "name": "04-exporte.png",
+     "sha": "10af55c55d811845957d4896f5fe8f51f42587c1",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/04-exporte.png"
+    },
+    {
+     "name": "05-erfolge.png",
+     "sha": "3e04a7c6b0949746af17c81ba19a7b0d784eb0ca",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/05-erfolge.png"
+    },
+    {
+     "name": "preview.gif",
+     "sha": "c086eed6eda62ee457933bd25eb98bf4b82ce8cc",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/preview.gif"
+    }
+   ],
+   "beta_only": false,
+   "prerelease": false,
+   "auto": true
+  },
+  {
+   "id": "aether-rig",
+   "name": "AETHER Rig",
+   "tab": "aether",
+   "beschreibung": "AETHER Rig – Gaming-PC-Cockpit von Aether Software: Hardware, Treiber, Spiele, Boost, Aufräumen",
+   "version": "1.1.1",
+   "download_url": "https://github.com/AetherSoftwareInc/AETHER-Rig/releases/download/v1.1.1/AETHER-Rig.exe",
+   "sha256": "ac5f1ebfad1a3e56ede32c1f523700b9b9da3378e70e265ec6148108a63f93d2",
+   "groesse_mb": 23.3,
+   "asset_name": "AETHER-Rig.exe",
+   "mac_assets": {
+    "arm64": {
+     "name": "Aether-Rig-mac-arm64.zip",
+     "url": "https://github.com/AetherSoftwareInc/AETHER-Rig/releases/download/v1.1.1/Aether-Rig-mac-arm64.zip",
+     "sha256": "edb0ae5374bba49a100f656f87f36f01c30904561c5c75a19b2e6ebdb8707a27",
+     "size_mb": 17.5
+    },
+    "intel": {
+     "name": "Aether-Rig-mac-intel.zip",
+     "url": "https://github.com/AetherSoftwareInc/AETHER-Rig/releases/download/v1.1.1/Aether-Rig-mac-intel.zip",
+     "sha256": "b00d12fd1b5c146908ee7084602b8fb54b1915850fe03e1ed7ad2fb57f0c0cbc",
+     "size_mb": 18.4
+    }
+   },
+   "changelog": "## AETHER Rig 1.1.1\n\n## AETHER Rig 1.1.1 – Energiesparmodus\n\n- **Neu: Energiesparmodus.** Nach 5 Minuten ohne Nutzung oder bei minimiertem Fenster hält Rig Animationen an und misst nur noch alle 15 Sekunden (statt jede Sekunde). Teure Sensor-Abfragen laufen dann nur alle 30 Sekunden. Sobald du die Maus bewegst, ist alles sofort wieder normal.\n- Overlay und Fadenkreuz laufen weiter, solange sie eingeschaltet sind.\n- Abschaltbar unter Einstellungen → Darstellung → Energiesparmodus.\n- Im Leerlauf mit minimiertem Fenster braucht Rig jetzt etwa ein Drittel der Rechenzeit wie vorher.\n\nFür Windows (AETHER-Rig.exe) und Mac (Apple Silicon ab macOS 11, Intel ab macOS 10.15).",
+   "published_at": "2026-11-28T22:29:28Z",
+   "tag": "v1.1.1",
+   "repo": "AetherSoftwareInc/AETHER-Rig",
+   "repo_url": "https://github.com/AetherSoftwareInc/AETHER-Rig",
+   "release_url": "https://github.com/AetherSoftwareInc/AETHER-Rig/releases/tag/v1.1.1",
+   "homepage": "",
+   "language": "",
+   "topics": [
+    "aether",
+    "gaming",
+    "pc",
+    "system",
+    "windows"
+   ],
+   "stars": 0,
+   "downloads": 3,
+   "icon_emoji": "📦",
+   "shots": [
+    {
+     "name": "1-mein-pc.png",
+     "sha": "41cae25282c653e037c6ff75f5ae783d13f7ef18",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Rig/main/screenshots/1-mein-pc.png"
+    },
+    {
+     "name": "2-bibliothek.png",
+     "sha": "4754c2a73091732d273534dbc2608f397dd9cbcb",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Rig/main/screenshots/2-bibliothek.png"
+    },
+    {
+     "name": "3-laeuft-das-bei-mir.png",
+     "sha": "18ee43fa9d704e1a38cd3d1a1b63e1d582988a0b",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Rig/main/screenshots/3-laeuft-das-bei-mir.png"
+    },
+    {
+     "name": "4-boost.png",
+     "sha": "64ea69547111617b1cdfd39d9740fe2db8f6d0d4",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Rig/main/screenshots/4-boost.png"
+    },
+    {
+     "name": "5-aufraeumen.png",
+     "sha": "b8e64dac8c4a25ca9b8182dc4dfa63cc67a909e1",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Rig/main/screenshots/5-aufraeumen.png"
+    },
+    {
+     "name": "preview.gif",
+     "sha": "9484e93b37967843c37a1584edba1a97d2685a4e",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Rig/main/screenshots/preview.gif"
+    }
+   ],
+   "beta_only": false,
+   "prerelease": false,
+   "auto": true
+  },
+  {
+   "id": "aether-focus",
+   "name": "AETHER Focus",
+   "tab": "aether",
+   "beschreibung": "AETHER Focus – Auto-Drive für Rennspiele mit Navi-Route (Forza Horizon 5), von Aether Software",
+   "version": "1.1.0",
+   "download_url": "https://github.com/AetherSoftwareInc/AETHER-Focus/releases/download/v1.1.0/AETHER-Focus.exe",
+   "sha256": "6e2e9c7e43333faa76449240b215b126962bc36036f8bdc36abb6352a4c65e76",
+   "groesse_mb": 31.9,
+   "asset_name": "AETHER-Focus.exe",
+   "mac_assets": {
+    "arm64": {
+     "name": "Aether-Focus-mac-arm64.zip",
+     "url": "https://github.com/AetherSoftwareInc/AETHER-Focus/releases/download/v1.1.0/Aether-Focus-mac-arm64.zip",
+     "sha256": "1ee8a9bac0d07090c8ca3cbfd2eac547e0dc089495aa53b9f97a112a01034a96",
+     "size_mb": 27.2
+    },
+    "intel": {
+     "name": "Aether-Focus-mac-intel.zip",
+     "url": "https://github.com/AetherSoftwareInc/AETHER-Focus/releases/download/v1.1.0/Aether-Focus-mac-intel.zip",
+     "sha256": "5d9187719d5f85f120e656f7e1c025b36014bc7ccaf185203ecc0721b5d633d3",
+     "size_mb": 32.0
+    }
+   },
+   "changelog": "## AETHER Focus 1.1.0\n\n## AETHER Focus 1.1.0 – Spurhalten, Tempomat & jede Kamera\n\n- 🛣️ **Spurhalte-Assistent:** hält dich zwischen den weißen/gelben Fahrbahnstreifen\n- 🚗 **Tempomat:** hält dein Wunschtempo – Focus liest dafür den Tacho. **Bild↑ / Bild↓** = ±10 km/h. Beim Tempomat lenkst du selbst (A/D stoppt ihn nicht).\n- 🧭 **Navi-Route** wie bisher, das Wunschtempo gilt dort als Höchsttempo\n- 🎥 **Jede Kamera:** Verfolger, Motorhaube oder Cockpit (Einstellungen → Kamera)\n- 🟢 Grüne Route (Kolonne/Konvoi) auf der Minimap wird erkannt\n- 🌙 Nachts deutlich weniger Fehlalarme (blauer Himmel, Lichter)\n- Alte Kalibrierungen überschreiben die neuen Farb-Einstellungen nicht mehr",
+   "published_at": "2026-11-28T17:06:09Z",
+   "tag": "v1.1.0",
+   "repo": "AetherSoftwareInc/AETHER-Focus",
+   "repo_url": "https://github.com/AetherSoftwareInc/AETHER-Focus",
+   "release_url": "https://github.com/AetherSoftwareInc/AETHER-Focus/releases/tag/v1.1.0",
+   "homepage": "",
+   "language": "",
+   "topics": [
+    "aether",
+    "auto-drive",
+    "forza",
+    "gaming",
+    "macos",
+    "windows"
+   ],
+   "stars": 0,
+   "downloads": 3,
+   "icon_emoji": "📦",
+   "shots": [],
+   "beta_only": false,
+   "prerelease": false,
+   "auto": true
+  },
+  {
+   "id": "aether-navigation",
+   "name": "AETHER Navigation",
+   "tab": "aether",
+   "beschreibung": "AETHER Navigation aus dem Aether-Universum.",
+   "version": "26",
+   "download_url": "https://github.com/AetherSoftwareInc/AETHER-Navigation/releases/download/v26/AETHER-v26.exe",
+   "sha256": "f649dcf139919a561200d9e6e506764f78c322b189bdd7b869cad10bd793fcef",
+   "groesse_mb": 77.7,
+   "asset_name": "AETHER-v26.exe",
+   "mac_assets": {},
+   "changelog": "## AETHER Navigation 26\n\nAETHER Navigation für Windows (Version 26).\n\n- Navigation für Auto, Fahrrad, zu Fuß und Bahn\n- AETHER-Konto: Favoriten und Einstellungen auf allen Geräten synchron\n- Handy-App (Android): AETHER-Handy-v53.apk",
+   "published_at": "2026-11-26T15:29:24Z",
+   "tag": "v26",
+   "repo": "AetherSoftwareInc/AETHER-Navigation",
+   "repo_url": "https://github.com/AetherSoftwareInc/AETHER-Navigation",
+   "release_url": "https://github.com/AetherSoftwareInc/AETHER-Navigation/releases/tag/v26",
+   "homepage": "",
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "downloads": 3,
+   "icon_emoji": "📦",
+   "shots": [],
+   "beta_only": false,
+   "prerelease": false,
+   "auto": true
+  },
+  {
+   "id": "aether-minecraft-markt",
+   "name": "AETHER Minecraft Markt",
+   "tab": "aether",
+   "beschreibung": "AETHER Minecraft Markt aus dem Aether-Universum.",
+   "version": "2026.10.17.2109",
+   "download_url": "https://github.com/AetherSoftwareInc/AETHER-Minecraft-Markt/releases/download/RELESE/Minecraft.Market.exe",
+   "sha256": "851c40aec7efeece1cfea896e04a14e4a9519f452482945e9c60d890c284dc3d",
+   "groesse_mb": 19.6,
+   "asset_name": "Minecraft.Market.exe",
+   "mac_assets": {},
+   "changelog": "## Aether Markt",
+   "published_at": "2026-10-17T21:09:22Z",
+   "tag": "RELESE",
+   "repo": "AetherSoftwareInc/AETHER-Minecraft-Markt",
+   "repo_url": "https://github.com/AetherSoftwareInc/AETHER-Minecraft-Markt",
+   "release_url": "https://github.com/AetherSoftwareInc/AETHER-Minecraft-Markt/releases/tag/RELESE",
+   "homepage": "",
+   "language": "",
+   "topics": [],
+   "stars": 0,
+   "downloads": 7,
+   "icon_emoji": "📦",
+   "shots": [],
+   "beta_only": false,
+   "prerelease": false,
+   "auto": true
+  },
+  {
+   "id": "aether-os",
+   "name": "AETHER OS",
+   "tab": "aether",
+   "beschreibung": "AETHER OS aus dem Aether-Universum.",
+   "version": "2026.10.16.2310",
+   "download_url": "https://github.com/AetherSoftwareInc/AETHER-OS/releases/download/RELESE/AetherLauncher.exe",
+   "sha256": "bdb8c28fe2e337a0d4c389acf7d8a69ceefd783790db9f0575bfb6c8c0d82454",
+   "groesse_mb": 36.1,
+   "asset_name": "AetherLauncher.exe",
+   "mac_assets": {},
+   "changelog": "## AETHER OS x AETHER LAUNCHER RELESE",
+   "published_at": "2026-10-16T23:10:16Z",
+   "tag": "RELESE",
+   "repo": "AetherSoftwareInc/AETHER-OS",
+   "repo_url": "https://github.com/AetherSoftwareInc/AETHER-OS",
+   "release_url": "https://github.com/AetherSoftwareInc/AETHER-OS/releases/tag/RELESE",
+   "homepage": "",
+   "language": "",
+   "topics": [],
+   "stars": 0,
+   "downloads": 8,
+   "icon_emoji": "📦",
+   "shots": [],
+   "beta_only": false,
+   "prerelease": false,
+   "auto": true
+  },
+  {
+   "id": "vault-password-manager",
+   "name": "VAULT PassWord Manager",
+   "tab": "vault",
+   "beschreibung": "VAULT PassWord Manager aus dem Aether-Universum.",
+   "version": "1.1.1.0",
+   "download_url": "https://github.com/AetherSoftwareInc/VAULT-PassWord-Manager/releases/download/1.1.1.0/VAULT.exe",
+   "sha256": "dff323eb2537a8a7e95778ea19c57265640fcbbcf3786be20e926d7de2821614",
+   "groesse_mb": 39.5,
+   "asset_name": "VAULT.exe",
+   "mac_assets": {},
+   "changelog": "## Realese 1.1.1.0",
+   "published_at": "2026-10-15T20:06:54Z",
+   "tag": "1.1.1.0",
+   "repo": "AetherSoftwareInc/VAULT-PassWord-Manager",
+   "repo_url": "https://github.com/AetherSoftwareInc/VAULT-PassWord-Manager",
+   "release_url": "https://github.com/AetherSoftwareInc/VAULT-PassWord-Manager/releases/tag/1.1.1.0",
+   "homepage": "",
+   "language": "",
+   "topics": [],
+   "stars": 0,
+   "downloads": 7,
+   "icon_emoji": "🛡️",
+   "shots": [],
+   "beta_only": false,
+   "prerelease": false,
+   "auto": true
+  },
+  {
+   "id": "bany-ai",
+   "name": "Bany AI",
+   "tab": "aether",
+   "beschreibung": "Bany AI aus dem Aether-Universum.",
+   "version": "3.3.3",
+   "download_url": "https://github.com/AetherSoftwareInc/Bany-AI/releases/download/v3.3.3/JarvisAgent.exe",
+   "sha256": "3b537251d7d8bccdac73cc57ce6442a2438535902164e9fa95a0399b10f6df40",
+   "groesse_mb": 104.6,
+   "asset_name": "JarvisAgent.exe",
+   "mac_assets": {},
+   "changelog": "",
+   "published_at": "2026-10-04T15:15:12Z",
+   "tag": "v3.3.3",
+   "repo": "AetherSoftwareInc/Bany-AI",
+   "repo_url": "https://github.com/AetherSoftwareInc/Bany-AI",
+   "release_url": "https://github.com/AetherSoftwareInc/Bany-AI/releases/tag/v3.3.3",
+   "homepage": "",
+   "language": "",
+   "topics": [],
+   "stars": 0,
+   "downloads": 20,
+   "icon_emoji": "📦",
+   "shots": [],
+   "beta_only": false,
+   "prerelease": false,
+   "auto": true
+  }
+ ]
 }
