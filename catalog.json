@@ -92,7 +92,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-01T14:50:37+00:00",
+ "generated_at": "2026-12-01T15:01:08+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -215,7 +215,7 @@
        "size": 2408,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/manifest.json",
        "digest": "sha256:655dca52b13b206e0a69004869180f27e051d69ebd08943124dd39883e949048",
-       "download_count": 0
+       "download_count": 1
       }
      ]
     },
@@ -1291,46 +1291,6 @@
    "screenshots": []
   }
  ],
- "store_latest": {
-  "tag_name": "v6.1.0",
-  "name": "Aether Launcher 6.1.0 – Windows",
-  "body": "# Aether Launcher 6.1.0 für Windows\n\n- Neuer Launcher auf Tauri 2 für Windows x64. Der Umstieg von 5.2.0 übernimmt die vorhandenen Launcher-Daten.\n- Optionale Pakete für Offline-KI, Trailer und Screenshots, 4K-Hintergrund, Soundtrack, Hilfe, Theme und Orbital-Läufer.\n- Steam, Epic und Xbox bleiben standardmäßig aus. Du kannst einzelne Spiele zur Bibliothek hinzufügen.\n\nFür die erste Installation oder den manuellen Wechsel lade **Aether-Launcher-Setup.exe**. Für automatische Launcher-Updates liegt eine geprüfte Tauri-Signatur bei.\n\nDie macOS-Pakete für Apple Silicon und Intel folgen.\n",
-  "html_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/tag/v6.1.0",
-  "published_at": "2026-12-01T14:50:13Z",
-  "created_at": "2026-12-01T06:13:51Z",
-  "prerelease": false,
-  "draft": false,
-  "assets": [
-   {
-    "name": "Aether-Launcher-Setup.exe",
-    "size": 11888705,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/Aether-Launcher-Setup.exe",
-    "digest": "sha256:9668d160c015c2b6d49bca9018c1034145c1af236764b825865c92a8bb20ee2a",
-    "download_count": 0
-   },
-   {
-    "name": "Aether-Launcher-windows-x64-setup.exe",
-    "size": 9765560,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/Aether-Launcher-windows-x64-setup.exe",
-    "digest": "sha256:31d87ded2d491e619f1d0238f90c4a8723695f2a8b17fa56afeaa5beafe6c9a2",
-    "download_count": 0
-   },
-   {
-    "name": "Aether-Launcher-windows-x64-setup.exe.sig",
-    "size": 448,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/Aether-Launcher-windows-x64-setup.exe.sig",
-    "digest": "sha256:a4b666e3b8fe300922c70b8323e2ad724e191f839937505eef93abddac222da4",
-    "download_count": 0
-   },
-   {
-    "name": "latest.json",
-    "size": 1356,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/latest.json",
-    "digest": "sha256:3627c146cf88a41105b30f980c4b993a13d4a354e2c11a20f9aff6023c8f9a09",
-    "download_count": 0
-   }
-  ]
- },
  "apps": [
   {
    "id": "aether-replay",
@@ -1664,5 +1624,45 @@
    "prerelease": false,
    "auto": true
   }
- ]
+ ],
+ "store_latest": {
+  "tag_name": "v6.1.0",
+  "name": "Aether Launcher 6.1.0 – Windows",
+  "body": "# Aether Launcher 6.1.0 für Windows\n\n- Neuer Launcher auf Tauri 2 für Windows x64. Der Umstieg von 5.2.0 übernimmt die vorhandenen Launcher-Daten.\n- Optionale Pakete für Offline-KI, Trailer und Screenshots, 4K-Hintergrund, Soundtrack, Hilfe, Theme und Orbital-Läufer.\n- Steam, Epic und Xbox bleiben standardmäßig aus. Du kannst einzelne Spiele zur Bibliothek hinzufügen.\n\nFür die erste Installation oder den manuellen Wechsel lade **Aether-Launcher-Setup.exe**. Für automatische Launcher-Updates liegt eine geprüfte Tauri-Signatur bei.\n\nDie macOS-Pakete für Apple Silicon und Intel folgen.\n",
+  "html_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/tag/v6.1.0",
+  "published_at": "2026-12-01T14:50:13Z",
+  "created_at": "2026-12-01T06:13:51Z",
+  "prerelease": false,
+  "draft": false,
+  "assets": [
+   {
+    "name": "Aether-Launcher-Setup.exe",
+    "size": 11888705,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/Aether-Launcher-Setup.exe",
+    "digest": "sha256:9668d160c015c2b6d49bca9018c1034145c1af236764b825865c92a8bb20ee2a",
+    "download_count": 4
+   },
+   {
+    "name": "Aether-Launcher-windows-x64-setup.exe",
+    "size": 9765560,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/Aether-Launcher-windows-x64-setup.exe",
+    "digest": "sha256:31d87ded2d491e619f1d0238f90c4a8723695f2a8b17fa56afeaa5beafe6c9a2",
+    "download_count": 2
+   },
+   {
+    "name": "Aether-Launcher-windows-x64-setup.exe.sig",
+    "size": 448,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/Aether-Launcher-windows-x64-setup.exe.sig",
+    "digest": "sha256:a4b666e3b8fe300922c70b8323e2ad724e191f839937505eef93abddac222da4",
+    "download_count": 2
+   },
+   {
+    "name": "latest.json",
+    "size": 1356,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/latest.json",
+    "digest": "sha256:3627c146cf88a41105b30f980c4b993a13d4a354e2c11a20f9aff6023c8f9a09",
+    "download_count": 3
+   }
+  ]
+ }
 }
