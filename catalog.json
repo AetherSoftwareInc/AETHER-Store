@@ -92,7 +92,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-01T15:01:08+00:00",
+ "generated_at": "2026-12-01T17:43:01+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -121,14 +121,14 @@
        "size": 643728,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/theme-mitternacht-v1.0.0/mitternacht-4k.webp",
        "digest": "sha256:95ca629835aabd406e67dbc58ad88cb26390204f09923f96abf384b7d06ecdd1",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "manifest.json",
        "size": 670,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/theme-mitternacht-v1.0.0/manifest.json",
        "digest": "sha256:dcd0ff0237308b1b69908fa5f979c0c211940c3c8165ad51b323e66d4bf2d9f3",
-       "download_count": 0
+       "download_count": 1
       }
      ]
     },
@@ -147,14 +147,14 @@
        "size": 70738,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/orbital-laeufer-v1.0.0/orbital.webp",
        "digest": "sha256:29dd5a6bf5b25c1a2b31fd442f218c4a76525889414eaaf02b2508cf870a8ba9",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "manifest.json",
        "size": 624,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/orbital-laeufer-v1.0.0/manifest.json",
        "digest": "sha256:26b5b0cea8046acb551ac33e6dd6a9b37ae7ae2e1794af1166ada755fa717afa",
-       "download_count": 0
+       "download_count": 1
       }
      ]
     },
@@ -173,49 +173,49 @@
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/qwen2.5-1.5b-instruct-q8_0.gguf.part01",
        "digest": "sha256:27df1f3137f22b3240a65fd7b96f17665cd0f507772ee780dc701e96de4819e7",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-1.5b-instruct-q8_0.gguf.part02",
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/qwen2.5-1.5b-instruct-q8_0.gguf.part02",
        "digest": "sha256:5d7c96bfe08eb72a082f159d2c7af4d2f522c3a778a34d99fad59298ff93cc02",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-1.5b-instruct-q8_0.gguf.part03",
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/qwen2.5-1.5b-instruct-q8_0.gguf.part03",
        "digest": "sha256:d83dd2d2ed45ae99135613e4214c31c1db169ba442ee7193d27e8efb3606a495",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-1.5b-instruct-q8_0.gguf.part04",
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/qwen2.5-1.5b-instruct-q8_0.gguf.part04",
        "digest": "sha256:b839a5e53d3852e62ad3d98f1c90d7299c03f61ddfd388d7951d579abaecba80",
-       "download_count": 0
+       "download_count": 3
       },
       {
        "name": "qwen2.5-1.5b-instruct-q8_0.gguf.part05",
        "size": 294532128,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/qwen2.5-1.5b-instruct-q8_0.gguf.part05",
        "digest": "sha256:754eee9a91f3a27610d5f1dc127249d7630459e1e7d8caf3b80ce072bead973f",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "LICENSE-1.txt",
        "size": 11343,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/LICENSE-1.txt",
        "digest": "sha256:832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
-       "download_count": 0
+       "download_count": 1
       },
       {
        "name": "manifest.json",
        "size": 2408,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-klein-v1.0.0/manifest.json",
        "digest": "sha256:655dca52b13b206e0a69004869180f27e051d69ebd08943124dd39883e949048",
-       "download_count": 1
+       "download_count": 2
       }
      ]
     },
@@ -234,84 +234,84 @@
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part01",
        "digest": "sha256:2bcea73af0c8820cd5fbd4a9bfe362fac06eea349d4a6821c344be1e2da31e7b",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part02",
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part02",
        "digest": "sha256:f8009865b1593d244b43a72a9dac96f8b8ac62c442ae1053a2c29807cd84528c",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part03",
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part03",
        "digest": "sha256:fde2533af7b3a431fe5efc785c0c332d0e1c4a338a396763f40ecc02edab1d14",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part04",
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part04",
        "digest": "sha256:75ee71f25e6bc95abeef072fb192d1ab6c44ec43e0e5c39a75bdf8aabaf53935",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part05",
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part05",
        "digest": "sha256:757221875e28b9011ea92e6cc7da7f287b3e4c8f031f693de296b29fdd0222e0",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part06",
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part06",
        "digest": "sha256:b2eb879963bd25fdb7ba55cbe20361f57d5338215da33db13f65689aed49a5be",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part07",
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part07",
        "digest": "sha256:5e124058d0775d7781e878b784eb2ea9f9fa19ec5dc0039bd478f441c97d1b19",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part08",
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part08",
        "digest": "sha256:4a36489c5675e982c36b8cff1cf4541c6d7abc30b5638c621a33c646585aa5d8",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part09",
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part09",
        "digest": "sha256:5a2f0f05562cbc59fb624eacc926775f15f0089d39833589cb6be5b5d35ce228",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part10",
        "size": 393201344,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf.part10",
        "digest": "sha256:c749910820679fa2d91c9c151624c8b89370dfdfb07510cbe9b668f3668996a6",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf.part01",
        "size": 400000000,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf.part01",
        "digest": "sha256:6920342b1eab6503a0d72c17bfbf01e5df88f6698aea7a4c16fcf1f74b2d9d44",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf.part02",
        "size": 289872288,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/qwen2.5-7b-instruct-q4_k_m-00002-of-00002.gguf.part02",
        "digest": "sha256:3cefb7b0f18f08aa65cfe3b5dd6a43487dcbfdb99a6e7369c36ddd8e7350dafc",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "LICENSE-1.txt",
@@ -325,7 +325,7 @@
        "size": 5499,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/offline-ki-gross-v1.0.0/manifest.json",
        "digest": "sha256:35cd600ddb83b5423a14bb98491c7a9f0753407bd2fc969ad1f70a1e4b7b98e3",
-       "download_count": 0
+       "download_count": 1
       }
      ]
     },
@@ -344,105 +344,105 @@
        "size": 2976801,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/last-signal-story.mp4",
        "digest": "sha256:5ae4d584bd6111c5f5afcd2bb09bd2456894c5c1fa17abd66f95083ae291ce36",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "last-signal-teaser.mp4",
        "size": 6512731,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/last-signal-teaser.mp4",
        "digest": "sha256:97378728cd7a327512699307bd4bbc3b60320c8eac074136dfe86aeff6dd8e04",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "last-signal-trailer.jpg",
        "size": 72025,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/last-signal-trailer.jpg",
        "digest": "sha256:bf00ce1f90ab98841c814e8b4479efc06711af9ee36d9664022f7fbb657c64ce",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "last-signal-trailer2.mp4",
        "size": 4885837,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/last-signal-trailer2.mp4",
        "digest": "sha256:cb2af1329e557ee16fff239b8b80a47cb4098fa393df3ae747dd0e83d55642a7",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "replay-01-aufnahme.png",
        "size": 485428,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/replay-01-aufnahme.png",
        "digest": "sha256:1bdef2eb99bc0c54238a49edc0138f26d3c267f367e14e24fb36297c66023c6d",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "replay-02-galerie.png",
        "size": 603404,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/replay-02-galerie.png",
        "digest": "sha256:5ac1f9b6086026c157f67568e3384b3d15eeea681eaadde063f0815781a5f741",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "replay-03-editor.png",
        "size": 295751,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/replay-03-editor.png",
        "digest": "sha256:893418e5389bccbec66d895b7f9daf8e125a162e364541c9320005f8ce952e6f",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "replay-04-exporte.png",
        "size": 72466,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/replay-04-exporte.png",
        "digest": "sha256:80e7b1b6d1eff1d37341d1461660969d62cc5935669f272376530aa9cd0c1e05",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "replay-05-erfolge.png",
        "size": 111987,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/replay-05-erfolge.png",
        "digest": "sha256:4718d8d02277b6b974796143cc8f41b5d0cd83a59c1e9d48aadbd4e71f61939f",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "rig-1-mein-pc.png",
        "size": 197916,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/rig-1-mein-pc.png",
        "digest": "sha256:49aeb4118c793550139b49fe71d1b5c4dca740c0ee14470579fc3103bc72132d",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "rig-2-bibliothek.png",
        "size": 762248,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/rig-2-bibliothek.png",
        "digest": "sha256:39f049c44c39b48d9c6a426cb787869ef0887a78ee02ab5d943fd5ee105343bb",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "rig-3-laeuft-das-bei-mir.png",
        "size": 220028,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/rig-3-laeuft-das-bei-mir.png",
        "digest": "sha256:ef59a6b2aa11d25d9183feb9e0dacbf974b597b3d9e67f6ec988fe13f5c0684b",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "rig-4-boost.png",
        "size": 177268,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/rig-4-boost.png",
        "digest": "sha256:4f01f3c4f70488cc082408116fc8076a1ff87db4583f0236950d2370db8560ed",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "rig-5-aufraeumen.png",
        "size": 178573,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/rig-5-aufraeumen.png",
        "digest": "sha256:1b03cb27be1398d8050869dffd41d14e766a9240f02775753e2284d0fc03f83e",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "manifest.json",
        "size": 4470,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/manifest.json",
        "digest": "sha256:5dba9349e0d57b87edba3339d699b1f9753721bc5713b4688646c4274f1a122c",
-       "download_count": 0
+       "download_count": 1
       }
      ]
     },
@@ -461,21 +461,21 @@
        "size": 370198,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/hintergrund-aurora-v1.0.0/aether-aurora-4k60.webm",
        "digest": "sha256:daf55ef8bef704041f7bd9a3b8813886d6044661bd34d6e70e3187c86a4e8b0b",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "aether-aurora-1080p60.mp4",
        "size": 1766718,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/hintergrund-aurora-v1.0.0/aether-aurora-1080p60.mp4",
        "digest": "sha256:d3bcbe8f00eb9f8dd111f47eed4f7c663b08938255eda781a116baabdfc67846",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "manifest.json",
        "size": 975,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/hintergrund-aurora-v1.0.0/manifest.json",
        "digest": "sha256:d3beedfd61135d10267b28834f0377d31ade9ac3adfba576b8331095d06d3340",
-       "download_count": 0
+       "download_count": 1
       }
      ]
     },
@@ -494,28 +494,28 @@
        "size": 1781838,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-soundtrack-v1.0.0/polarlicht.opus",
        "digest": "sha256:6031afa478dd7214bd2e53eeeb551b4781e4c203d1eaca861ae950d314265294",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "ruhige-umlaufbahn.opus",
        "size": 2035152,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-soundtrack-v1.0.0/ruhige-umlaufbahn.opus",
        "digest": "sha256:e51d9e480714ce8ebc01db87287a2da28a729295e210ed292422f970103fee63",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "ferne-kueste.opus",
        "size": 1592028,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-soundtrack-v1.0.0/ferne-kueste.opus",
        "digest": "sha256:02123d8b4ca985b759064b27315a5632c8be5a60f209cf7bdec23f6ff7d98053",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "manifest.json",
        "size": 1222,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-soundtrack-v1.0.0/manifest.json",
        "digest": "sha256:01ac42015ebf5f6ab86c47b5bb41622eb8496116e7cc64cd19c8e4cff5f2653f",
-       "download_count": 0
+       "download_count": 1
       }
      ]
     },
@@ -534,49 +534,49 @@
        "size": 497964,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/hilfe-launcher.mp4",
        "digest": "sha256:ff3f49a88cc2eef822be5929fb451c068dabb984f6e6ed7be198fc33e0f45308",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "hilfe-launcher.vtt",
        "size": 528,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/hilfe-launcher.vtt",
        "digest": "sha256:61d8d91d51046d553a74f9c2e29c6440665dc8bc23b0bf339902d29d9cae4af7",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "hilfe-replay.mp4",
        "size": 551088,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/hilfe-replay.mp4",
        "digest": "sha256:f0e06f946f02070ea85fd0a5591ba2856552379d0c0769666a501df989e57b5b",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "hilfe-replay.vtt",
        "size": 470,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/hilfe-replay.vtt",
        "digest": "sha256:fe8d5ed1592ef2abbde1ca64a5996ba32af73b2b59420b4be5581b0b2db5fd80",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "hilfe-rig.mp4",
        "size": 609981,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/hilfe-rig.mp4",
        "digest": "sha256:5410cf867186999e749d4cb12bd1ceb011da1d8a56c9582ac68a953ff82d8c48",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "hilfe-rig.vtt",
        "size": 453,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/hilfe-rig.vtt",
        "digest": "sha256:f60bbcd5be2ea2181cd8f7cdcd808bb2d9f98dd0897c551ba882140d94c454c5",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "manifest.json",
        "size": 2091,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/manifest.json",
        "digest": "sha256:83b798838daceb56a2ccedc5d50ad35c20deb6672cc4cf43e0fbc997ee5d3843",
-       "download_count": 0
+       "download_count": 1
       }
      ]
     }
@@ -1636,11 +1636,25 @@
   "draft": false,
   "assets": [
    {
+    "name": "Aether-Launcher-mac-arm64.dmg",
+    "size": 7879518,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/Aether-Launcher-mac-arm64.dmg",
+    "digest": "sha256:ce5142574b4a4f2c387f5c21301886592cd589e158ace90183fbaeaf983cec94",
+    "download_count": 0
+   },
+   {
+    "name": "Aether-Launcher-mac-intel.dmg",
+    "size": 8100340,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/Aether-Launcher-mac-intel.dmg",
+    "digest": "sha256:b6d476d34af47cdaccaf703d3ac6e0af93e9a2735529f69ba96df723e8b44952",
+    "download_count": 0
+   },
+   {
     "name": "Aether-Launcher-Setup.exe",
     "size": 11888705,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/Aether-Launcher-Setup.exe",
     "digest": "sha256:9668d160c015c2b6d49bca9018c1034145c1af236764b825865c92a8bb20ee2a",
-    "download_count": 4
+    "download_count": 6
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe",
@@ -1661,7 +1675,7 @@
     "size": 1356,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/latest.json",
     "digest": "sha256:3627c146cf88a41105b30f980c4b993a13d4a354e2c11a20f9aff6023c8f9a09",
-    "download_count": 3
+    "download_count": 6
    }
   ]
  }
