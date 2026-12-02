@@ -108,9 +108,165 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-02T22:53:42+00:00",
+ "generated_at": "2026-12-02T22:54:28+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
+  {
+   "name": "AETHER-Replay",
+   "full_name": "AetherSoftwareInc/AETHER-Replay",
+   "description": "Aether Replay – Gaming-Clips mit einem Tastendruck: Rückblick-Aufnahme, Editor, 9:16 für TikTok/Shorts/Reels, Discord unter 10 MB.",
+   "html_url": "https://github.com/AetherSoftwareInc/AETHER-Replay",
+   "homepage": null,
+   "language": null,
+   "topics": [
+    "aether",
+    "clips",
+    "gaming",
+    "replay",
+    "screen-recorder",
+    "windows"
+   ],
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-02T22:54:05Z",
+   "releases": [
+    {
+     "tag_name": "v1.3.0",
+     "name": "Aether Replay 1.3.0",
+     "body": "- Smart schneiden: Replay findet laute Momente und Marker und legt auf Wunsch eine Highlight-Datei an (automatisch oder im Editor). Das Original bleibt unverändert.\n- Echtes Vollbild: Die Aufnahme startet nach dem Wechsel des Bildmodus selbst neu und behält den Rückblick.\n- Hotkeys funktionieren im Vollbild auch dann, wenn das Spiel Windows-Hotkeys abschaltet.\n- Im exklusiven Vollbild erscheint keine Einblendung mehr, damit das Spiel nicht minimiert wird (der Ton bleibt).\n\nDie Mac-Pakete folgen später.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/tag/v1.3.0",
+     "published_at": "2026-12-02T22:54:06Z",
+     "created_at": "2026-11-26T17:51:47Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "AETHER-Replay.exe",
+       "size": 21877866,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.3.0/AETHER-Replay.exe",
+       "digest": "sha256:81184433f271eadafd439cf2a4aac2c589ca5a3a515c3aa6412cccf83efb14f2",
+       "download_count": 0
+      }
+     ]
+    },
+    {
+     "tag_name": "v1.2.0",
+     "name": "Aether Replay 1.2.0",
+     "body": "Windows ist zuerst verfügbar. Die Mac-Pakete folgen nach den Mac-Tests.\n\n- Neuer Editor mit Audiowellenform, Markern, Rückgängig/Wiederholen und gespeicherten Entwürfen.\n- Mehrclip-Montage in 16:9 und 9:16 sowie Highlight-Studio für gespeicherte Clips und Marker.\n- Automatische Clips und Aufnahmemarker für englische Fortschrittsmeldungen im lokalen Log der Minecraft Java Edition. Einrichtung unter Einstellungen.\n- Windows-Fensteraufnahme mit Vorschau. Beim Schließen oder Minimieren des Fensters pausiert die Aufnahme.\n- Separate Facecam-Datei im Editor, SRT-Import, Untertitelsuche und MP4-Untertitel. Lokale Transkription benötigt whisper-cli und ein Modell.\n- Hotkeys für 15-, 30- und 90-Sekunden-Clips, Wiederherstellung unterbrochener Langaufnahmen, Export-Größenlimits und Mikrofon-Rauschunterdrückung.",
+     "html_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/tag/v1.2.0",
+     "published_at": "2026-11-28T23:56:04Z",
+     "created_at": "2026-11-26T17:51:47Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "AETHER-Replay.exe",
+       "size": 26769638,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.2.0/AETHER-Replay.exe",
+       "digest": "sha256:ae748536ae219cb01de3a70bb67b14f414ce1e111407147959544aebf665a080",
+       "download_count": 3
+      }
+     ]
+    },
+    {
+     "tag_name": "v1.1.0",
+     "name": "Aether Replay 1.1.0",
+     "body": "- Audio-Ruckler behoben. Der Rückblick bleibt bei einem Neustart der Aufnahme erhalten.\n- Lange Aufnahmen lassen sich per Hotkey, Schaltfläche oder Tray starten und stoppen.\n- Neue Aufnahme-Voreinstellungen für Sparsam, Ausgewogen und Hohe Qualitaet.\n- Weniger Hintergrundlast bei ausgeblendetem Fenster.\n- Mac-Downloads für Apple Silicon und Intel.",
+     "html_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/tag/v1.1.0",
+     "published_at": "2026-11-28T23:06:03Z",
+     "created_at": "2026-11-26T17:51:47Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "Aether-Replay-mac-arm64.zip",
+       "size": 31447363,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.1.0/Aether-Replay-mac-arm64.zip",
+       "digest": "sha256:07d91cab0ef622e1a10e94a6175289b0e298b1cb3df328699895f4c5676a0774",
+       "download_count": 1
+      },
+      {
+       "name": "Aether-Replay-mac-intel.zip",
+       "size": 33825170,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.1.0/Aether-Replay-mac-intel.zip",
+       "digest": "sha256:35b41a03c54cd88f821549b4f04d5ddf0886da7ca965cc0a1b3a2ced19719dc9",
+       "download_count": 1
+      },
+      {
+       "name": "AETHER-Replay.exe",
+       "size": 26729901,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.1.0/AETHER-Replay.exe",
+       "digest": "sha256:f234b7f524f2a495a40174f88c496d879634faf9fb4b50b3eafb0f1854b5b0d7",
+       "download_count": 3
+      }
+     ]
+    },
+    {
+     "tag_name": "v1.0.0",
+     "name": "Aether Replay 1.0.0 (Beta)",
+     "body": "**Beta** – erste Version von Aether Replay für Beta-Tester.\n\n- Rückblick-Aufnahme (15–120 s) mit Hotkey `Alt+F10` und Overlay „✓ Clip gespeichert“\n- GPU-Encoder automatisch (NVENC/AMF/Quick Sync), ohne GPU sparsamer CPU-Modus (720p30, x264 veryfast)\n- Spielsound und Mikrofon getrennt regelbar\n- Editor: Zuschneiden, Zeitlupe, Text/Emoji-Sticker, eigene Musik, Hochformat 9:16, Facecam-Rahmen\n- Export-Vorlagen: TikTok, YouTube Shorts, Instagram Reels, Discord (unter 10 MB), Original\n- Galerie mit Favoriten, Suche, Speicheranzeige und Auto-Aufräumen; Erfolge; AETHER-Konto (Single Sign-on mit dem Store)\n\nBeim ersten Start wird einmalig FFmpeg 9.1 (GPLv3, gyan.dev-Build, SHA256-geprüft) geladen.\nBekannt: getestet mit AMD AMF und im CPU-Modus; NVENC/Quick Sync noch ungetestet. Feedback gern an aethersoftwareinc@gmail.com\n",
+     "html_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/tag/v1.0.0",
+     "published_at": "2026-11-26T17:52:12Z",
+     "created_at": "2026-11-26T17:51:47Z",
+     "prerelease": true,
+     "draft": false,
+     "assets": [
+      {
+       "name": "Aether-Replay-mac-arm64.zip",
+       "size": 31524150,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.0.0/Aether-Replay-mac-arm64.zip",
+       "digest": "sha256:94d88efefac889a1d4110463ea8cdcb43ddb616c1c36fbdb050ebe0419d49c55",
+       "download_count": 2
+      },
+      {
+       "name": "Aether-Replay-mac-intel.zip",
+       "size": 33762492,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.0.0/Aether-Replay-mac-intel.zip",
+       "digest": "sha256:1bd3ceed19f351fcdb9e20e3e253e4829f7751ab1787e6fbb8edf0addb6871dd",
+       "download_count": 1
+      },
+      {
+       "name": "AETHER-Replay.exe",
+       "size": 25654300,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.0.0/AETHER-Replay.exe",
+       "digest": "sha256:7e74e58af3d6b29fe1f8b27de7bd3226b6f023ebae59f80983033aa1b12b4b11",
+       "download_count": 3
+      }
+     ]
+    }
+   ],
+   "screenshots": [
+    {
+     "name": "01-aufnahme.png",
+     "sha": "4985fb260df47ab74f663165bc70dc018290ea0a",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/01-aufnahme.png"
+    },
+    {
+     "name": "02-galerie.png",
+     "sha": "be736491c89a7e96cd96c583b12b3103c72fc5b3",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/02-galerie.png"
+    },
+    {
+     "name": "03-editor.png",
+     "sha": "b244dcfb029e813b94a34c2fa4d1d7a5dd6e91b8",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/03-editor.png"
+    },
+    {
+     "name": "04-exporte.png",
+     "sha": "10af55c55d811845957d4896f5fe8f51f42587c1",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/04-exporte.png"
+    },
+    {
+     "name": "05-erfolge.png",
+     "sha": "3e04a7c6b0949746af17c81ba19a7b0d784eb0ca",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/05-erfolge.png"
+    },
+    {
+     "name": "preview.gif",
+     "sha": "c086eed6eda62ee457933bd25eb98bf4b82ce8cc",
+     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/preview.gif"
+    }
+   ]
+  },
   {
    "name": "AETHER-Content",
    "full_name": "AetherSoftwareInc/AETHER-Content",
@@ -598,143 +754,6 @@
     }
    ],
    "screenshots": []
-  },
-  {
-   "name": "AETHER-Replay",
-   "full_name": "AetherSoftwareInc/AETHER-Replay",
-   "description": "Aether Replay – Gaming-Clips mit einem Tastendruck: Rückblick-Aufnahme, Editor, 9:16 für TikTok/Shorts/Reels, Discord unter 10 MB.",
-   "html_url": "https://github.com/AetherSoftwareInc/AETHER-Replay",
-   "homepage": null,
-   "language": null,
-   "topics": [
-    "aether",
-    "clips",
-    "gaming",
-    "replay",
-    "screen-recorder",
-    "windows"
-   ],
-   "stargazers_count": 0,
-   "pushed_at": "2026-11-28T23:56:03Z",
-   "releases": [
-    {
-     "tag_name": "v1.2.0",
-     "name": "Aether Replay 1.2.0",
-     "body": "Windows ist zuerst verfügbar. Die Mac-Pakete folgen nach den Mac-Tests.\n\n- Neuer Editor mit Audiowellenform, Markern, Rückgängig/Wiederholen und gespeicherten Entwürfen.\n- Mehrclip-Montage in 16:9 und 9:16 sowie Highlight-Studio für gespeicherte Clips und Marker.\n- Automatische Clips und Aufnahmemarker für englische Fortschrittsmeldungen im lokalen Log der Minecraft Java Edition. Einrichtung unter Einstellungen.\n- Windows-Fensteraufnahme mit Vorschau. Beim Schließen oder Minimieren des Fensters pausiert die Aufnahme.\n- Separate Facecam-Datei im Editor, SRT-Import, Untertitelsuche und MP4-Untertitel. Lokale Transkription benötigt whisper-cli und ein Modell.\n- Hotkeys für 15-, 30- und 90-Sekunden-Clips, Wiederherstellung unterbrochener Langaufnahmen, Export-Größenlimits und Mikrofon-Rauschunterdrückung.",
-     "html_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/tag/v1.2.0",
-     "published_at": "2026-11-28T23:56:04Z",
-     "created_at": "2026-11-26T17:51:47Z",
-     "prerelease": false,
-     "draft": false,
-     "assets": [
-      {
-       "name": "AETHER-Replay.exe",
-       "size": 26769638,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.2.0/AETHER-Replay.exe",
-       "digest": "sha256:ae748536ae219cb01de3a70bb67b14f414ce1e111407147959544aebf665a080",
-       "download_count": 3
-      }
-     ]
-    },
-    {
-     "tag_name": "v1.1.0",
-     "name": "Aether Replay 1.1.0",
-     "body": "- Audio-Ruckler behoben. Der Rückblick bleibt bei einem Neustart der Aufnahme erhalten.\n- Lange Aufnahmen lassen sich per Hotkey, Schaltfläche oder Tray starten und stoppen.\n- Neue Aufnahme-Voreinstellungen für Sparsam, Ausgewogen und Hohe Qualitaet.\n- Weniger Hintergrundlast bei ausgeblendetem Fenster.\n- Mac-Downloads für Apple Silicon und Intel.",
-     "html_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/tag/v1.1.0",
-     "published_at": "2026-11-28T23:06:03Z",
-     "created_at": "2026-11-26T17:51:47Z",
-     "prerelease": false,
-     "draft": false,
-     "assets": [
-      {
-       "name": "Aether-Replay-mac-arm64.zip",
-       "size": 31447363,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.1.0/Aether-Replay-mac-arm64.zip",
-       "digest": "sha256:07d91cab0ef622e1a10e94a6175289b0e298b1cb3df328699895f4c5676a0774",
-       "download_count": 1
-      },
-      {
-       "name": "Aether-Replay-mac-intel.zip",
-       "size": 33825170,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.1.0/Aether-Replay-mac-intel.zip",
-       "digest": "sha256:35b41a03c54cd88f821549b4f04d5ddf0886da7ca965cc0a1b3a2ced19719dc9",
-       "download_count": 1
-      },
-      {
-       "name": "AETHER-Replay.exe",
-       "size": 26729901,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.1.0/AETHER-Replay.exe",
-       "digest": "sha256:f234b7f524f2a495a40174f88c496d879634faf9fb4b50b3eafb0f1854b5b0d7",
-       "download_count": 3
-      }
-     ]
-    },
-    {
-     "tag_name": "v1.0.0",
-     "name": "Aether Replay 1.0.0 (Beta)",
-     "body": "**Beta** – erste Version von Aether Replay für Beta-Tester.\n\n- Rückblick-Aufnahme (15–120 s) mit Hotkey `Alt+F10` und Overlay „✓ Clip gespeichert“\n- GPU-Encoder automatisch (NVENC/AMF/Quick Sync), ohne GPU sparsamer CPU-Modus (720p30, x264 veryfast)\n- Spielsound und Mikrofon getrennt regelbar\n- Editor: Zuschneiden, Zeitlupe, Text/Emoji-Sticker, eigene Musik, Hochformat 9:16, Facecam-Rahmen\n- Export-Vorlagen: TikTok, YouTube Shorts, Instagram Reels, Discord (unter 10 MB), Original\n- Galerie mit Favoriten, Suche, Speicheranzeige und Auto-Aufräumen; Erfolge; AETHER-Konto (Single Sign-on mit dem Store)\n\nBeim ersten Start wird einmalig FFmpeg 9.1 (GPLv3, gyan.dev-Build, SHA256-geprüft) geladen.\nBekannt: getestet mit AMD AMF und im CPU-Modus; NVENC/Quick Sync noch ungetestet. Feedback gern an aethersoftwareinc@gmail.com\n",
-     "html_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/tag/v1.0.0",
-     "published_at": "2026-11-26T17:52:12Z",
-     "created_at": "2026-11-26T17:51:47Z",
-     "prerelease": true,
-     "draft": false,
-     "assets": [
-      {
-       "name": "Aether-Replay-mac-arm64.zip",
-       "size": 31524150,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.0.0/Aether-Replay-mac-arm64.zip",
-       "digest": "sha256:94d88efefac889a1d4110463ea8cdcb43ddb616c1c36fbdb050ebe0419d49c55",
-       "download_count": 2
-      },
-      {
-       "name": "Aether-Replay-mac-intel.zip",
-       "size": 33762492,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.0.0/Aether-Replay-mac-intel.zip",
-       "digest": "sha256:1bd3ceed19f351fcdb9e20e3e253e4829f7751ab1787e6fbb8edf0addb6871dd",
-       "download_count": 1
-      },
-      {
-       "name": "AETHER-Replay.exe",
-       "size": 25654300,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.0.0/AETHER-Replay.exe",
-       "digest": "sha256:7e74e58af3d6b29fe1f8b27de7bd3226b6f023ebae59f80983033aa1b12b4b11",
-       "download_count": 3
-      }
-     ]
-    }
-   ],
-   "screenshots": [
-    {
-     "name": "01-aufnahme.png",
-     "sha": "4985fb260df47ab74f663165bc70dc018290ea0a",
-     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/01-aufnahme.png"
-    },
-    {
-     "name": "02-galerie.png",
-     "sha": "be736491c89a7e96cd96c583b12b3103c72fc5b3",
-     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/02-galerie.png"
-    },
-    {
-     "name": "03-editor.png",
-     "sha": "b244dcfb029e813b94a34c2fa4d1d7a5dd6e91b8",
-     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/03-editor.png"
-    },
-    {
-     "name": "04-exporte.png",
-     "sha": "10af55c55d811845957d4896f5fe8f51f42587c1",
-     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/04-exporte.png"
-    },
-    {
-     "name": "05-erfolge.png",
-     "sha": "3e04a7c6b0949746af17c81ba19a7b0d784eb0ca",
-     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/05-erfolge.png"
-    },
-    {
-     "name": "preview.gif",
-     "sha": "c086eed6eda62ee457933bd25eb98bf4b82ce8cc",
-     "download_url": "https://raw.githubusercontent.com/AetherSoftwareInc/AETHER-Replay/main/screenshots/preview.gif"
-    }
-   ]
   },
   {
    "name": "AETHER-Rig",
@@ -1313,18 +1332,18 @@
    "name": "AETHER Replay",
    "tab": "aether",
    "beschreibung": "Aether Replay – Gaming-Clips mit einem Tastendruck: Rückblick-Aufnahme, Editor, 9:16 für TikTok/Shorts/Reels, Discord unter 10 MB.",
-   "version": "1.2.0",
-   "download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.2.0/AETHER-Replay.exe",
-   "sha256": "ae748536ae219cb01de3a70bb67b14f414ce1e111407147959544aebf665a080",
-   "groesse_mb": 25.5,
+   "version": "1.3.0",
+   "download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.3.0/AETHER-Replay.exe",
+   "sha256": "81184433f271eadafd439cf2a4aac2c589ca5a3a515c3aa6412cccf83efb14f2",
+   "groesse_mb": 20.9,
    "asset_name": "AETHER-Replay.exe",
    "mac_assets": {},
-   "changelog": "## Aether Replay 1.2.0\n\nWindows ist zuerst verfügbar. Die Mac-Pakete folgen nach den Mac-Tests.\n\n- Neuer Editor mit Audiowellenform, Markern, Rückgängig/Wiederholen und gespeicherten Entwürfen.\n- Mehrclip-Montage in 16:9 und 9:16 sowie Highlight-Studio für gespeicherte Clips und Marker.\n- Automatische Clips und Aufnahmemarker für englische Fortschrittsmeldungen im lokalen Log der Minecraft Java Edition. Einrichtung unter Einstellungen.\n- Windows-Fensteraufnahme mit Vorschau. Beim Schließen oder Minimieren des Fensters pausiert die Aufnahme.\n- Separate Facecam-Datei im Editor, SRT-Import, Untertitelsuche und MP4-Untertitel. Lokale Transkription benötigt whisper-cli und ein Modell.\n- Hotkeys für 15-, 30- und 90-Sekunden-Clips, Wiederherstellung unterbrochener Langaufnahmen, Export-Größenlimits und Mikrofon-Rauschunterdrückung.",
-   "published_at": "2026-11-28T23:56:04Z",
-   "tag": "v1.2.0",
+   "changelog": "## Aether Replay 1.3.0\n\n- Smart schneiden: Replay findet laute Momente und Marker und legt auf Wunsch eine Highlight-Datei an (automatisch oder im Editor). Das Original bleibt unverändert.\n- Echtes Vollbild: Die Aufnahme startet nach dem Wechsel des Bildmodus selbst neu und behält den Rückblick.\n- Hotkeys funktionieren im Vollbild auch dann, wenn das Spiel Windows-Hotkeys abschaltet.\n- Im exklusiven Vollbild erscheint keine Einblendung mehr, damit das Spiel nicht minimiert wird (der Ton bleibt).\n\nDie Mac-Pakete folgen später.",
+   "published_at": "2026-12-02T22:54:06Z",
+   "tag": "v1.3.0",
    "repo": "AetherSoftwareInc/AETHER-Replay",
    "repo_url": "https://github.com/AetherSoftwareInc/AETHER-Replay",
-   "release_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/tag/v1.2.0",
+   "release_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/tag/v1.3.0",
    "homepage": "",
    "language": "",
    "topics": [
@@ -1336,7 +1355,7 @@
     "windows"
    ],
    "stars": 0,
-   "downloads": 3,
+   "downloads": 0,
    "icon_emoji": "📦",
    "shots": [
     {
