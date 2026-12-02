@@ -1,9 +1,10 @@
 /* Aether Website – Pixel-Gaming-Look (ruhig, wenig Elemente, Lila als Hauptfarbe) */
+@font-face { font-family: "Aether Zeichen"; src: local("Segoe UI Semibold"), local("Segoe UI"), local("Helvetica Neue"), local("Arial"), local("DejaVu Sans"), local("Roboto"); unicode-range: U+00A7, U+00A9, U+00AE, U+00B6, U+2122; }
 @font-face { font-family: "Pixelify Sans"; src: url("../fonts/PixelifySans.ttf") format("truetype"); font-weight: 400 700; font-display: swap; }
 :root {
   --bg: #0a0816; --bg2: #0f0c20; --surface: #15112b; --surface2: #1d1840; --border: #2c2559; --border2: #443a86;
   --text: #f4f1ff; --muted: #b0a9d6; --faint: #7e77ab; --a1: #8a3cff; --a1d: #4b1fae; --a1l: #b88aff;
-  --px: "Pixelify Sans", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --px: "Aether Zeichen", "Pixelify Sans", ui-monospace, "Cascadia Mono", Consolas, monospace;
   --max: 1120px; --hdr: 64px;
 }
 [data-theme="midnight"] { --bg:#050a16; --bg2:#09112a; --surface:#0e1a36; --surface2:#142450; --border:#1f3466; --border2:#2f4d94; --a1:#3b8cff; --a1d:#1b4fae; --a1l:#8ec0ff; }
@@ -155,7 +156,7 @@ details p, details ul { color: var(--muted); } details > :last-child { margin-bo
 .feed { display: grid; gap: 16px; } .post { background: var(--surface); border: 2px solid var(--border); padding: 22px 24px; }
 .post header { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 8px; } .post header b { font-family: var(--px); font-size: 1.15rem; } .post time { color: var(--faint); font-size: .85rem; margin-left: auto; }
 .notice { background: var(--surface); border: 2px dashed var(--border2); padding: 14px 18px; color: var(--muted); }
-.legal { max-width: 780px; } .legal h2 { font-size: 1.4rem; margin-top: 1.6em; } .legal p, .legal li { color: var(--muted); }
+.legal { max-width: 780px; } .legal h2 { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 1.4rem; margin-top: 1.6em; line-height: 1.35; letter-spacing: 0; overflow-wrap: break-word; } .legal p, .legal li { color: var(--muted); }
 
 /* Fuß */
 .ftr { border-top: 2px solid var(--border); padding: 54px 0 30px; background: var(--bg2); }

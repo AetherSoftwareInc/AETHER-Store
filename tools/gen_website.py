@@ -124,7 +124,7 @@ app = """<div class="page-head"><div class="wrap"><div class="crumbs"><a href="a
 page("app.html", "app", "", app)
 
 # ---------------- Launcher ----------------
-faq = "".join('<details><summary data-i18n="faq.%d.q"></summary><p data-i18n="faq.%d.a"></p></details>' % (i, i) for i in range(1, 5))
+faq = "".join('<details><summary data-i18n="faq.%d.q"></summary><p data-i18n-html="faq.%d.a"></p></details>' % (i, i) for i in range(1, 5))
 gal = "".join('<figure class="gfig"><img class="gimg" src="img/shots/launcher-%s.webp" alt="Aether Launcher" loading="lazy"><figcaption data-i18n="%s"></figcaption></figure>' % (n, k) for n, k in SHOTS)
 launcher = head("dl.h", "dl.p", '<p class="muted" id="dl-version" style="margin-top:8px"></p>') + """
 <section id="download" style="padding-top:40px"><div class="wrap"><div class="dl">
