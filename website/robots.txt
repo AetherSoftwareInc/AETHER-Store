@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aethersoftwareinc.github.io/AETHER-Store/sitemap.xml
