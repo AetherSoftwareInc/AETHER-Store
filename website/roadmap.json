@@ -1,0 +1,106 @@
+[
+ {
+  "id": "smart-clips",
+  "state": "next",
+  "emoji": "✂️",
+  "de": [
+   "Smart schneiden in Replay",
+   "Replay findet die spannenden Stellen selbst."
+  ],
+  "en": [
+   "Smart trimming in Replay",
+   "Replay finds the best moments on its own."
+  ]
+ },
+ {
+  "id": "vollbild-aufnahme",
+  "state": "next",
+  "emoji": "🖥️",
+  "de": [
+   "Aufnehmen im echten Vollbild",
+   "Clips auch dann, wenn das Spiel nicht randlos läuft."
+  ],
+  "en": [
+   "True fullscreen capture",
+   "Clips even when the game is not borderless."
+  ]
+ },
+ {
+  "id": "challenges",
+  "state": "next",
+  "emoji": "🏆",
+  "de": [
+   "Wochen-Challenges und „Heute spielen“",
+   "Jede Woche neue Aufgaben und ein Vorschlag aus deiner Bibliothek."
+  ],
+  "en": [
+   "Weekly challenges and “Play today”",
+   "New goals every week and a pick from your library."
+  ]
+ },
+ {
+  "id": "schnellmenue",
+  "state": "next",
+  "emoji": "🎮",
+  "de": [
+   "Schnellmenü im Spiel",
+   "Mit der PS- oder Guide-Taste Ton, Clip und Freunde öffnen."
+  ],
+  "en": [
+   "In-game quick menu",
+   "Open sound, clips and friends with the PS or Guide button."
+  ]
+ },
+ {
+  "id": "aether-drop",
+  "state": "plan",
+  "emoji": "🪂",
+  "de": [
+   "Aether Drop",
+   "Dateien und Screenshots zwischen Handy und PC schicken."
+  ],
+  "en": [
+   "Aether Drop",
+   "Send files and screenshots between phone and PC."
+  ]
+ },
+ {
+  "id": "online-koop",
+  "state": "plan",
+  "emoji": "📡",
+  "de": [
+   "Online-Koop für Last Signal",
+   "Zu zweit spielen, ohne am selben PC zu sitzen."
+  ],
+  "en": [
+   "Online co-op for Last Signal",
+   "Play together without sharing one PC."
+  ]
+ },
+ {
+  "id": "cloud-saves",
+  "state": "plan",
+  "emoji": "☁️",
+  "de": [
+   "Cloud-Speicherstände",
+   "App-Daten über dein Konto auf allen PCs."
+  ],
+  "en": [
+   "Cloud saves",
+   "Your app data on every PC through your account."
+  ]
+ },
+ {
+  "id": "code-signatur",
+  "state": "plan",
+  "emoji": "🛡️",
+  "de": [
+   "Code-Signatur",
+   "Damit Windows „Aether Software“ als Herausgeber anzeigt."
+  ],
+  "en": [
+   "Code signing",
+   "So Windows shows Aether Software as publisher."
+  ]
+ }
+]

@@ -222,3 +222,8 @@ a.card:hover, .card.hov:hover { transform: none; box-shadow: 3px 3px 0 var(--a1)
 }
 @media (max-width: 560px) { .ftr .cols { grid-template-columns: 1fr; } .tools .btn { display: none; } .cta-band { padding: 40px 22px; } .dgrid { grid-template-columns: repeat(2, 1fr); } .demo .bar em { display: none; } .hero3 h1 { text-shadow: 3px 3px 0 var(--a1d); } }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } .rv { opacity: 1; transform: none; } }
+/* Menü mit Roadmap und Status: eine Zeile halten */
+.brand span, .nav > a, .tools .btn, .chipbtn { white-space: nowrap; }
+.nav > a { padding-left: 9px; padding-right: 9px; font-size: .98rem; }
+@media (min-width: 961px) and (max-width: 1240px) { .brand span { display: none; } .nav > a { padding-left: 7px; padding-right: 7px; font-size: .92rem; } .tools .btn { display: none; } }
+@media (max-width: 960px) { .nav > a { font-size: 1.25rem; padding: 14px; } }

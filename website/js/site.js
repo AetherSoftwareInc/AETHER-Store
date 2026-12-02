@@ -64,7 +64,7 @@ function md(src) {
 }
 
 /* ---------- Kopf & Fuß: einfaches, flaches Menü ---------- */
-const NAV = [["nav.apps", "apps.html", ["apps", "app"]], ["nav.launcher", "launcher.html", ["launcher"]], ["nav.party", "party.html", ["party"]], ["nav.news", "news.html", ["news"]], ["nav.images", "bilder.html", ["bilder"]], ["nav.about", "about.html", ["about"]]];
+const NAV = [["nav.apps", "apps.html", ["apps", "app"]], ["nav.launcher", "launcher.html", ["launcher"]], ["nav.party", "party.html", ["party"]], ["nav.news", "news.html", ["news"]], ["nav.images", "bilder.html", ["bilder"]], ["nav.roadmap", "roadmap.html", ["roadmap"]], ["nav.status", "status.html", ["status"]], ["nav.about", "about.html", ["about"]]];
 function buildChrome() {
   $("#chrome-top").innerHTML = `<a class="skip" href="#main" data-i18n="skip"></a>
   <header class="hdr" id="hdr"><div class="wrap">
@@ -77,7 +77,7 @@ function buildChrome() {
     </div></div></header>`;
   $("#chrome-bottom").innerHTML = `<footer class="ftr"><div class="wrap"><div class="cols">
     <div><a class="brand" href="index.html"><img src="img/mark.png" alt=""><span>Aether Software</span></a><p data-i18n="ftr.about"></p></div>
-    <div><h4 data-i18n="ftr.explore"></h4><a href="apps.html" data-i18n="nav.apps"></a><a href="party.html" data-i18n="nav.party"></a><a href="news.html" data-i18n="nav.news"></a><a href="bilder.html" data-i18n="nav.images"></a><a href="about.html" data-i18n="nav.about"></a></div>
+    <div><h4 data-i18n="ftr.explore"></h4><a href="apps.html" data-i18n="nav.apps"></a><a href="party.html" data-i18n="nav.party"></a><a href="news.html" data-i18n="nav.news"></a><a href="bilder.html" data-i18n="nav.images"></a><a href="roadmap.html" data-i18n="nav.roadmap"></a><a href="status.html" data-i18n="nav.status"></a><a href="about.html" data-i18n="nav.about"></a></div>
     <div><h4 data-i18n="ftr.launcher"></h4><a href="launcher.html#download" data-i18n="nav.download"></a><a href="launcher.html#help" data-i18n="nav.help"></a><a href="${STORE}/releases" target="_blank" rel="noopener">GitHub</a></div>
     <div><h4 data-i18n="ftr.legal"></h4><a href="legal.html#impressum" data-i18n="ftr.impressum"></a><a href="legal.html#datenschutz" data-i18n="ftr.privacy"></a><a href="legal.html#sicherheit" data-i18n="ftr.security"></a><a href="mailto:aethersoftwareinc@gmail.com">aethersoftwareinc@gmail.com</a></div>
   </div><div class="copy"><span data-i18n="ftr.copy"></span><span id="ftr-ver"></span></div></div></footer><div class="lightbox" id="lb"><img alt=""></div>`;

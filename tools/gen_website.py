@@ -11,7 +11,7 @@ SITE = "https://aethersoftwareinc.github.io/AETHER-Store/"
 DLB = "https://github.com/AetherSoftwareInc/AETHER-Store/releases/latest/download/"
 
 
-def page(name, page_id, title_key, body, desc="Aether – Spiele, Apps und Freunde an einem Ort. Der kostenlose Aether Launcher für Windows und Mac."):
+def page(name, page_id, title_key, body, desc="Aether – Spiele, Apps und Freunde an einem Ort. Der kostenlose Aether Launcher für Windows und Mac.", script=""):
     tk = ' data-title="%s"' % title_key if title_key else ""
     html = """<!doctype html>
 <html lang="de">
@@ -33,10 +33,11 @@ def page(name, page_id, title_key, body, desc="Aether – Spiele, Apps und Freun
 </main>
 <div id="chrome-bottom"></div>
 <script src="js/i18n.js"></script>
-<script src="js/site.js"></script>
+<script src="js/site.js"></script>%(extra)s
 </body>
 </html>
-""" % {"desc": desc, "site": SITE, "pid": page_id, "tk": tk, "body": body}
+""" % {"desc": desc, "site": SITE, "pid": page_id, "tk": tk, "body": body,
+         "extra": '\n<script src="js/%s"></script>' % script if script else ""}
     os.makedirs(OUT, exist_ok=True)
     open(os.path.join(OUT, name), "w", encoding="utf-8", newline="\n").write(html)
 
@@ -183,6 +184,22 @@ page("bilder.html", "bilder", "nav.images", images)
 news = head("news.h", "news.p") + """
 <section style="padding-top:36px"><div class="wrap"><div class="chips" id="chips" style="margin-bottom:24px"></div><div class="feed" id="feed"><div class="skel"></div></div></div></section>"""
 page("news.html", "news", "nav.news", news)
+
+# ---------------- Roadmap und Status ----------------
+roadmap = head("road.h", "road.p") + """
+<section style="padding-top:36px"><div class="wrap">
+  <p class="notice" id="road-note" role="status" hidden></p>
+  <div class="grid g3" id="road"><div class="skel"></div></div>
+</div></section>"""
+page("roadmap.html", "roadmap", "nav.roadmap", roadmap, script="live.js")
+
+status = head("stat.h", "stat.p") + """
+<section style="padding-top:36px"><div class="wrap">
+  <h2 id="stat-sum" role="status"></h2>
+  <div class="grid g2" id="stat-list"><div class="skel"></div></div>
+  <p style="margin-top:22px"><button class="btn sm" type="button" id="stat-again" data-i18n="stat.again"></button></p>
+</div></section>"""
+page("status.html", "status", "nav.status", status, script="live.js")
 
 # ---------------- Über uns ----------------
 vals = "".join('<div class="card"><h3 data-i18n="about.val.%d"></h3><p data-i18n="about.val.%dp"></p></div>' % (i, i) for i in range(1, 5))

@@ -1,6 +1,13 @@
 /* Texte in Deutsch und Englisch – Schlüssel werden über data-i18n / data-i18n-html eingesetzt */
 window.I18N = {
 de: {
+ "nav.roadmap": "Roadmap",
+ "nav.status": "Status",
+ "road.h": "Roadmap",
+ "road.p": "Woran wir arbeiten – und du stimmst ab, was dir am wichtigsten ist.",
+ "stat.h": "Status",
+ "stat.p": "Läuft bei Aether gerade alles? Diese Seite prüft es direkt in deinem Browser.",
+ "stat.again": "Neu prüfen",
  "site.title": "Aether – Spiele, Apps und Freunde an einem Ort",
  "skip": "Zum Inhalt springen",
  "nav.discover": "Entdecken", "nav.apps": "Apps", "nav.apps.d": "Alle Aether-Apps auf einen Blick", "nav.games": "Spiele", "nav.games.d": "Koop-Spiele und Beta-Tests", "nav.soon": "Demnächst", "nav.soon.d": "Was als Nächstes kommt",
@@ -193,6 +200,13 @@ de: {
  "dl.notes": "Versionshinweise"
 },
 en: {
+ "nav.roadmap": "Roadmap",
+ "nav.status": "Status",
+ "road.h": "Roadmap",
+ "road.p": "What we are working on – vote for what matters most to you.",
+ "stat.h": "Status",
+ "stat.p": "Is everything at Aether running? This page checks it right in your browser.",
+ "stat.again": "Check again",
  "site.title": "Aether – games, apps and friends in one place",
  "skip": "Skip to content",
  "nav.discover": "Discover", "nav.apps": "Apps", "nav.apps.d": "All Aether apps at a glance", "nav.games": "Games", "nav.games.d": "Co-op games and betas", "nav.soon": "Coming soon", "nav.soon.d": "What's next",
