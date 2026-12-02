@@ -92,7 +92,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-01T17:43:18+00:00",
+ "generated_at": "2026-12-02T02:37:26+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -752,7 +752,7 @@
        "size": 18351718,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Rig/releases/download/v1.1.1/Aether-Rig-mac-arm64.zip",
        "digest": "sha256:edb0ae5374bba49a100f656f87f36f01c30904561c5c75a19b2e6ebdb8707a27",
-       "download_count": 1
+       "download_count": 2
       },
       {
        "name": "Aether-Rig-mac-intel.zip",
@@ -1016,7 +1016,7 @@
        "size": 5939379,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Navigation/releases/download/v26/AETHER-Handy-v53.apk",
        "digest": "sha256:b44f8dc54dd94967ab26a18b3d1fd1c3dea8c5ca96c0517beae19c67d2d0cbdf",
-       "download_count": 1
+       "download_count": 3
       },
       {
        "name": "AETHER-v26.exe",
@@ -1640,14 +1640,14 @@
     "size": 7879518,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/Aether-Launcher-mac-arm64.dmg",
     "digest": "sha256:ce5142574b4a4f2c387f5c21301886592cd589e158ace90183fbaeaf983cec94",
-    "download_count": 0
+    "download_count": 2
    },
    {
     "name": "Aether-Launcher-mac-intel.dmg",
     "size": 8100340,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/Aether-Launcher-mac-intel.dmg",
     "digest": "sha256:b6d476d34af47cdaccaf703d3ac6e0af93e9a2735529f69ba96df723e8b44952",
-    "download_count": 0
+    "download_count": 3
    },
    {
     "name": "Aether-Launcher-Setup.exe",
@@ -1675,7 +1675,7 @@
     "size": 1356,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.1.0/latest.json",
     "digest": "sha256:3627c146cf88a41105b30f980c4b993a13d4a354e2c11a20f9aff6023c8f9a09",
-    "download_count": 6
+    "download_count": 13
    }
   ]
  }
