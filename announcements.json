@@ -44,12 +44,28 @@
   ],
   "news": [
     {
-      "kind": "event",
-      "emoji": "🎨",
+      "kind": "news",
+      "emoji": "🎮",
       "pinned": true,
-      "ts": 1795730000000,
-      "title": "Nur bis 01.12.: Theme „Last Signal“",
-      "body": "Das limitierte Theme im Look unseres ersten Spiels – Pixel-Nachthimmel mit Funkturm. Einmal aktiviert, gehört es dir für immer. Dazu gibt's den neuen Feature-Trailer unter „Spiele“!"
+      "ts": 1796252004702,
+      "title": "Aether Launcher 6.2.0 ist da",
+      "body": "Der Controller-Modus hat jetzt eigene Einstellungen: 20 Startanimationen und 15 Starttöne (je 10 gratis, der Rest mit Pro) mit Vorschau. Spiele entdecken und Downloads verwalten geht direkt mit dem Controller."
+    },
+    {
+      "kind": "news",
+      "emoji": "🌐",
+      "pinned": false,
+      "ts": 1796252003702,
+      "title": "Aether hat jetzt eine Website",
+      "body": "Apps, Downloads für Windows und Mac sowie Logos und Hintergründe zum Mitnehmen: aethersoftwareinc.github.io/AETHER-Store"
+    },
+    {
+      "kind": "news",
+      "emoji": "🖼️",
+      "pinned": false,
+      "ts": 1796252002702,
+      "title": "Neue Hintergründe und Logos",
+      "body": "Im Bereich „Bilder“ auf der Website warten neue Wallpaper für PC und Handy."
     },
     {
       "kind": "news",
