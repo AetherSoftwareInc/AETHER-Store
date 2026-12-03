@@ -1,52 +1,19 @@
 {
  "schema": 1,
- "coming_soon": [
-  {
-   "id": "aether-last-signal",
-   "name": "Aether: Last Signal",
-   "tab": "spiele",
-   "icon_emoji": "📡",
-   "topics": [
-    "game",
-    "coop"
-   ],
-   "beschreibung": "Koop-Survival-Roadtrip in Pixel-Art: Wählt eure Route über eine zufällige Karte, erkundet tagsüber, verteidigt euch nachts – und sendet am alten Funkturm das letzte Signal.",
-   "story": "„…hier Forschungsstation 7 … wir haben gesendet … niemand ist gekommen …“ – Ihr seid nicht die Ersten.",
-   "highlights": [
-    "Roadtrip über eine zufällige Karte mit 4 Gebieten",
-    "Tagsüber erkunden, nachts bauen & verteidigen",
-    "Mehrere Bosse am Funkturm",
-    "Rollen freischalten: Techniker, Späher und mehr"
-   ],
-   "badges": [
-    "Koop · 1–2 Spieler",
-    "Sofa-Koop",
-    "Online-Koop kommt bald"
-   ],
-   "image": "https://raw.githubusercontent.com/pralle7747-max/AETHER-Store/main/media/last-signal/trailer.jpg",
-   "trailer": "https://raw.githubusercontent.com/pralle7747-max/AETHER-Store/main/media/last-signal/trailer2.mp4",
-   "eta": "In Entwicklung",
-   "trailers": [
-    {
-     "title": "Story-Trailer",
-     "url": "https://raw.githubusercontent.com/pralle7747-max/AETHER-Store/main/media/last-signal/story.mp4"
-    },
-    {
-     "title": "Feature-Trailer",
-     "url": "https://raw.githubusercontent.com/pralle7747-max/AETHER-Store/main/media/last-signal/trailer2.mp4"
-    },
-    {
-     "title": "Teaser",
-     "url": "https://raw.githubusercontent.com/pralle7747-max/AETHER-Store/main/media/last-signal/teaser.mp4"
-    }
-   ]
-  }
- ],
+ "coming_soon": [],
  "news": [
   {
    "kind": "news",
-   "emoji": "🎮",
+   "emoji": "📡",
    "pinned": true,
+   "ts": 1796340208336,
+   "title": "Aether: Last Signal ist draußen!",
+   "body": "Unser erstes Spiel ist jetzt für alle da – kostenlos als Early Access, für Windows und Mac. Koop-Survival-Roadtrip in Pixel-Art: 15 Kapitel, Endlos-Modus, Sofa-Koop zu zweit und Online-Koop (Beta). Du findest es im Launcher unter Spiele."
+  },
+  {
+   "kind": "news",
+   "emoji": "🎮",
+   "pinned": false,
    "ts": 1796252004702,
    "title": "Aether Launcher 6.2.0 ist da",
    "body": "Der Controller-Modus hat jetzt eigene Einstellungen: 20 Startanimationen und 15 Starttöne (je 10 gratis, der Rest mit Pro) mit Vorschau. Spiele entdecken und Downloads verwalten geht direkt mit dem Controller."
@@ -108,9 +75,52 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-03T22:59:27+00:00",
+ "generated_at": "2026-12-03T23:23:54+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
+  {
+   "name": "AETHER-LastSignal",
+   "full_name": "AetherSoftwareInc/AETHER-LastSignal",
+   "description": "Aether: Last Signal – Koop-Survival-Roadtrip in Pixel-Art. Early Access, kostenlos.",
+   "html_url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal",
+   "homepage": null,
+   "language": null,
+   "topics": [
+    "coop",
+    "game"
+   ],
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-03T23:23:09Z",
+   "releases": [
+    {
+     "tag_name": "v0.23.0",
+     "name": "Aether: Last Signal – Early Access 0.23.0",
+     "body": "**Jetzt öffentlich und kostenlos – als Early Access.** Das Spiel ist noch in Entwicklung.\n\nKoop-Survival-Roadtrip in Pixel-Art für 1–2 Spieler am Sofa, online bis zu 3 (Beta): Route wählen, tagsüber erkunden, nachts bauen und verteidigen.\n\n- 15 Kapitel Kampagne mit Story, danach Endlos-Modus\n- 50 neue Waffen, Rastplätze, Basis mit dauerhaftem Fortschritt\n- Online-Koop mit Lobby-Code (alle brauchen dieselbe Version)\n\n**Windows:** ZIP komplett entpacken und `AETHER-Last-Signal.exe` starten. Die DLL muss im selben Ordner bleiben. Bei der Windows-Warnung: „Weitere Informationen“ → „Trotzdem ausführen“.\n\n**Mac:** ZIP entpacken, App in „Programme“ ziehen, beim ersten Start Rechtsklick → „Öffnen“ (noch nicht bei Apple beglaubigt).\n",
+     "html_url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal/releases/tag/v0.23.0",
+     "published_at": "2026-12-03T23:23:09Z",
+     "created_at": "2026-12-03T23:22:41Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "AETHER-Last-Signal-macOS.zip",
+       "size": 64364436,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal/releases/download/v0.23.0/AETHER-Last-Signal-macOS.zip",
+       "digest": "sha256:c40e43262ae654e40db46f82031a378ddd0c07e27e74d3cfe78a258b7f8d0d04",
+       "download_count": 0
+      },
+      {
+       "name": "AETHER-Last-Signal-windows.zip",
+       "size": 41137931,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal/releases/download/v0.23.0/AETHER-Last-Signal-windows.zip",
+       "digest": "sha256:122dd83cafc0f727969d9d1cd38981695f382ff45c7d02a51cb3304c8a406eb5",
+       "download_count": 0
+      }
+     ]
+    }
+   ],
+   "screenshots": []
+  },
   {
    "name": "AETHER-Replay",
    "full_name": "AetherSoftwareInc/AETHER-Replay",
@@ -1328,6 +1338,44 @@
  ],
  "apps": [
   {
+   "id": "aether-lastsignal",
+   "name": "Aether: Last Signal",
+   "tab": "spiele",
+   "beschreibung": "Aether: Last Signal – Koop-Survival-Roadtrip in Pixel-Art. Early Access, kostenlos.",
+   "version": "0.23.0",
+   "download_url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal/releases/download/v0.23.0/AETHER-Last-Signal-windows.zip",
+   "sha256": "122dd83cafc0f727969d9d1cd38981695f382ff45c7d02a51cb3304c8a406eb5",
+   "groesse_mb": 39.2,
+   "asset_name": "AETHER-Last-Signal-windows.zip",
+   "mac_assets": {
+    "universal": {
+     "name": "AETHER-Last-Signal-macOS.zip",
+     "url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal/releases/download/v0.23.0/AETHER-Last-Signal-macOS.zip",
+     "sha256": "c40e43262ae654e40db46f82031a378ddd0c07e27e74d3cfe78a258b7f8d0d04",
+     "size_mb": 61.4
+    }
+   },
+   "changelog": "## Aether: Last Signal – Early Access 0.23.0\n\n**Jetzt öffentlich und kostenlos – als Early Access.** Das Spiel ist noch in Entwicklung.\n\nKoop-Survival-Roadtrip in Pixel-Art für 1–2 Spieler am Sofa, online bis zu 3 (Beta): Route wählen, tagsüber erkunden, nachts bauen und verteidigen.\n\n- 15 Kapitel Kampagne mit Story, danach Endlos-Modus\n- 50 neue Waffen, Rastplätze, Basis mit dauerhaftem Fortschritt\n- Online-Koop mit Lobby-Code (alle brauchen dieselbe Version)\n\n**Windows:** ZIP komplett entpacken und `AETHER-Last-Signal.exe` starten. Die DLL muss im selben Ordner bleiben. Bei der Windows-Warnung: „Weitere Informationen“ → „Trotzdem ausführen“.\n\n**Mac:** ZIP entpacken, App in „Programme“ ziehen, beim ersten Start Rechtsklick → „Öffnen“ (noch nicht bei Apple beglaubigt).",
+   "published_at": "2026-12-03T23:23:09Z",
+   "tag": "v0.23.0",
+   "repo": "AetherSoftwareInc/AETHER-LastSignal",
+   "repo_url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal",
+   "release_url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal/releases/tag/v0.23.0",
+   "homepage": "",
+   "language": "",
+   "topics": [
+    "coop",
+    "game"
+   ],
+   "stars": 0,
+   "downloads": 0,
+   "icon_emoji": "🎮",
+   "shots": [],
+   "beta_only": false,
+   "prerelease": false,
+   "auto": true
+  },
+  {
    "id": "aether-replay",
    "name": "AETHER Replay",
    "tab": "aether",
@@ -1675,14 +1723,14 @@
     "size": 15118244,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/Aether-Launcher-Setup.exe",
     "digest": "sha256:6767129a34bcaf25b3261e3ffadcd2d95305d4e666fb15820c78b4f8dc8e067b",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe",
     "size": 12994897,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/Aether-Launcher-windows-x64-setup.exe",
     "digest": "sha256:09ae552d6c9ef75c5f44b1dc9e870027ac7a13110a9ef4ba1868e19ec45ccefc",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe.sig",
@@ -1696,7 +1744,7 @@
     "size": 1593,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/latest.json",
     "digest": "sha256:0d19ea26c00ea40c26fff11c8780e8fe6d1d1c896c7fdff36a2068bdbc1513aa",
-    "download_count": 0
+    "download_count": 5
    }
   ]
  }
