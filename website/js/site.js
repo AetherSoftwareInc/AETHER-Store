@@ -175,7 +175,7 @@ const R = {
     const id = new URLSearchParams(location.search).get("id"), a = apps().find((x) => x.id === id), box = $("#detail");
     if (!a) { box.innerHTML = `<p class="muted">${CAT ? t("app.notfound") : t("err.load")}</p>`; appTitle = "Aether"; return; }
     appTitle = a.name;
-    const btns = [hasWin(a) ? `<a class="btn primary big" href="${esc(a.download_url)}">${t("app.win")}</a>` : "", ...Object.entries(a.mac_assets || {}).map(([k, v]) => `<a class="btn big" href="${esc(v.url)}">${t(k === "arm64" ? "app.macarm" : "app.macintel")}</a>`)].join("");
+    const btns = [hasWin(a) ? `<a class="btn primary big" href="${esc(a.download_url)}">${t("app.win")}</a>` : "", ...Object.entries(a.mac_assets || {}).map(([k, v]) => `<a class="btn big" href="${esc(v.url)}">${t(k === "arm64" ? "app.macarm" : k === "universal" ? "app.macall" : "app.macintel")}</a>`)].join("");
     const shots = (a.shots || []).filter((s) => s.download_url).map((s) => `<img src="${esc(fixUrl(s.download_url))}" alt="${esc(a.name)}" loading="lazy" data-lb>`).join("");
     box.innerHTML = `<div class="detail"><div>
       <div class="row" style="align-items:center;margin-bottom:18px">${tileOf(a)}<div><h1 style="font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 6px">${esc(a.name)}</h1>${tagsOf(a)}</div></div>

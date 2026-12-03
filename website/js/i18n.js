@@ -1,6 +1,7 @@
 /* Texte in Deutsch und Englisch – Schlüssel werden über data-i18n / data-i18n-html eingesetzt */
 window.I18N = {
 de: {
+ "app.macall": "Für Mac herunterladen",
  "banner.in": "Neu in {v}", "banner.soon": "Bald in {v}", "banner.new": "Neu", "banner.out": "Aether Launcher {v} ist da", "road.done": "Neu", "ph.h": "Dein Handy als Controller", "ph.p": "Ab Launcher 6.5.0. PC und Handy müssen im selben WLAN sein, höchstens zwei Handys gleichzeitig.", "ph.and.h": "Android", "ph.and.p": "Mit der App „Controller“: im Launcher unter Handy-Controller den QR-Code anzeigen und in der App scannen. Die Verbindung ist verschlüsselt. Mit Vibration, Layout-Editor und Leuchtleiste.", "ph.and.b": "App für Android laden (APK)", "ph.ios.h": "iPhone", "ph.ios.p": "Ohne App: „iPhone verbinden“ antippen, mit der Kamera scannen, Safari öffnet den Controller (ab iOS 16). Ohne Vibration und nicht verschlüsselt – nur im eigenen WLAN benutzen.",
  "nav.roadmap": "Roadmap",
  "nav.status": "Status",
@@ -201,6 +202,7 @@ de: {
  "dl.notes": "Versionshinweise"
 },
 en: {
+ "app.macall": "Download for Mac",
  "banner.in": "New in {v}", "banner.soon": "Coming in {v}", "banner.new": "New", "banner.out": "Aether Launcher {v} is here", "road.done": "New", "ph.h": "Your phone as a controller", "ph.p": "From launcher 6.5.0. PC and phone must be on the same Wi-Fi, two phones at most.", "ph.and.h": "Android", "ph.and.p": "With the “Controller” app: show the QR code in the launcher under phone controller and scan it in the app. The connection is encrypted. With vibration, layout editor and light bar.", "ph.and.b": "Get the Android app (APK)", "ph.ios.h": "iPhone", "ph.ios.p": "No app needed: tap “connect iPhone”, scan with the camera and Safari opens the controller (iOS 16 or newer). No vibration and not encrypted – use it on your own Wi-Fi only.",
  "nav.roadmap": "Roadmap",
  "nav.status": "Status",
