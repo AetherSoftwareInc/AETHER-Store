@@ -79,6 +79,10 @@ def download_info(asset):
     }
 
 
+# Anzeigenamen, die sich nicht aus dem Projektnamen ergeben
+NAMES = {"aether-lastsignal": "Aether: Last Signal"}
+
+
 def app_entries(repos):
     apps = []
     for repo in repos:
@@ -93,7 +97,7 @@ def app_entries(repos):
         if not release:
             continue
         key = repo["name"].strip().lower()
-        name = " ".join(re.sub("[-_]+", " ", repo["name"]).split())
+        name = NAMES.get(key) or " ".join(re.sub("[-_]+", " ", repo["name"]).split())
         topics = repo.get("topics") or []
         tab = "vault" if "vault" in key or any("vault" in t.lower() for t in topics) else (
             "spiele" if any(t.lower() in {"game", "games", "spiel", "spiele", "videogame"} for t in topics) else "aether"

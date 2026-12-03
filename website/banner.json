@@ -1,6 +1,10 @@
 {
  "version": "v6.5.0",
- "link": "launcher.html#handy",
- "de": "Controller am PC (PS4, PS5, Xbox) und dein Handy als Controller – mit passender App",
- "en": "PC controllers (PS4, PS5, Xbox) and your phone as a controller – with its own app"
+ "label": {
+  "de": "Jetzt da",
+  "en": "Out now"
+ },
+ "link": "app.html?id=aether-lastsignal",
+ "de": "Aether: Last Signal – unser erstes Spiel, kostenlos als Early Access",
+ "en": "Aether: Last Signal – our first game, free in early access"
 }

@@ -1,5 +1,18 @@
 [
  {
+  "id": "last-signal",
+  "state": "done",
+  "emoji": "📡",
+  "de": [
+   "Aether: Last Signal ist draußen",
+   "Unser erstes Spiel, kostenlos als Early Access für Windows und Mac."
+  ],
+  "en": [
+   "Aether: Last Signal is out",
+   "Our first game, free in early access for Windows and Mac."
+  ]
+ },
+ {
   "id": "handy-controller",
   "state": "done",
   "emoji": "📱",
@@ -101,19 +114,6 @@
   "en": [
    "Aether Drop",
    "Send files and screenshots between phone and PC."
-  ]
- },
- {
-  "id": "online-koop",
-  "state": "plan",
-  "emoji": "📡",
-  "de": [
-   "Online-Koop für Last Signal",
-   "Zu zweit spielen, ohne am selben PC zu sitzen."
-  ],
-  "en": [
-   "Online co-op for Last Signal",
-   "Play together without sharing one PC."
   ]
  },
  {

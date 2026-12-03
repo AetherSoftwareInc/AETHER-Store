@@ -48,7 +48,7 @@ const fillPix = (root = document) => $$("[data-pix]", root).forEach((e) => { if 
 const PALETTE = ["#8a3cff", "#3b8cff", "#22b86f", "#ff6a3d", "#e0489a", "#d9a41a"];
 const hash = (x) => [...String(x)].reduce((h, c) => (h * 31 + c.charCodeAt(0)) >>> 0, 7);
 const colorOf = (id) => PALETTE[hash(id) % PALETTE.length];
-const PIX_FOR = { "aether-replay": "clip", "aether-rig": "monitor", "aether-focus": "car", "aether-last-signal": "tower", "vault-password-manager": "shield", "aether-os": "monitor" };
+const PIX_FOR = { "aether-replay": "clip", "aether-rig": "monitor", "aether-focus": "car", "aether-last-signal": "tower", "aether-lastsignal": "tower", "vault-password-manager": "shield", "aether-os": "monitor" };
 
 /* Markdown (klein, sicher: erst escapen) */
 function md(src) {
@@ -101,7 +101,7 @@ function drawBanner() {
   const newer = latest && verNum(latest) > verNum(BANNER.version);
   const soon = latest && verNum(latest) < verNum(BANNER.version);
   const short = String(BANNER.version).replace(/^v/i, "");
-  $("b", bar).textContent = newer ? t("banner.new") : t(soon ? "banner.soon" : "banner.in", { v: short });
+  $("b", bar).textContent = newer ? t("banner.new") : (BANNER.label && BANNER.label[lang]) || t(soon ? "banner.soon" : "banner.in", { v: short });
   $("span", bar).textContent = newer ? t("banner.out", { v: latest.replace(/^v/i, "") }) : BANNER[lang] || BANNER.de;
   bar.href = newer ? "news.html" : soon ? "roadmap.html" : BANNER.link || "news.html";
   bar.hidden = false;
