@@ -17,6 +17,7 @@ const rpc = async (name, body) => {
 
 /* ---------- Roadmap ---------- */
 let items = [], votes = null;
+const RANK = { done: 0, next: 1, plan: 2 };
 function voter() {
   let id = ls.get("ae-voter");
   if (!id) { id = crypto.randomUUID(); ls.set("ae-voter", id); }
@@ -28,9 +29,9 @@ function drawRoad() {
   const card = (i) => {
     const [h, p] = de() ? i.de : i.en, done = mine.includes(i.id), n = votes?.[i.id] || 0;
     const vote = i.state === "plan" && votes ? `<p style="margin-top:14px"><button class="btn sm${done ? "" : " primary"}" type="button" data-vote="${esc(i.id)}"${done ? " disabled" : ""}>▲ ${done ? say("Abgestimmt", "Voted") : say("Will ich", "I want this")}</button> <span class="muted">${n} ${n === 1 ? say("Stimme", "vote") : say("Stimmen", "votes")}</span></p>` : "";
-    return `<div class="card"><div class="tags" style="margin-bottom:10px"><span class="tag ${i.state === "next" ? "new" : "soon"}">${i.state === "next" ? say("Im nächsten Update", "Next update") : say("Geplant", "Planned")}</span></div><h3>${esc(i.emoji)} ${esc(h)}</h3><p>${esc(p)}</p>${vote}</div>`;
+    return `<div class="card"><div class="tags" style="margin-bottom:10px"><span class="tag ${i.state === "plan" ? "soon" : "new"}">${i.state === "done" ? say("✓ Neu", "✓ New") : i.state === "next" ? say("Im nächsten Update", "Next update") : say("Geplant", "Planned")}</span></div><h3>${esc(i.emoji)} ${esc(h)}</h3><p>${esc(p)}</p>${vote}</div>`;
   };
-  $("#road").innerHTML = [...items].sort((a, b) => (a.state === b.state ? (votes?.[b.id] || 0) - (votes?.[a.id] || 0) : a.state === "next" ? -1 : 1)).map(card).join("");
+  $("#road").innerHTML = [...items].sort((a, b) => (a.state === b.state ? (votes?.[b.id] || 0) - (votes?.[a.id] || 0) : RANK[a.state] - RANK[b.state])).map(card).join("");
   const note = $("#road-note");
   note.hidden = votes !== null;
   note.textContent = say("Die Abstimmung startet bald.", "Voting starts soon.");

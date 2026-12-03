@@ -67,6 +67,7 @@ function md(src) {
 const NAV = [["nav.apps", "apps.html", ["apps", "app"]], ["nav.launcher", "launcher.html", ["launcher"]], ["nav.party", "party.html", ["party"]], ["nav.news", "news.html", ["news"]], ["nav.images", "bilder.html", ["bilder"]], ["nav.roadmap", "roadmap.html", ["roadmap"]], ["nav.status", "status.html", ["status"]], ["nav.about", "about.html", ["about"]]];
 function buildChrome() {
   $("#chrome-top").innerHTML = `<a class="skip" href="#main" data-i18n="skip"></a>
+  <a class="newsbar" id="newsbar" href="news.html" hidden><b></b><span></span><i aria-hidden="true">→</i></a>
   <header class="hdr" id="hdr"><div class="wrap">
     <a class="brand" href="index.html" aria-label="Aether Software"><img src="img/mark.png" alt=""><span>Aether Software</span></a>
     <nav class="nav" id="nav" aria-label="Menu">${NAV.map(([k, h, on]) => `<a href="${h}" class="${on.includes(page) ? "on" : ""}" data-i18n="${k}"></a>`).join("")}</nav>
@@ -89,6 +90,23 @@ function buildChrome() {
   $("#lb").addEventListener("click", () => $("#lb").classList.remove("open"));
 }
 
+/* ---------- Banner mit dem Neuesten ----------
+   Text steht in banner.json. Erscheint eine neuere Launcher-Version, zeigt das Banner von selbst diese an. */
+let BANNER = null;
+const verNum = (v) => String(v || "").replace(/^v/i, "").split(".").slice(0, 3).reduce((n, x) => n * 1000 + (parseInt(x, 10) || 0), 0);
+function drawBanner() {
+  const bar = $("#newsbar");
+  if (!bar || !BANNER) return;
+  const latest = CAT && CAT.store_latest ? CAT.store_latest.tag_name : "";
+  const newer = latest && verNum(latest) > verNum(BANNER.version);
+  const soon = latest && verNum(latest) < verNum(BANNER.version);
+  const short = String(BANNER.version).replace(/^v/i, "");
+  $("b", bar).textContent = newer ? t("banner.new") : t(soon ? "banner.soon" : "banner.in", { v: short });
+  $("span", bar).textContent = newer ? t("banner.out", { v: latest.replace(/^v/i, "") }) : BANNER[lang] || BANNER.de;
+  bar.href = newer ? "news.html" : soon ? "roadmap.html" : BANNER.link || "news.html";
+  bar.hidden = false;
+}
+
 /* ---------- Sprache ---------- */
 function applyLang() {
   document.documentElement.lang = lang;
@@ -100,6 +118,7 @@ function applyLang() {
   const sl = CAT && CAT.store_latest;
   const v = $("#ftr-ver"); if (v && sl) v.textContent = "Aether Launcher " + sl.tag_name;
   const m = $("#hero-meta"); if (m) m.textContent = (sl ? sl.tag_name + " · " : "") + t("home.meta");
+  drawBanner();
   fillPix();
 }
 
@@ -235,5 +254,6 @@ document.addEventListener("click", async (e) => {
 /* ---------- Start ---------- */
 buildChrome(); applyLang();
 loadCatalog().then((c) => { CAT = c; renderPage(); });
+fetch("banner.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((b) => { BANNER = b; drawBanner(); }).catch(() => { /* ohne Banner */ });
 if (!["apps", "app", "news", "launcher"].includes(page)) renderPage();
 })();

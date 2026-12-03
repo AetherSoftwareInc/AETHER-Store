@@ -1,5 +1,44 @@
 [
  {
+  "id": "handy-controller",
+  "state": "done",
+  "emoji": "📱",
+  "de": [
+   "Dein Handy als Controller",
+   "App für Android, am iPhone direkt in Safari. Mit eigenen Layouts und Leuchtleiste (ab 6.5.0)."
+  ],
+  "en": [
+   "Your phone as a controller",
+   "App for Android, Safari on iPhone. Custom layouts and light bar (6.5.0)."
+  ]
+ },
+ {
+  "id": "controller-am-pc",
+  "state": "done",
+  "emoji": "🕹️",
+  "de": [
+   "Controller am PC",
+   "PS4, PS5 und Xbox werden erkannt: Akku, Licht, PS5-Trigger und Vibration (Windows, ab 6.5.0)."
+  ],
+  "en": [
+   "PC controllers",
+   "PS4, PS5 and Xbox are detected: battery, lights, PS5 triggers and rumble (Windows, 6.5.0)."
+  ]
+ },
+ {
+  "id": "controller-modus",
+  "state": "done",
+  "emoji": "🛋️",
+  "de": [
+   "Controller-Modus",
+   "Der Launcher wie eine Konsole, mit vier Looks, Tastatur und Musik (ab 6.4.0)."
+  ],
+  "en": [
+   "Controller mode",
+   "The launcher as a console, with four looks, keyboard and music (6.4.0)."
+  ]
+ },
+ {
   "id": "smart-clips",
   "state": "next",
   "emoji": "✂️",

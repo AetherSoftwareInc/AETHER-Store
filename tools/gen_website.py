@@ -135,6 +135,14 @@ launcher = head("dl.h", "dl.p", '<p class="muted" id="dl-version" style="margin-
 <p class="fine" style="margin-top:22px"><a href="https://github.com/AetherSoftwareInc/AETHER-Store/releases" target="_blank" rel="noopener" data-i18n="dl.notes"></a> · <a href="https://github.com/AetherSoftwareInc/AETHER-Store/releases" target="_blank" rel="noopener" data-i18n="dl.all"></a></p>
 <div class="trust" style="justify-content:flex-start;margin-top:18px">%(trust)s</div></div></section>
 
+<section id="handy" style="padding-top:20px"><div class="wrap">
+  <div class="sec-head"><h2 data-i18n="ph.h"></h2><p data-i18n="ph.p"></p></div>
+  <div class="phone-card">
+    <div class="card"><h3 data-i18n="ph.and.h"></h3><p data-i18n="ph.and.p"></p><a class="btn primary" href="https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/controller-app/Aether-Controller.apk" data-i18n="ph.and.b"></a></div>
+    <div class="card"><h3 data-i18n="ph.ios.h"></h3><p data-i18n="ph.ios.p"></p></div>
+  </div>
+</div></section>
+
 <section class="alt" id="screens"><div class="wrap">
   <div class="sec-head"><h2 data-i18n="shots.h"></h2><p class="fine muted" data-i18n="shots.note"></p></div>
   <div class="gal">%(gal)s</div>

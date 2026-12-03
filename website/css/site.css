@@ -228,3 +228,13 @@ a.card:hover, .card.hov:hover { transform: none; box-shadow: 3px 3px 0 var(--a1)
 .nav > a { padding-left: 9px; padding-right: 9px; font-size: .98rem; }
 @media (min-width: 961px) and (max-width: 1240px) { .brand span { display: none; } .nav > a { padding-left: 7px; padding-right: 7px; font-size: .92rem; } .tools .btn { display: none; } }
 @media (max-width: 960px) { .nav > a { font-size: 1.25rem; padding: 14px; } }
+/* Banner mit dem Neuesten */
+.newsbar { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 4px 12px; padding: 8px 16px; text-align: center; color: #fff; font-size: .95rem; line-height: 1.4;
+  background: linear-gradient(90deg, #4b1fae, #8a3cff 35%, #3b8cff 65%, #4b1fae); background-size: 220% 100%; animation: newsflow 9s linear infinite; }
+.newsbar[hidden] { display: none; }
+.newsbar:hover { text-decoration: none; filter: brightness(1.12); }
+.newsbar b { background: #fff; color: #2a1270; padding: 0 10px; font-size: .85rem; font-weight: 800; letter-spacing: .02em; }
+.newsbar i { font-style: normal; }
+@keyframes newsflow { to { background-position: -220% 0; } }
+.phone-card { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
+.phone-card .card p { margin-bottom: 18px; }
