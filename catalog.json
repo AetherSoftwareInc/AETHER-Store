@@ -108,7 +108,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-03T14:47:15+00:00",
+ "generated_at": "2026-12-03T14:50:16+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -1692,6 +1692,13 @@
     "download_count": 0
    },
    {
+    "name": "Aether-Launcher-mac-arm64.zip",
+    "size": 9888354,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.3.0/Aether-Launcher-mac-arm64.zip",
+    "digest": "sha256:0d2e762d20246786a51e05d3a2f18c4d7d8de1982757485354a2cbc6eb6b17c2",
+    "download_count": 0
+   },
+   {
     "name": "Aether-Launcher-mac-intel.app.tar.gz",
     "size": 10106386,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.3.0/Aether-Launcher-mac-intel.app.tar.gz",
@@ -1710,6 +1717,13 @@
     "size": 10129549,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.3.0/Aether-Launcher-mac-intel.dmg",
     "digest": "sha256:6683d80619a47c006b77bc5691012eb2463179792e05b1698450cc4e4cc318c1",
+    "download_count": 0
+   },
+   {
+    "name": "Aether-Launcher-mac-intel.zip",
+    "size": 10107346,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.3.0/Aether-Launcher-mac-intel.zip",
+    "digest": "sha256:d1841a79ae00d83addb227abd47d0b7137cafe2bbbf5cecbd2f8a1beff032892",
     "download_count": 0
    },
    {
