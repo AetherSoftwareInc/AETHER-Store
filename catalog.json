@@ -75,7 +75,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-04T01:57:24+00:00",
+ "generated_at": "2026-12-04T13:39:06+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -303,7 +303,7 @@
        "size": 643728,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/theme-mitternacht-v1.0.0/mitternacht-4k.webp",
        "digest": "sha256:95ca629835aabd406e67dbc58ad88cb26390204f09923f96abf384b7d06ecdd1",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "manifest.json",
@@ -329,7 +329,7 @@
        "size": 70738,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/orbital-laeufer-v1.0.0/orbital.webp",
        "digest": "sha256:29dd5a6bf5b25c1a2b31fd442f218c4a76525889414eaaf02b2508cf870a8ba9",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "manifest.json",
@@ -526,98 +526,98 @@
        "size": 2976801,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/last-signal-story.mp4",
        "digest": "sha256:5ae4d584bd6111c5f5afcd2bb09bd2456894c5c1fa17abd66f95083ae291ce36",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "last-signal-teaser.mp4",
        "size": 6512731,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/last-signal-teaser.mp4",
        "digest": "sha256:97378728cd7a327512699307bd4bbc3b60320c8eac074136dfe86aeff6dd8e04",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "last-signal-trailer.jpg",
        "size": 72025,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/last-signal-trailer.jpg",
        "digest": "sha256:bf00ce1f90ab98841c814e8b4479efc06711af9ee36d9664022f7fbb657c64ce",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "last-signal-trailer2.mp4",
        "size": 4885837,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/last-signal-trailer2.mp4",
        "digest": "sha256:cb2af1329e557ee16fff239b8b80a47cb4098fa393df3ae747dd0e83d55642a7",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "replay-01-aufnahme.png",
        "size": 485428,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/replay-01-aufnahme.png",
        "digest": "sha256:1bdef2eb99bc0c54238a49edc0138f26d3c267f367e14e24fb36297c66023c6d",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "replay-02-galerie.png",
        "size": 603404,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/replay-02-galerie.png",
        "digest": "sha256:5ac1f9b6086026c157f67568e3384b3d15eeea681eaadde063f0815781a5f741",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "replay-03-editor.png",
        "size": 295751,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/replay-03-editor.png",
        "digest": "sha256:893418e5389bccbec66d895b7f9daf8e125a162e364541c9320005f8ce952e6f",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "replay-04-exporte.png",
        "size": 72466,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/replay-04-exporte.png",
        "digest": "sha256:80e7b1b6d1eff1d37341d1461660969d62cc5935669f272376530aa9cd0c1e05",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "replay-05-erfolge.png",
        "size": 111987,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/replay-05-erfolge.png",
        "digest": "sha256:4718d8d02277b6b974796143cc8f41b5d0cd83a59c1e9d48aadbd4e71f61939f",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "rig-1-mein-pc.png",
        "size": 197916,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/rig-1-mein-pc.png",
        "digest": "sha256:49aeb4118c793550139b49fe71d1b5c4dca740c0ee14470579fc3103bc72132d",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "rig-2-bibliothek.png",
        "size": 762248,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/rig-2-bibliothek.png",
        "digest": "sha256:39f049c44c39b48d9c6a426cb787869ef0887a78ee02ab5d943fd5ee105343bb",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "rig-3-laeuft-das-bei-mir.png",
        "size": 220028,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/rig-3-laeuft-das-bei-mir.png",
        "digest": "sha256:ef59a6b2aa11d25d9183feb9e0dacbf974b597b3d9e67f6ec988fe13f5c0684b",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "rig-4-boost.png",
        "size": 177268,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/rig-4-boost.png",
        "digest": "sha256:4f01f3c4f70488cc082408116fc8076a1ff87db4583f0236950d2370db8560ed",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "rig-5-aufraeumen.png",
        "size": 178573,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/medien-offline-v1.0.0/rig-5-aufraeumen.png",
        "digest": "sha256:1b03cb27be1398d8050869dffd41d14e766a9240f02775753e2284d0fc03f83e",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "manifest.json",
@@ -643,14 +643,14 @@
        "size": 370198,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/hintergrund-aurora-v1.0.0/aether-aurora-4k60.webm",
        "digest": "sha256:daf55ef8bef704041f7bd9a3b8813886d6044661bd34d6e70e3187c86a4e8b0b",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "aether-aurora-1080p60.mp4",
        "size": 1766718,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/hintergrund-aurora-v1.0.0/aether-aurora-1080p60.mp4",
        "digest": "sha256:d3bcbe8f00eb9f8dd111f47eed4f7c663b08938255eda781a116baabdfc67846",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "manifest.json",
@@ -676,21 +676,21 @@
        "size": 1781838,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-soundtrack-v1.0.0/polarlicht.opus",
        "digest": "sha256:6031afa478dd7214bd2e53eeeb551b4781e4c203d1eaca861ae950d314265294",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "ruhige-umlaufbahn.opus",
        "size": 2035152,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-soundtrack-v1.0.0/ruhige-umlaufbahn.opus",
        "digest": "sha256:e51d9e480714ce8ebc01db87287a2da28a729295e210ed292422f970103fee63",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "ferne-kueste.opus",
        "size": 1592028,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-soundtrack-v1.0.0/ferne-kueste.opus",
        "digest": "sha256:02123d8b4ca985b759064b27315a5632c8be5a60f209cf7bdec23f6ff7d98053",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "manifest.json",
@@ -716,42 +716,42 @@
        "size": 497964,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/hilfe-launcher.mp4",
        "digest": "sha256:ff3f49a88cc2eef822be5929fb451c068dabb984f6e6ed7be198fc33e0f45308",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "hilfe-launcher.vtt",
        "size": 528,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/hilfe-launcher.vtt",
        "digest": "sha256:61d8d91d51046d553a74f9c2e29c6440665dc8bc23b0bf339902d29d9cae4af7",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "hilfe-replay.mp4",
        "size": 551088,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/hilfe-replay.mp4",
        "digest": "sha256:f0e06f946f02070ea85fd0a5591ba2856552379d0c0769666a501df989e57b5b",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "hilfe-replay.vtt",
        "size": 470,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/hilfe-replay.vtt",
        "digest": "sha256:fe8d5ed1592ef2abbde1ca64a5996ba32af73b2b59420b4be5581b0b2db5fd80",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "hilfe-rig.mp4",
        "size": 609981,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/hilfe-rig.mp4",
        "digest": "sha256:5410cf867186999e749d4cb12bd1ceb011da1d8a56c9582ac68a953ff82d8c48",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "hilfe-rig.vtt",
        "size": 453,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-offline-hilfe-v1.0.0/hilfe-rig.vtt",
        "digest": "sha256:f60bbcd5be2ea2181cd8f7cdcd808bb2d9f98dd0897c551ba882140d94c454c5",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "manifest.json",
@@ -1723,7 +1723,7 @@
     "size": 15118244,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/Aether-Launcher-Setup.exe",
     "digest": "sha256:6767129a34bcaf25b3261e3ffadcd2d95305d4e666fb15820c78b4f8dc8e067b",
-    "download_count": 3
+    "download_count": 4
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe",
@@ -1744,7 +1744,7 @@
     "size": 1593,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/latest.json",
     "digest": "sha256:0d19ea26c00ea40c26fff11c8780e8fe6d1d1c896c7fdff36a2068bdbc1513aa",
-    "download_count": 9
+    "download_count": 16
    }
   ]
  }
