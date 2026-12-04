@@ -75,7 +75,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-04T13:39:06+00:00",
+ "generated_at": "2026-12-04T21:38:40+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -114,7 +114,7 @@
        "size": 41137931,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal/releases/download/v0.23.0/AETHER-Last-Signal-windows.zip",
        "digest": "sha256:122dd83cafc0f727969d9d1cd38981695f382ff45c7d02a51cb3304c8a406eb5",
-       "download_count": 3
+       "download_count": 4
       }
      ]
     }
@@ -154,7 +154,7 @@
        "size": 21877866,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.3.0/AETHER-Replay.exe",
        "digest": "sha256:81184433f271eadafd439cf2a4aac2c589ca5a3a515c3aa6412cccf83efb14f2",
-       "download_count": 3
+       "download_count": 4
       }
      ]
     },
@@ -811,7 +811,7 @@
        "size": 24416006,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Rig/releases/download/v1.1.1/AETHER-Rig.exe",
        "digest": "sha256:ac5f1ebfad1a3e56ede32c1f523700b9b9da3378e70e265ec6148108a63f93d2",
-       "download_count": 3
+       "download_count": 4
       }
      ]
     },
@@ -962,7 +962,7 @@
        "size": 33397339,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Focus/releases/download/v1.1.0/AETHER-Focus.exe",
        "digest": "sha256:6e2e9c7e43333faa76449240b215b126962bc36036f8bdc36abb6352a4c65e76",
-       "download_count": 3
+       "download_count": 4
       }
      ]
     },
@@ -1068,7 +1068,7 @@
        "size": 81500207,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Navigation/releases/download/v26/AETHER-v26.exe",
        "digest": "sha256:f649dcf139919a561200d9e6e506764f78c322b189bdd7b869cad10bd793fcef",
-       "download_count": 3
+       "download_count": 4
       }
      ]
     }
@@ -1101,7 +1101,7 @@
        "size": 20523546,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Minecraft-Markt/releases/download/RELESE/Minecraft.Market.exe",
        "digest": "sha256:851c40aec7efeece1cfea896e04a14e4a9519f452482945e9c60d890c284dc3d",
-       "download_count": 7
+       "download_count": 8
       }
      ]
     }
@@ -1134,7 +1134,7 @@
        "size": 37820540,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-OS/releases/download/RELESE/AetherLauncher.exe",
        "digest": "sha256:bdb8c28fe2e337a0d4c389acf7d8a69ceefd783790db9f0575bfb6c8c0d82454",
-       "download_count": 8
+       "download_count": 9
       }
      ]
     }
@@ -1167,7 +1167,7 @@
        "size": 41440622,
        "browser_download_url": "https://github.com/AetherSoftwareInc/VAULT-PassWord-Manager/releases/download/1.1.1.0/VAULT.exe",
        "digest": "sha256:dff323eb2537a8a7e95778ea19c57265640fcbbcf3786be20e926d7de2821614",
-       "download_count": 7
+       "download_count": 8
       }
      ]
     }
@@ -1200,7 +1200,7 @@
        "size": 109720370,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Bany-AI/releases/download/v3.3.3/JarvisAgent.exe",
        "digest": "sha256:3b537251d7d8bccdac73cc57ce6442a2438535902164e9fa95a0399b10f6df40",
-       "download_count": 20
+       "download_count": 21
       }
      ]
     },
@@ -1368,7 +1368,7 @@
     "game"
    ],
    "stars": 0,
-   "downloads": 3,
+   "downloads": 4,
    "icon_emoji": "🎮",
    "shots": [],
    "beta_only": false,
@@ -1403,7 +1403,7 @@
     "windows"
    ],
    "stars": 0,
-   "downloads": 3,
+   "downloads": 4,
    "icon_emoji": "📦",
    "shots": [
     {
@@ -1481,7 +1481,7 @@
     "windows"
    ],
    "stars": 0,
-   "downloads": 3,
+   "downloads": 4,
    "icon_emoji": "📦",
    "shots": [
     {
@@ -1560,7 +1560,7 @@
     "windows"
    ],
    "stars": 0,
-   "downloads": 3,
+   "downloads": 4,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -1588,7 +1588,7 @@
    "language": "Kotlin",
    "topics": [],
    "stars": 0,
-   "downloads": 3,
+   "downloads": 4,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -1616,7 +1616,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 7,
+   "downloads": 8,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -1644,7 +1644,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 8,
+   "downloads": 9,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -1672,7 +1672,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 7,
+   "downloads": 8,
    "icon_emoji": "🛡️",
    "shots": [],
    "beta_only": false,
@@ -1700,7 +1700,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 20,
+   "downloads": 21,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -1744,7 +1744,7 @@
     "size": 1593,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/latest.json",
     "digest": "sha256:0d19ea26c00ea40c26fff11c8780e8fe6d1d1c896c7fdff36a2068bdbc1513aa",
-    "download_count": 16
+    "download_count": 20
    }
   ]
  }
