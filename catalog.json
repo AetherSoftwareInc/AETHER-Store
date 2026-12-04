@@ -75,7 +75,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-03T23:23:54+00:00",
+ "generated_at": "2026-12-04T01:57:24+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -107,14 +107,14 @@
        "size": 64364436,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal/releases/download/v0.23.0/AETHER-Last-Signal-macOS.zip",
        "digest": "sha256:c40e43262ae654e40db46f82031a378ddd0c07e27e74d3cfe78a258b7f8d0d04",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "AETHER-Last-Signal-windows.zip",
        "size": 41137931,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal/releases/download/v0.23.0/AETHER-Last-Signal-windows.zip",
        "digest": "sha256:122dd83cafc0f727969d9d1cd38981695f382ff45c7d02a51cb3304c8a406eb5",
-       "download_count": 0
+       "download_count": 3
       }
      ]
     }
@@ -1368,7 +1368,7 @@
     "game"
    ],
    "stars": 0,
-   "downloads": 0,
+   "downloads": 3,
    "icon_emoji": "🎮",
    "shots": [],
    "beta_only": false,
@@ -1723,28 +1723,28 @@
     "size": 15118244,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/Aether-Launcher-Setup.exe",
     "digest": "sha256:6767129a34bcaf25b3261e3ffadcd2d95305d4e666fb15820c78b4f8dc8e067b",
-    "download_count": 1
+    "download_count": 3
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe",
     "size": 12994897,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/Aether-Launcher-windows-x64-setup.exe",
     "digest": "sha256:09ae552d6c9ef75c5f44b1dc9e870027ac7a13110a9ef4ba1868e19ec45ccefc",
-    "download_count": 1
+    "download_count": 2
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe.sig",
     "size": 448,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/Aether-Launcher-windows-x64-setup.exe.sig",
     "digest": "sha256:9605080f8fb2bb26ede6b5cb474f28330d95ea85155a95ac22f70cbb44acf652",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "latest.json",
     "size": 1593,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/latest.json",
     "digest": "sha256:0d19ea26c00ea40c26fff11c8780e8fe6d1d1c896c7fdff36a2068bdbc1513aa",
-    "download_count": 5
+    "download_count": 9
    }
   ]
  }
