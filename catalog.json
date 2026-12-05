@@ -75,7 +75,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-05T11:46:15+00:00",
+ "generated_at": "2026-12-05T19:33:17+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -1257,7 +1257,7 @@
        "size": 109509659,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Bany-AI/releases/download/v3.0.6/JarvisAgent.exe",
        "digest": "sha256:81bfe9353260a767fd48d6ff0e80b9cf5b0a5a468527f2639f59ec9984993091",
-       "download_count": 5
+       "download_count": 6
       }
      ]
     },
@@ -1276,7 +1276,7 @@
        "size": 109508453,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Bany-AI/releases/download/v3.0.4/JarvisAgent.exe",
        "digest": "sha256:63bc37fc5016503344124a8972d0ae30662d0c05abc4f591f6408ec2c5c2c1ec",
-       "download_count": 2
+       "download_count": 3
       }
      ]
     },
@@ -1295,7 +1295,7 @@
        "size": 48240535,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Bany-AI/releases/download/v2.9.1/Bany-Ai-BETA.exe",
        "digest": "sha256:43c3f100cfd80341f1660bc9fd276e45c1241f9f8ee9a2923416947850654e9a",
-       "download_count": 24
+       "download_count": 25
       }
      ]
     },
@@ -1314,7 +1314,7 @@
        "size": 48241338,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Bany-AI/releases/download/KI/AI/Bany-Ai-BETA.exe",
        "digest": "sha256:f722ec927526c010eb5d85db00e601d7b99259662fd3d1d9e6edcf1f27559dcf",
-       "download_count": 7
+       "download_count": 8
       },
       {
        "name": "Bany.AI.BETA.zip",
@@ -1744,7 +1744,7 @@
     "size": 1593,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/latest.json",
     "digest": "sha256:0d19ea26c00ea40c26fff11c8780e8fe6d1d1c896c7fdff36a2068bdbc1513aa",
-    "download_count": 25
+    "download_count": 26
    }
   ]
  }
