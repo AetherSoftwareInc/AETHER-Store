@@ -75,7 +75,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-06T01:10:15+00:00",
+ "generated_at": "2026-12-07T20:29:55+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -1709,42 +1709,42 @@
   }
  ],
  "store_latest": {
-  "tag_name": "v6.5.0",
-  "name": "Aether Launcher 6.5.0",
-  "body": "# Aether Launcher 6.5.0\n\n- Android-Handy als Controller nutzen. Die Zusatz-App „Controller“ lässt sich per QR-Code koppeln. Die Verbindung im Heimnetz ist verschlüsselt.\n- Ab iOS 16 öffnet der QR-Code den Controller direkt in Safari. Im eigenen Heimnetz nutzbar. Vibration, Neigung und Live-Bearbeitung am iPhone sind ausgenommen.\n- Controller-Layout am PC oder am Android-Handy live bearbeiten, Änderungen rückgängig machen oder das Layout zurücksetzen.\n- Leuchtleiste am Handy mit Vorlagen für PS5, PS4, Xbox und Gaming-RGB sowie weiteren Effekten.\n- „Controller am PC“ für PS4-, PS5- und Xbox-Controller mit Akkuanzeige, Licht, PS5-Triggern und Vibrationstest. Diese Seite ist Windows vorbehalten.\n- Aufgeräumtes Menü im Controller-Modus.\n\nWindows x64 ist zuerst verfügbar. Die Mac-Pakete folgen in diesem Release.\r\n",
-  "html_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/tag/v6.5.0",
-  "published_at": "2026-12-03T22:59:11Z",
-  "created_at": "2026-12-03T22:45:38Z",
+  "tag_name": "v6.5.1",
+  "name": "Aether Launcher 6.5.1",
+  "body": "# Aether Launcher 6.5.1\n\n- „Controller am PC“ zeigt live die beiden Triggerwege, Tasten und Sticks eines verbundenen Controllers mit Standardbelegung.\n- In der Simulation lassen sich L2 und R2 direkt in der Vorschau ausprobieren.\n- Vier Vorlagen für adaptive DualSense-Trigger sowie feinere Einstellungen für Stärke, Einsatzpunkt und L2/R2.\n- Die Vorschau zeigt die konfigurierte Lichtfarbe und markiert den Einsatzpunkt des Effekts.\n\nDas Controller-Werkzeug ist unter Windows verfügbar.\r\n",
+  "html_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/tag/v6.5.1",
+  "published_at": "2026-12-07T20:29:37Z",
+  "created_at": "2026-12-06T01:10:15Z",
   "prerelease": false,
   "draft": false,
   "assets": [
    {
     "name": "Aether-Launcher-Setup.exe",
-    "size": 15118244,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/Aether-Launcher-Setup.exe",
-    "digest": "sha256:6767129a34bcaf25b3261e3ffadcd2d95305d4e666fb15820c78b4f8dc8e067b",
-    "download_count": 4
+    "size": 15162615,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.1/Aether-Launcher-Setup.exe",
+    "digest": "sha256:04a9d243ed7851ffa8e67b1ae39ded8fb6143e6f3b847c0a7083f084116c3c48",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe",
-    "size": 12994897,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/Aether-Launcher-windows-x64-setup.exe",
-    "digest": "sha256:09ae552d6c9ef75c5f44b1dc9e870027ac7a13110a9ef4ba1868e19ec45ccefc",
-    "download_count": 2
+    "size": 13039274,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.1/Aether-Launcher-windows-x64-setup.exe",
+    "digest": "sha256:d262bd9c70745a90e6088996965f1bbc2a28e16d49a54b1fad5d3c1b6da1acee",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe.sig",
     "size": 448,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/Aether-Launcher-windows-x64-setup.exe.sig",
-    "digest": "sha256:9605080f8fb2bb26ede6b5cb474f28330d95ea85155a95ac22f70cbb44acf652",
-    "download_count": 1
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.1/Aether-Launcher-windows-x64-setup.exe.sig",
+    "digest": "sha256:aa474ed2c9f8a9d3c9781f969e84ef3443fa1328528d697bba38877603e4c8ec",
+    "download_count": 0
    },
    {
     "name": "latest.json",
-    "size": 1593,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.0/latest.json",
-    "digest": "sha256:0d19ea26c00ea40c26fff11c8780e8fe6d1d1c896c7fdff36a2068bdbc1513aa",
-    "download_count": 27
+    "size": 1249,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.1/latest.json",
+    "digest": "sha256:e20b274a680eddf59dc5db5c7e34b959b14b14ee2e1c4a418c763471f9c9043e",
+    "download_count": 0
    }
   ]
  }
