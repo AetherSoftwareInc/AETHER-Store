@@ -75,7 +75,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-07T21:43:28+00:00",
+ "generated_at": "2026-12-07T21:43:50+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -1711,7 +1711,7 @@
  "store_latest": {
   "tag_name": "v6.5.2",
   "name": "Aether Launcher 6.5.2",
-  "body": "# Aether Launcher 6.5.2\n\n- Das Controller-Menü hat feste Bereiche für Spielen, Community und System, bis zu drei angeheftete Favoriten und Statusanzeigen für Downloads, Freunde und Handy-Controller.\n- Unter Windows lassen sich L2 und R2 am DualSense getrennt einstellen und als Profile pro Spiel speichern. Beim Start eines erkannten Spiels aktiviert der Launcher das Profil und kehrt danach zum Standard zurück.\n- Neue Trigger-Vorlagen, stufenlose Simulation und ein fünfsekündiger Test am verbundenen DualSense.\r\n\nWindows x64 ist zuerst verfügbar. Die Mac-Pakete folgen in diesem Release.\r\n",
+  "body": "# Aether Launcher 6.5.2\n\n- Das Controller-Menü hat feste Bereiche für Spielen, Community und System, bis zu drei angeheftete Favoriten und Statusanzeigen für Downloads, Freunde und Handy-Controller.\n- Unter Windows lassen sich L2 und R2 am DualSense getrennt einstellen und als Profile pro Spiel speichern. Beim Start eines erkannten Spiels aktiviert der Launcher das Profil und kehrt danach zum Standard zurück.\n- Neue Trigger-Vorlagen, stufenlose Simulation und ein fünfsekündiger Test am verbundenen DualSense.\r\n\nVerfügbar für Windows x64 und für macOS auf Apple Silicon und Intel.\r\n",
   "html_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/tag/v6.5.2",
   "published_at": "2026-12-07T21:15:52Z",
   "created_at": "2026-12-07T20:29:55Z",
