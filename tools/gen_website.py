@@ -3,12 +3,22 @@
 Texte stehen in website/js/i18n.js (Deutsch + Englisch), Daten kommen zur Laufzeit aus catalog.json.
 Aufruf:  python tools/gen_website.py [ausgabeordner]
 """
+import hashlib
 import os
 import sys
 
 OUT = sys.argv[1] if len(sys.argv) > 1 else "website"
 SITE = "https://aethersoftwareinc.github.io/AETHER-Store/"
 DLB = "https://github.com/AetherSoftwareInc/AETHER-Store/releases/latest/download/"
+SRC = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "website")
+
+
+def stamp(rel):
+    """Kurzer Stempel aus dem Dateiinhalt: nach einer Änderung lädt der Browser die Datei neu statt die alte aus dem Speicher zu nehmen."""
+    try:
+        return rel + "?v=" + hashlib.md5(open(os.path.join(SRC, rel), "rb").read().replace(b"\r\n", b"\n")).hexdigest()[:8]
+    except OSError:
+        return rel
 
 
 def page(name, page_id, title_key, body, desc="Aether – Spiele, Apps und Freunde an einem Ort. Der kostenlose Aether Launcher für Windows und Mac.", script=""):
@@ -24,7 +34,7 @@ def page(name, page_id, title_key, body, desc="Aether – Spiele, Apps und Freun
 <meta property="og:type" content="website"><meta property="og:title" content="Aether"><meta property="og:description" content="%(desc)s"><meta property="og:image" content="%(site)simg/og.png"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="%(site)simg/og.png">
 <link rel="icon" type="image/png" sizes="64x64" href="img/favicon-64.png">
 <link rel="apple-touch-icon" href="img/icon.png">
-<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="%(css)s">
 </head>
 <body data-page="%(pid)s"%(tk)s>
 <div id="chrome-top"></div>
@@ -32,12 +42,13 @@ def page(name, page_id, title_key, body, desc="Aether – Spiele, Apps und Freun
 %(body)s
 </main>
 <div id="chrome-bottom"></div>
-<script src="js/i18n.js"></script>
-<script src="js/site.js"></script>%(extra)s
+<script src="%(i18n)s"></script>
+<script src="%(js)s"></script>%(extra)s
 </body>
 </html>
 """ % {"desc": desc, "site": SITE, "pid": page_id, "tk": tk, "body": body,
-         "extra": '\n<script src="js/%s"></script>' % script if script else ""}
+         "css": stamp("css/site.css"), "i18n": stamp("js/i18n.js"), "js": stamp("js/site.js"),
+         "extra": '\n<script src="%s"></script>' % stamp("js/" + script) if script else ""}
     os.makedirs(OUT, exist_ok=True)
     open(os.path.join(OUT, name), "w", encoding="utf-8", newline="\n").write(html)
 
