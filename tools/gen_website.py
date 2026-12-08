@@ -74,6 +74,15 @@ def check(i):
 
 SHOTS = [("entdecken", "shots.1"), ("apps", "shots.2"), ("bibliothek", "shots.3"), ("controller", "shots.4")]
 HOME_HTML = """
+<section class="wr-sec"><div class="wrap">
+  <div class="wr-announce">
+    <div class="wr-an-text"><span class="wr-an-kicker"><i></i><span id="wr-kicker" data-i18n="wr.kicker"></span></span><h2><span data-i18n="wr.h"></span> <span id="wr-year"></span></h2>
+      <p id="wr-p" data-i18n="wr.p"></p></div>
+    <div class="wr-timer" id="wr-timer" role="timer"><div><b data-part="d">0</b><small data-i18n="wr.t.d"></small></div><div><b data-part="h">0</b><small data-i18n="wr.t.h"></small></div><div><b data-part="m">0</b><small data-i18n="wr.t.m"></small></div><div><b data-part="s">0</b><small data-i18n="wr.t.s"></small></div></div>
+    <div class="wr-an-actions"><a class="wr-an-btn" href="aether-launcher://rueckblick" data-i18n="wr.open"></a><span class="wr-an-note" data-i18n-html="wr.note"></span></div>
+  </div>
+</div></section>
+
 <section class="hero3">
   <div class="wrap">
     <h1 data-i18n="home.h1b"></h1>

@@ -107,8 +107,33 @@ function drawBanner() {
   bar.hidden = false;
 }
 
+/* ---------- Ankündigung Jahresrückblick: derselbe Timer wie im Launcher ---------- */
+let wrOut = null;
+function wrTick() {
+  const box = $("#wr-timer"); if (!box) return;
+  const now = new Date(), out = now.getMonth() === 0 || (now.getMonth() === 11 && now.getDate() === 31);
+  if (out !== wrOut) {
+    const first = wrOut === null; wrOut = out;
+    $("#wr-kicker").dataset.i18n = out ? "wr.kicker.out" : "wr.kicker";
+    $("#wr-p").dataset.i18n = out ? "wr.p.out" : "wr.p";
+    $("#wr-year").textContent = now.getMonth() === 0 ? now.getFullYear() - 1 : now.getFullYear();
+    box.hidden = out;
+    if (!first) applyLang();
+  }
+  if (out) return;
+  const s = Math.max(0, Math.floor((new Date(now.getFullYear(), 11, 31) - now) / 1000)), two = (n) => String(n).padStart(2, "0");
+  const text = { d: String(Math.floor(s / 86400)), h: two(Math.floor(s / 3600) % 24), m: two(Math.floor(s / 60) % 60), s: two(s % 60) };
+  for (const key of Object.keys(text)) {
+    const part = $(`[data-part="${key}"]`, box);
+    if (!part || part.textContent === text[key]) continue;
+    part.textContent = text[key];
+    part.classList.remove("tick"); void part.offsetWidth; part.classList.add("tick");
+  }
+}
+
 /* ---------- Sprache ---------- */
 function applyLang() {
+  wrTick();
   document.documentElement.lang = lang;
   $$("[data-i18n]").forEach((e) => { e.textContent = t(e.dataset.i18n); });
   $$("[data-i18n-html]").forEach((e) => { e.innerHTML = t(e.dataset.i18nHtml); });
@@ -253,6 +278,7 @@ document.addEventListener("click", async (e) => {
 
 /* ---------- Start ---------- */
 buildChrome(); applyLang();
+if ($("#wr-timer")) setInterval(wrTick, 1000);
 loadCatalog().then((c) => { CAT = c; renderPage(); });
 fetch("banner.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((b) => { BANNER = b; drawBanner(); }).catch(() => { /* ohne Banner */ });
 if (!["apps", "app", "news", "launcher"].includes(page)) renderPage();

@@ -238,3 +238,38 @@ a.card:hover, .card.hov:hover { transform: none; box-shadow: 3px 3px 0 var(--a1)
 @keyframes newsflow { to { background-position: -220% 0; } }
 .phone-card { display: grid; gap: 22px; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); }
 .phone-card .card p { margin-bottom: 18px; }
+
+/* ---------- Ankündigung Jahresrückblick mit Live-Timer ----------
+   Dieser Block steht wortgleich im Launcher (web/css/features/wrapped.css)
+   und auf der Website (website/css/site.css). Änderungen bitte an beiden Stellen. */
+.wr-announce { position: relative; overflow: hidden; isolation: isolate; box-sizing: border-box; display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 22px 34px; padding: 30px 34px; margin: 0 0 22px; border-radius: 26px; color: #fff; text-align: left; border: 1px solid rgba(255, 255, 255, .16); background: radial-gradient(110% 150% at 0% 0%, #7c3aed 0%, rgba(124, 58, 237, 0) 58%), radial-gradient(110% 150% at 100% 100%, #db2777 0%, rgba(219, 39, 119, 0) 56%), #140a2e; box-shadow: 0 20px 54px rgba(124, 58, 237, .30); }
+.wr-announce, .wr-announce h2, .wr-announce p, .wr-announce b, .wr-announce small, .wr-an-btn { font-family: "Segoe UI Variable Display", "Segoe UI", system-ui, -apple-system, sans-serif; }
+.wr-announce::before { content: ""; position: absolute; inset: -40px; z-index: -1; opacity: .5; background-image: radial-gradient(rgba(255, 255, 255, .55) 1.2px, transparent 1.6px); background-size: 34px 34px; -webkit-mask-image: linear-gradient(115deg, transparent 20%, #000 100%); mask-image: linear-gradient(115deg, transparent 20%, #000 100%); animation: wr-an-drift 26s linear infinite; }
+.wr-announce::after { content: ""; position: absolute; z-index: -1; width: 340px; height: 340px; right: -90px; top: -150px; border-radius: 50%; background: radial-gradient(circle, rgba(253, 224, 71, .34), rgba(253, 224, 71, 0) 68%); animation: wr-an-glow 5s ease-in-out infinite alternate; }
+.wr-an-kicker { display: inline-flex; align-items: center; gap: 8px; padding: 5px 13px; border-radius: 999px; background: rgba(255, 255, 255, .15); font-size: 12px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #fff; }
+.wr-an-kicker i { width: 8px; height: 8px; border-radius: 50%; background: #fde047; box-shadow: 0 0 0 0 rgba(253, 224, 71, .7); animation: wr-an-pulse 1.6s ease-out infinite; }
+.wr-announce h2 { margin: 14px 0 8px; padding: 0; font-size: clamp(26px, 3.3vw, 40px); line-height: 1.06; font-weight: 800; letter-spacing: -.02em; color: #fff; text-shadow: none; text-transform: none; max-width: none; }
+.wr-announce p { margin: 0; max-width: 48ch; font-size: 15px; line-height: 1.5; color: rgba(255, 255, 255, .8); }
+.wr-timer { display: grid; grid-template-columns: repeat(4, minmax(78px, 1fr)); gap: 10px; }
+.wr-timer > div { padding: 15px 8px 11px; border-radius: 17px; text-align: center; background: rgba(8, 4, 24, .58); border: 1px solid rgba(255, 255, 255, .17); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .10); }
+.wr-timer b { display: block; font-size: clamp(30px, 3.8vw, 46px); line-height: 1; font-weight: 800; font-variant-numeric: tabular-nums; letter-spacing: -.01em; color: #fff; }
+.wr-timer b.tick { animation: wr-an-tick .45s ease-out; }
+.wr-timer small { display: block; margin-top: 7px; font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: rgba(255, 255, 255, .72); }
+.wr-an-actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
+.wr-an-btn { display: inline-flex; align-items: center; gap: 8px; padding: 12px 22px; border: 0; border-radius: 999px; cursor: pointer; text-decoration: none; font-size: 15px; font-weight: 700; color: #1b0b3a; background: #fff; box-shadow: 0 8px 22px rgba(0, 0, 0, .28); transition: transform .15s ease, box-shadow .15s ease; }
+.wr-an-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(0, 0, 0, .34); color: #1b0b3a; }
+.wr-an-btn.ghost { color: #fff; background: rgba(255, 255, 255, .14); box-shadow: none; border: 1px solid rgba(255, 255, 255, .28); }
+.wr-an-btn.ghost:hover { color: #fff; background: rgba(255, 255, 255, .22); }
+.wr-an-note { font-size: 13px; color: rgba(255, 255, 255, .72); }
+.wr-an-note a { color: #fff; text-decoration: underline; }
+@keyframes wr-an-drift { to { transform: translate(34px, 34px); } }
+@keyframes wr-an-glow { to { transform: scale(1.18); opacity: .7; } }
+@keyframes wr-an-pulse { to { box-shadow: 0 0 0 9px rgba(253, 224, 71, 0); } }
+@keyframes wr-an-tick { from { transform: translateY(-5px); opacity: .55; } }
+@media (max-width: 900px) { .wr-announce { grid-template-columns: 1fr; padding: 24px 20px; } .wr-timer { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; } }
+@media (prefers-reduced-motion: reduce) { .wr-announce::before, .wr-announce::after, .wr-an-kicker i, .wr-timer b.tick { animation: none; } }
+body.lite .wr-announce::before, body.lite .wr-announce::after, body.lite .wr-an-kicker i, body.lite .wr-timer b.tick { animation: none; }
+/* nur Website */
+.wr-sec { padding: 26px 0 0; }
+.wr-timer[hidden] { display: none; }
+.wr-an-btn:hover { text-decoration: none; }
