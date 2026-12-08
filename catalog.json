@@ -75,7 +75,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-08T04:58:25+00:00",
+ "generated_at": "2026-12-08T16:20:03+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -1723,7 +1723,7 @@
     "size": 10053702,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.2/Aether-Launcher-mac-arm64.app.tar.gz",
     "digest": "sha256:d1224ab98aede07c1b4046c0ba16864a5c99e8c0dbfb5380aaf7e00f1d75f148",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-mac-arm64.app.tar.gz.sig",
@@ -1800,7 +1800,7 @@
     "size": 2614,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v6.5.2/latest.json",
     "digest": "sha256:934c019c7d38e61715c5eaac2392dab6bf40a2451bc900b9ecb9d3f588cf6492",
-    "download_count": 3
+    "download_count": 5
    }
   ]
  }
