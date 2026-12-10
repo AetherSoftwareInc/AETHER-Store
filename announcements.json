@@ -4,6 +4,14 @@
   "news": [
     {
       "kind": "news",
+      "emoji": "🏠",
+      "pinned": false,
+      "ts": 1796940158827,
+      "title": "Aether Home 0.9.34 für Android",
+      "body": "Unser Sprachassistent und Smart-Display: Fast Drop v2 (neues Menü, Verbinden per Antippen, Empfangsbestätigung, mehrere Dateien auf einmal), Fernbedienung vom Handy, Fragen an die Kamera wie „Was halte ich in meiner Hand?“, sanfter Wecker mit Musik, Einschlaf-Timer, Morgen-Briefing, Songtexte und Fotogalerie. Download: github.com/AetherSoftwareInc/Aether-Home/releases/latest"
+    },
+    {
+      "kind": "news",
       "emoji": "📡",
       "pinned": true,
       "ts": 1796340208336,
