@@ -75,7 +75,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-10T05:07:16+00:00",
+ "generated_at": "2026-12-10T20:47:36+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -87,38 +87,335 @@
    "language": "Kotlin",
    "topics": [],
    "stargazers_count": 0,
-   "pushed_at": "2026-12-10T01:03:24Z",
+   "pushed_at": "2026-12-10T16:19:30Z",
    "releases": [
     {
-     "tag_name": "v0.2.5",
-     "name": "Aether Home 0.2.5",
-     "body": "**Aether Home 0.2.5** (Build 105, Branch `ccr-49447db3-wkhic5`)\n\n- **aether-home-0.2.5.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.2.5-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
-     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.2.5",
-     "published_at": "2026-12-10T01:03:24Z",
-     "created_at": "2026-12-10T01:00:21Z",
+     "tag_name": "v0.9.30",
+     "name": "Aether Home 0.9.30",
+     "body": "**Aether Home 0.9.30** (Build 130, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.30.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.30-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.30",
+     "published_at": "2026-12-10T16:19:30Z",
+     "created_at": "2026-12-10T16:12:19Z",
      "prerelease": false,
      "draft": false,
      "assets": [
       {
-       "name": "aether-home-0.2.5-release-unsigned.apk",
-       "size": 50368142,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.2.5/aether-home-0.2.5-release-unsigned.apk",
-       "digest": "sha256:cf450479c5aa4e74c578273375fa6fa90bba5081a9b5a0423ad4d75a280070a5",
-       "download_count": 0
+       "name": "aether-home-0.9.30-release-unsigned.apk",
+       "size": 75960593,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.30/aether-home-0.9.30-release-unsigned.apk",
+       "digest": "sha256:42185ed4ca30794918cfcfa2de5f6fa871695e98b3317bd4d79f1fad4641737f",
+       "download_count": 1
       },
       {
-       "name": "aether-home-0.2.5.apk",
-       "size": 68514240,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.2.5/aether-home-0.2.5.apk",
-       "digest": "sha256:64037607c23e455ba04e6cbf58c841c9763aa70a13df250e8056113575601445",
-       "download_count": 0
+       "name": "aether-home-0.9.30.apk",
+       "size": 103308673,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.30/aether-home-0.9.30.apk",
+       "digest": "sha256:d0523278cee1c87433a4142976710b542bf968cf55aa402e60b408edaa191e16",
+       "download_count": 1
       },
       {
        "name": "update.json",
-       "size": 345,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.2.5/update.json",
-       "digest": "sha256:3a487cda4249661d0ac9688fd177ee8217a2939298df1e8012d94c10e4d77dae",
-       "download_count": 0
+       "size": 348,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.30/update.json",
+       "digest": "sha256:f918e9970583e0262a63bf2162c7be4a1d951b48c4f96657ffe9f394c38e4f2d",
+       "download_count": 2
+      }
+     ]
+    },
+    {
+     "tag_name": "v0.9.29",
+     "name": "Aether Home 0.9.29",
+     "body": "**Aether Home 0.9.29** (Build 129, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.29.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.29-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.29",
+     "published_at": "2026-12-10T16:17:25Z",
+     "created_at": "2026-12-10T16:11:21Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.9.29-release-unsigned.apk",
+       "size": 75960529,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.29/aether-home-0.9.29-release-unsigned.apk",
+       "digest": "sha256:3a238fb7ae48751499b121232ceafc3665d97d3adec1d4cf5c8ab49796ed7148",
+       "download_count": 1
+      },
+      {
+       "name": "aether-home-0.9.29.apk",
+       "size": 103308589,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.29/aether-home-0.9.29.apk",
+       "digest": "sha256:69e1904686f1df21489b6e46f625fc2ae6a8ae2357a6d8cccdc89cc9eeb5b0c2",
+       "download_count": 1
+      },
+      {
+       "name": "update.json",
+       "size": 348,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.29/update.json",
+       "digest": "sha256:507e3c17e756ebd374b6e84e7c5432ad341131f5e6319ce2596fb9a1dbff9a80",
+       "download_count": 1
+      }
+     ]
+    },
+    {
+     "tag_name": "v0.9.28",
+     "name": "Aether Home 0.9.28",
+     "body": "**Aether Home 0.9.28** (Build 128, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.28.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.28-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.28",
+     "published_at": "2026-12-10T16:17:17Z",
+     "created_at": "2026-12-10T16:10:51Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.9.28-release-unsigned.apk",
+       "size": 75960525,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.28/aether-home-0.9.28-release-unsigned.apk",
+       "digest": "sha256:0f31180b7152b814fa1b8425e107538c7d2e4636b123a3b3e4535fe08aecee90",
+       "download_count": 3
+      },
+      {
+       "name": "aether-home-0.9.28.apk",
+       "size": 103308597,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.28/aether-home-0.9.28.apk",
+       "digest": "sha256:f2bd82fae7abeb5f67cb6e0c553b3845e8143872559330517e8dce2e055246b5",
+       "download_count": 3
+      },
+      {
+       "name": "update.json",
+       "size": 348,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.28/update.json",
+       "digest": "sha256:0d424c4d627ee04abffcf6fcb35e841fd2fdd44dc3e2d415cce11d68d0c98c42",
+       "download_count": 1
+      }
+     ]
+    },
+    {
+     "tag_name": "v0.9.27",
+     "name": "Aether Home 0.9.27",
+     "body": "**Aether Home 0.9.27** (Build 127, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.27.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.27-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.27",
+     "published_at": "2026-12-10T16:08:38Z",
+     "created_at": "2026-12-10T16:02:33Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.9.27-release-unsigned.apk",
+       "size": 75960537,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.27/aether-home-0.9.27-release-unsigned.apk",
+       "digest": "sha256:25623ab640a58840dd128f371ce221aed7744a42603bf79f22a26cbc1ef51a86",
+       "download_count": 1
+      },
+      {
+       "name": "aether-home-0.9.27.apk",
+       "size": 103308601,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.27/aether-home-0.9.27.apk",
+       "digest": "sha256:6318b4980c767b4b20ddf70b63ca64d94a281137c3eb2398cb6cd031c30592fd",
+       "download_count": 1
+      },
+      {
+       "name": "update.json",
+       "size": 348,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.27/update.json",
+       "digest": "sha256:b7c99504484a81c1d8d94b987a1869496723dcfba3ba212b2ad3eceffcf9a360",
+       "download_count": 1
+      }
+     ]
+    },
+    {
+     "tag_name": "v0.9.26",
+     "name": "Aether Home 0.9.26",
+     "body": "**Aether Home 0.9.26** (Build 126, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.26.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.26-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.26",
+     "published_at": "2026-12-10T16:08:53Z",
+     "created_at": "2026-12-10T16:00:46Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.9.26-release-unsigned.apk",
+       "size": 75960829,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.26/aether-home-0.9.26-release-unsigned.apk",
+       "digest": "sha256:bb801d596dc807753f37fcc1dac92f5328732aebcdd080e62aabd6dd71aabd7c",
+       "download_count": 1
+      },
+      {
+       "name": "aether-home-0.9.26.apk",
+       "size": 103308677,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.26/aether-home-0.9.26.apk",
+       "digest": "sha256:b435e7c98a5ef9aefad115c293938c33ac9922b4c932a1fe07dfdc77c2a6bc3a",
+       "download_count": 1
+      },
+      {
+       "name": "update.json",
+       "size": 348,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.26/update.json",
+       "digest": "sha256:1e1e5153aa4e58692e595fba397e8ed8c96b162803a134daeac14a36556bc7de",
+       "download_count": 1
+      }
+     ]
+    },
+    {
+     "tag_name": "v0.9.25",
+     "name": "Aether Home 0.9.25",
+     "body": "**Aether Home 0.9.25** (Build 125, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.25.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.25-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.25",
+     "published_at": "2026-12-10T16:05:05Z",
+     "created_at": "2026-12-10T15:57:43Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.9.25-release-unsigned.apk",
+       "size": 75959525,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.25/aether-home-0.9.25-release-unsigned.apk",
+       "digest": "sha256:aca2aaf598d55522db58dea151037fde9fcabc559c80677f188e910582fdc36e",
+       "download_count": 1
+      },
+      {
+       "name": "aether-home-0.9.25.apk",
+       "size": 103304925,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.25/aether-home-0.9.25.apk",
+       "digest": "sha256:3b48f9729c859fda5cf199a49e408f5d9c05420244fd0bf5ad973908c86bb193",
+       "download_count": 1
+      },
+      {
+       "name": "update.json",
+       "size": 348,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.25/update.json",
+       "digest": "sha256:e6ef3500bb159d15d5f24f8ba6994dd226af2bb373bf73c60f6c9c57e351e57e",
+       "download_count": 1
+      }
+     ]
+    },
+    {
+     "tag_name": "v0.9.24",
+     "name": "Aether Home 0.9.24",
+     "body": "**Aether Home 0.9.24** (Build 124, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.24.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.24-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.24",
+     "published_at": "2026-12-10T15:59:45Z",
+     "created_at": "2026-12-10T15:54:05Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.9.24-release-unsigned.apk",
+       "size": 75958953,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.24/aether-home-0.9.24-release-unsigned.apk",
+       "digest": "sha256:50bf2ae2d9d0de927081ae3f2e3b17d0798971a453a1cf1e142a01f3443132b2",
+       "download_count": 1
+      },
+      {
+       "name": "aether-home-0.9.24.apk",
+       "size": 103301613,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.24/aether-home-0.9.24.apk",
+       "digest": "sha256:7ac5ab45d7a93d3503793883aa828ba42fcba9aaab639608954ce08288563be7",
+       "download_count": 1
+      },
+      {
+       "name": "update.json",
+       "size": 348,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.24/update.json",
+       "digest": "sha256:0dfccdb531060fed46855c9314abb1f20037caa96963a7517b42fbedf96d6f33",
+       "download_count": 1
+      }
+     ]
+    },
+    {
+     "tag_name": "v0.9.23",
+     "name": "Aether Home 0.9.23",
+     "body": "**Aether Home 0.9.23** (Build 123, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.23.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.23-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.23",
+     "published_at": "2026-12-10T15:58:44Z",
+     "created_at": "2026-12-10T15:52:20Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.9.23-release-unsigned.apk",
+       "size": 75958353,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.23/aether-home-0.9.23-release-unsigned.apk",
+       "digest": "sha256:a2fa7cc11fde2324fca633ce6ac5c8448bf07447ed3ec45fa1c71b131f376337",
+       "download_count": 1
+      },
+      {
+       "name": "aether-home-0.9.23.apk",
+       "size": 103300437,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.23/aether-home-0.9.23.apk",
+       "digest": "sha256:e26b0c8f0e0e95cbd7afc2beb1b5cb0806b2be201dd808fc23c1633df52913a5",
+       "download_count": 1
+      },
+      {
+       "name": "update.json",
+       "size": 348,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.23/update.json",
+       "digest": "sha256:7b4adc6b9df0211eeddf1b9e0ec7f45a0df35b3a8160e1f2cfc9b2100ab0ceee",
+       "download_count": 1
+      }
+     ]
+    },
+    {
+     "tag_name": "v0.9.22",
+     "name": "Aether Home 0.9.22",
+     "body": "**Aether Home 0.9.22** (Build 122, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.22.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.22-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.22",
+     "published_at": "2026-12-10T15:58:01Z",
+     "created_at": "2026-12-10T15:49:51Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.9.22-release-unsigned.apk",
+       "size": 75956465,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.22/aether-home-0.9.22-release-unsigned.apk",
+       "digest": "sha256:dfcb8c9b3c7860c2ddc116de5437a073b4999f702ff8f97c1152ef385261b2d5",
+       "download_count": 1
+      },
+      {
+       "name": "aether-home-0.9.22.apk",
+       "size": 103296269,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.22/aether-home-0.9.22.apk",
+       "digest": "sha256:cca2f4d0564fd73d17d9021415a80e66f644254ba94fa57cb8dbf5c630604591",
+       "download_count": 1
+      },
+      {
+       "name": "update.json",
+       "size": 348,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.22/update.json",
+       "digest": "sha256:aa55b74dcd8c7706de7c8ee26130ed568ef105ab2bdff128ade8c5a891aa9078",
+       "download_count": 1
+      }
+     ]
+    },
+    {
+     "tag_name": "v0.9.20",
+     "name": "Aether Home 0.9.20",
+     "body": "**Aether Home 0.9.20** (Build 120, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.20.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.20-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.20",
+     "published_at": "2026-12-10T15:43:29Z",
+     "created_at": "2026-12-10T15:36:14Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.9.20-release-unsigned.apk",
+       "size": 75951777,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.20/aether-home-0.9.20-release-unsigned.apk",
+       "digest": "sha256:6a3a7e7060e1e55c993823fdddfb7467ea6275dd3648e16b5a00264767033721",
+       "download_count": 1
+      },
+      {
+       "name": "aether-home-0.9.20.apk",
+       "size": 103280029,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.20/aether-home-0.9.20.apk",
+       "digest": "sha256:66d47663bb1c24b0d39468fec7989da9af189a22914c12b62f432e84c0932500",
+       "download_count": 1
+      },
+      {
+       "name": "update.json",
+       "size": 348,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.20/update.json",
+       "digest": "sha256:0f99f8b57734c144598231749e819b9aaedaa854675954006ae34a7b2710635e",
+       "download_count": 2
       }
      ]
     }
@@ -1770,7 +2067,7 @@
     "size": 14101283,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-mac-arm64.app.tar.gz",
     "digest": "sha256:14c5b161cd8014ff3da3b5340415bbde48553b55dab06c03cf84d2cede5b89f0",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-mac-arm64.app.tar.gz.sig",
@@ -1847,7 +2144,7 @@
     "size": 2640,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/latest.json",
     "digest": "sha256:76a7033b0d07b7fadcbfe2cdd9ac7cdce6228dd48008363a297027bdf9cf150d",
-    "download_count": 8
+    "download_count": 12
    }
   ]
  }
