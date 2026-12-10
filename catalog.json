@@ -75,9 +75,56 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-09T14:20:51+00:00",
+ "generated_at": "2026-12-10T05:07:16+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
+  {
+   "name": "Aether-Home",
+   "full_name": "AetherSoftwareInc/Aether-Home",
+   "description": null,
+   "html_url": "https://github.com/AetherSoftwareInc/Aether-Home",
+   "homepage": null,
+   "language": "Kotlin",
+   "topics": [],
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-10T01:03:24Z",
+   "releases": [
+    {
+     "tag_name": "v0.2.5",
+     "name": "Aether Home 0.2.5",
+     "body": "**Aether Home 0.2.5** (Build 105, Branch `ccr-49447db3-wkhic5`)\n\n- **aether-home-0.2.5.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.2.5-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.2.5",
+     "published_at": "2026-12-10T01:03:24Z",
+     "created_at": "2026-12-10T01:00:21Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.2.5-release-unsigned.apk",
+       "size": 50368142,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.2.5/aether-home-0.2.5-release-unsigned.apk",
+       "digest": "sha256:cf450479c5aa4e74c578273375fa6fa90bba5081a9b5a0423ad4d75a280070a5",
+       "download_count": 0
+      },
+      {
+       "name": "aether-home-0.2.5.apk",
+       "size": 68514240,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.2.5/aether-home-0.2.5.apk",
+       "digest": "sha256:64037607c23e455ba04e6cbf58c841c9763aa70a13df250e8056113575601445",
+       "download_count": 0
+      },
+      {
+       "name": "update.json",
+       "size": 345,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.2.5/update.json",
+       "digest": "sha256:3a487cda4249661d0ac9688fd177ee8217a2939298df1e8012d94c10e4d77dae",
+       "download_count": 0
+      }
+     ]
+    }
+   ],
+   "screenshots": []
+  },
   {
    "name": "AETHER-LastSignal",
    "full_name": "AetherSoftwareInc/AETHER-LastSignal",
@@ -114,7 +161,7 @@
        "size": 41137931,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal/releases/download/v0.23.0/AETHER-Last-Signal-windows.zip",
        "digest": "sha256:122dd83cafc0f727969d9d1cd38981695f382ff45c7d02a51cb3304c8a406eb5",
-       "download_count": 4
+       "download_count": 5
       }
      ]
     }
@@ -154,7 +201,7 @@
        "size": 21877866,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Replay/releases/download/v1.3.0/AETHER-Replay.exe",
        "digest": "sha256:81184433f271eadafd439cf2a4aac2c589ca5a3a515c3aa6412cccf83efb14f2",
-       "download_count": 4
+       "download_count": 5
       }
      ]
     },
@@ -676,21 +723,21 @@
        "size": 1781838,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-soundtrack-v1.0.0/polarlicht.opus",
        "digest": "sha256:6031afa478dd7214bd2e53eeeb551b4781e4c203d1eaca861ae950d314265294",
-       "download_count": 4
+       "download_count": 5
       },
       {
        "name": "ruhige-umlaufbahn.opus",
        "size": 2035152,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-soundtrack-v1.0.0/ruhige-umlaufbahn.opus",
        "digest": "sha256:e51d9e480714ce8ebc01db87287a2da28a729295e210ed292422f970103fee63",
-       "download_count": 4
+       "download_count": 5
       },
       {
        "name": "ferne-kueste.opus",
        "size": 1592028,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Content/releases/download/aether-soundtrack-v1.0.0/ferne-kueste.opus",
        "digest": "sha256:02123d8b4ca985b759064b27315a5632c8be5a60f209cf7bdec23f6ff7d98053",
-       "download_count": 4
+       "download_count": 5
       },
       {
        "name": "manifest.json",
@@ -811,7 +858,7 @@
        "size": 24416006,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Rig/releases/download/v1.1.1/AETHER-Rig.exe",
        "digest": "sha256:ac5f1ebfad1a3e56ede32c1f523700b9b9da3378e70e265ec6148108a63f93d2",
-       "download_count": 4
+       "download_count": 5
       }
      ]
     },
@@ -962,7 +1009,7 @@
        "size": 33397339,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Focus/releases/download/v1.1.0/AETHER-Focus.exe",
        "digest": "sha256:6e2e9c7e43333faa76449240b215b126962bc36036f8bdc36abb6352a4c65e76",
-       "download_count": 4
+       "download_count": 5
       }
      ]
     },
@@ -1068,7 +1115,7 @@
        "size": 81500207,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Navigation/releases/download/v26/AETHER-v26.exe",
        "digest": "sha256:f649dcf139919a561200d9e6e506764f78c322b189bdd7b869cad10bd793fcef",
-       "download_count": 4
+       "download_count": 5
       }
      ]
     }
@@ -1101,7 +1148,7 @@
        "size": 20523546,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Minecraft-Markt/releases/download/RELESE/Minecraft.Market.exe",
        "digest": "sha256:851c40aec7efeece1cfea896e04a14e4a9519f452482945e9c60d890c284dc3d",
-       "download_count": 8
+       "download_count": 9
       }
      ]
     }
@@ -1134,7 +1181,7 @@
        "size": 37820540,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-OS/releases/download/RELESE/AetherLauncher.exe",
        "digest": "sha256:bdb8c28fe2e337a0d4c389acf7d8a69ceefd783790db9f0575bfb6c8c0d82454",
-       "download_count": 9
+       "download_count": 10
       }
      ]
     }
@@ -1167,7 +1214,7 @@
        "size": 41440622,
        "browser_download_url": "https://github.com/AetherSoftwareInc/VAULT-PassWord-Manager/releases/download/1.1.1.0/VAULT.exe",
        "digest": "sha256:dff323eb2537a8a7e95778ea19c57265640fcbbcf3786be20e926d7de2821614",
-       "download_count": 8
+       "download_count": 9
       }
      ]
     }
@@ -1200,7 +1247,7 @@
        "size": 109720370,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Bany-AI/releases/download/v3.3.3/JarvisAgent.exe",
        "digest": "sha256:3b537251d7d8bccdac73cc57ce6442a2438535902164e9fa95a0399b10f6df40",
-       "download_count": 21
+       "download_count": 22
       }
      ]
     },
@@ -1368,7 +1415,7 @@
     "game"
    ],
    "stars": 0,
-   "downloads": 4,
+   "downloads": 5,
    "icon_emoji": "🎮",
    "shots": [],
    "beta_only": false,
@@ -1403,7 +1450,7 @@
     "windows"
    ],
    "stars": 0,
-   "downloads": 4,
+   "downloads": 5,
    "icon_emoji": "📦",
    "shots": [
     {
@@ -1481,7 +1528,7 @@
     "windows"
    ],
    "stars": 0,
-   "downloads": 4,
+   "downloads": 5,
    "icon_emoji": "📦",
    "shots": [
     {
@@ -1560,7 +1607,7 @@
     "windows"
    ],
    "stars": 0,
-   "downloads": 4,
+   "downloads": 5,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -1588,7 +1635,7 @@
    "language": "Kotlin",
    "topics": [],
    "stars": 0,
-   "downloads": 4,
+   "downloads": 5,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -1616,7 +1663,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 8,
+   "downloads": 9,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -1644,7 +1691,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 9,
+   "downloads": 10,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -1672,7 +1719,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 8,
+   "downloads": 9,
    "icon_emoji": "🛡️",
    "shots": [],
    "beta_only": false,
@@ -1700,7 +1747,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 21,
+   "downloads": 22,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -1779,7 +1826,7 @@
     "size": 17112385,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-Setup.exe",
     "digest": "sha256:cf858ff4b50626a74c931008155ace58230b58ed6a50665475e4ec9ea53961ab",
-    "download_count": 2
+    "download_count": 5
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe",
@@ -1800,7 +1847,7 @@
     "size": 2640,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/latest.json",
     "digest": "sha256:76a7033b0d07b7fadcbfe2cdd9ac7cdce6228dd48008363a297027bdf9cf150d",
-    "download_count": 5
+    "download_count": 8
    }
   ]
  }
