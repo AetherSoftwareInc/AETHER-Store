@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-10T22:04:45+00:00",
+ "generated_at": "2026-12-10T22:31:19+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -95,7 +95,7 @@
    "language": "Kotlin",
    "topics": [],
    "stargazers_count": 0,
-   "pushed_at": "2026-12-10T21:38:12Z",
+   "pushed_at": "2026-12-10T22:27:16Z",
    "releases": [
     {
      "tag_name": "v0.9.34",
@@ -2061,98 +2061,70 @@
   }
  ],
  "store_latest": {
-  "tag_name": "v10.0.0",
-  "name": "Aether Launcher 10.0.0",
-  "body": "# Aether Launcher 10.0.0\n\n- Neue Navigation mit beschrifteter Seitenleiste, anheftbaren Ansichten und einem Menü für weitere Bereiche.\n- Aether Jahresrückblick mit interaktiven Karten zum Spieljahr und teilbaren Aether-Twin-Codes.\n- Neue Werkzeuge für Spielstände, Speicher, Gratis-Spiele bei Epic, Musik, Controller-Belegung und Zock-Modus.\n- Overlay mit Lautstärke pro Programm und einer Übersicht für CPU, GPU und RAM.\n- Sprachwahl beim ersten Start nach dem Update und in den Einstellungen. Deutsch, Englisch, Russisch, Polnisch und Spanisch stehen zur Auswahl. Texte ohne Übersetzung erscheinen auf Deutsch.\r\n\r\nFür Windows x64, Apple Silicon und Intel-Macs.\r\n",
-  "html_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/tag/v10.0.0",
-  "published_at": "2026-12-08T21:39:04Z",
-  "created_at": "2026-12-08T21:14:42Z",
+  "tag_name": "v10.1.0",
+  "name": "Aether Launcher 10.1.0",
+  "body": "- Fast Drop: Texte und Dateien zwischen PC und Handy (Aether Home), unter Werkzeuge\n- Ankündigung: Der Aether Store kommt aufs Handy, Aether Home schon jetzt laden\n- Mac: Dieses Update folgt. Die Mac-Downloads hier sind noch Version 10.0.0.\n",
+  "html_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/tag/v10.1.0",
+  "published_at": "2026-12-10T22:31:05Z",
+  "created_at": "2026-12-10T22:04:45Z",
   "prerelease": false,
   "draft": false,
   "assets": [
    {
-    "name": "Aether-Launcher-mac-arm64.app.tar.gz",
-    "size": 14101283,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-mac-arm64.app.tar.gz",
-    "digest": "sha256:14c5b161cd8014ff3da3b5340415bbde48553b55dab06c03cf84d2cede5b89f0",
-    "download_count": 1
-   },
-   {
-    "name": "Aether-Launcher-mac-arm64.app.tar.gz.sig",
-    "size": 448,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-mac-arm64.app.tar.gz.sig",
-    "digest": "sha256:8f67a72acceea65557a22d6b7768727094191ecb7acd637863602a591ccefbed",
-    "download_count": 0
-   },
-   {
     "name": "Aether-Launcher-mac-arm64.dmg",
     "size": 14132062,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-mac-arm64.dmg",
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/Aether-Launcher-mac-arm64.dmg",
     "digest": "sha256:326abd9b6db376f8cb2b121e24e167daad7233b8f52df11d41a8401d2e03a818",
     "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-arm64.zip",
     "size": 14102320,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-mac-arm64.zip",
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/Aether-Launcher-mac-arm64.zip",
     "digest": "sha256:b7b19bd95a5cc48b306d78656e924760ad2e2c8d9be24a69c05eaba68e6ce6d1",
-    "download_count": 0
-   },
-   {
-    "name": "Aether-Launcher-mac-intel.app.tar.gz",
-    "size": 14304362,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-mac-intel.app.tar.gz",
-    "digest": "sha256:f0eaa1345d0bfb06e01d3d0712b90ef0c78c9d3e8b8ab577192bd7999755b0f0",
-    "download_count": 0
-   },
-   {
-    "name": "Aether-Launcher-mac-intel.app.tar.gz.sig",
-    "size": 448,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-mac-intel.app.tar.gz.sig",
-    "digest": "sha256:73bea6b7d746198980a67129a56c997634bc3ae7a990cda2828a33a7c1587a9e",
     "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-intel.dmg",
     "size": 14362041,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-mac-intel.dmg",
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/Aether-Launcher-mac-intel.dmg",
     "digest": "sha256:52b6ee121ac2794f732eeb3634ab4e84b947a5f1ac3c0a32ce852e6e25d81636",
     "download_count": 0
    },
    {
     "name": "Aether-Launcher-mac-intel.zip",
     "size": 14306254,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-mac-intel.zip",
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/Aether-Launcher-mac-intel.zip",
     "digest": "sha256:ed990c0506d2e3c20a53263e04e352232dfaabf593e222c0059632ac7e7b1e98",
     "download_count": 0
    },
    {
     "name": "Aether-Launcher-Setup.exe",
-    "size": 17112385,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-Setup.exe",
-    "digest": "sha256:cf858ff4b50626a74c931008155ace58230b58ed6a50665475e4ec9ea53961ab",
-    "download_count": 5
+    "size": 15164851,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/Aether-Launcher-Setup.exe",
+    "digest": "sha256:4e2c157f7bba88b072085acbcf1b872792fa5c5c3bd3eb2841eb2b554d5436e6",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe",
-    "size": 17112385,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-windows-x64-setup.exe",
-    "digest": "sha256:cf858ff4b50626a74c931008155ace58230b58ed6a50665475e4ec9ea53961ab",
-    "download_count": 2
+    "size": 13041503,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/Aether-Launcher-windows-x64-setup.exe",
+    "digest": "sha256:022c3dea75efe618afa86dd5e68fc4441903661655d92e2af9eb8f0320e82514",
+    "download_count": 0
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe.sig",
     "size": 452,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/Aether-Launcher-windows-x64-setup.exe.sig",
-    "digest": "sha256:ed175ea9d3efd0af7725b6645b251f5791cb0dc0356001a42477fa5f29d9efec",
-    "download_count": 1
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/Aether-Launcher-windows-x64-setup.exe.sig",
+    "digest": "sha256:6dd51327e560f6647bda12f6018052cea37248fd03faa7f9feb94b4b1802e9f9",
+    "download_count": 0
    },
    {
     "name": "latest.json",
-    "size": 2640,
-    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.0.0/latest.json",
-    "digest": "sha256:76a7033b0d07b7fadcbfe2cdd9ac7cdce6228dd48008363a297027bdf9cf150d",
-    "download_count": 13
+    "size": 996,
+    "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/latest.json",
+    "digest": "sha256:4548956be636d824337a8f8bb21a612527bc5a7684fe979e28675a3e16600372",
+    "download_count": 0
    }
   ]
  }
