@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-11T10:40:25+00:00",
+ "generated_at": "2026-12-12T03:45:12+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -95,8 +95,107 @@
    "language": "Kotlin",
    "topics": [],
    "stargazers_count": 0,
-   "pushed_at": "2026-12-11T00:30:14Z",
+   "pushed_at": "2026-12-11T23:54:08Z",
    "releases": [
+    {
+     "tag_name": "v0.9.42",
+     "name": "Aether Home 0.9.42",
+     "body": "**Aether Home 0.9.42** (Build 253, Branch `ccr-49447db3-wkhic5`)\n\n- **Aether-Home-0.9.42.apk** – mit dem dauerhaften Aether-Release-Schlüssel signiert. Beim Wechsel von v0.9.35 oder einer Test-APK ist eine einmalige Neuinstallation nötig.\n- **aether-home-0.9.42-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n\n- Mehrere Befehle in einem Satz („Stell einen Timer auf fünf Minuten und mach die Musik leiser“).\n- Gleichmäßigere Lautstärke per Sprache und Bluetooth, sanftere Weckrampe, ruhigere Regler.\n- Neue Skills: WebUntis-Stundenplan, Musikerkennung (AudD) und Spotify mit eigenem Konto.\n- Update: beim Herunterladen bedienbar, nach dem Update öffnet sich Aether von selbst.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.42",
+     "published_at": "2026-12-11T23:54:08Z",
+     "created_at": "2026-12-11T23:47:59Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.9.42-release-unsigned.apk",
+       "size": 76907879,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.42/aether-home-0.9.42-release-unsigned.apk",
+       "digest": "sha256:8197e63b1c65a24d2fdbb9a851ab5b0e18a306fe0e6d2eff6c44daa31d517e79",
+       "download_count": 1
+      },
+      {
+       "name": "Aether-Home-0.9.42.apk",
+       "size": 104908325,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.42/Aether-Home-0.9.42.apk",
+       "digest": "sha256:8202d8b2abdd2ca8f8d13aafa05c07402d7dc0b135c1373071b2f491dedb030b",
+       "download_count": 3
+      },
+      {
+       "name": "update.json",
+       "size": 406,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.42/update.json",
+       "digest": "sha256:326d5d41cfce5f27d9f2633c43e9e1294d4896f65f9619128fe01c4552b7d403",
+       "download_count": 109
+      }
+     ]
+    },
+    {
+     "tag_name": "v0.9.41",
+     "name": "Aether Home 0.9.41",
+     "body": "**Aether Home 0.9.41** (Build 252, Branch `ccr-49447db3-wkhic5`)\n\n- **Aether-Home-0.9.41.apk** – mit dem dauerhaften Aether-Release-Schlüssel signiert. Beim Wechsel von v0.9.35 oder einer Test-APK ist eine einmalige Neuinstallation nötig.\n- **aether-home-0.9.41-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n\n- Mehrere Befehle in einem Satz („Stell einen Timer auf fünf Minuten und mach die Musik leiser“).\n- Gleichmäßigere Lautstärke per Sprache und Bluetooth, sanftere Weckrampe, ruhigere Regler.\n- Neue Skills: WebUntis-Stundenplan, Musikerkennung (AudD) und Spotify mit eigenem Konto.\n- Update: beim Herunterladen bedienbar, nach dem Update öffnet sich Aether von selbst.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.41",
+     "published_at": "2026-12-11T19:42:21Z",
+     "created_at": "2026-12-11T19:01:49Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.9.41-release-unsigned.apk",
+       "size": 76891851,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.41/aether-home-0.9.41-release-unsigned.apk",
+       "digest": "sha256:e5fa7a3ea058896f5d007ed9cd2406d64afb0ea534cbb86dbcd9ade5e0e23769",
+       "download_count": 1
+      },
+      {
+       "name": "Aether-Home-0.9.41.apk",
+       "size": 104867365,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.41/Aether-Home-0.9.41.apk",
+       "digest": "sha256:c1e32abd3bcebc1ed88b7287b9aec6a0cdb066e8c1241d838b97c7793d9da72d",
+       "download_count": 4
+      },
+      {
+       "name": "update.json",
+       "size": 398,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.41/update.json",
+       "digest": "sha256:665f8364f109808714c8d62471fda4b47ae4aa59e72bb49b62185c32f60f602c",
+       "download_count": 8
+      }
+     ]
+    },
+    {
+     "tag_name": "v0.9.40",
+     "name": "Aether Home 0.9.40",
+     "body": "**Aether Home 0.9.40** (Build 250, Branch `ccr-49447db3-wkhic5`)\n\n- **Aether-Home-0.9.40.apk** – mit dem dauerhaften Aether-Release-Schlüssel signiert. Beim Wechsel von v0.9.35 oder einer Test-APK ist eine einmalige Neuinstallation nötig.\n- **aether-home-0.9.40-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n\n- Mehrere Befehle in einem Satz („Stell einen Timer auf fünf Minuten und mach die Musik leiser“).\n- Gleichmäßigere Lautstärke per Sprache und Bluetooth, sanftere Weckrampe, ruhigere Regler.\n- Neue Skills: WebUntis-Stundenplan, Musikerkennung (AudD) und Spotify mit eigenem Konto.\n- Update: beim Herunterladen bedienbar, nach dem Update öffnet sich Aether von selbst.\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.40",
+     "published_at": "2026-12-11T16:07:36Z",
+     "created_at": "2026-12-11T15:50:42Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "aether-home-0.9.40-release-unsigned.apk",
+       "size": 76880263,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.40/aether-home-0.9.40-release-unsigned.apk",
+       "digest": "sha256:8eaca41b173f4dd00e7fb71d13ce18f8f4cc1137255e4f02aa8ac8e99f603e9c",
+       "download_count": 1
+      },
+      {
+       "name": "Aether-Home-0.9.40.apk",
+       "size": 104826405,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.40/Aether-Home-0.9.40.apk",
+       "digest": "sha256:cdea54a3928183cfac8264df9db5ab8271adfb001ada1a75ab8255db3d4ae786",
+       "download_count": 3
+      },
+      {
+       "name": "update.json",
+       "size": 398,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.40/update.json",
+       "digest": "sha256:54d8fb4e1618b888c73b0273fdf222a96755199632075f42da5a239c32fa6fcd",
+       "download_count": 5
+      }
+     ]
+    },
     {
      "tag_name": "v0.9.39",
      "name": "Aether Home 0.9.39",
@@ -119,14 +218,14 @@
        "size": 104777012,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.39/Aether-Home-0.9.39.apk",
        "digest": "sha256:995f929e935842b333e35f05bab11e9e5dd520ff631e604c405b0f33bcd114cf",
-       "download_count": 2
+       "download_count": 4
       },
       {
        "name": "update.json",
        "size": 417,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.39/update.json",
        "digest": "sha256:f7aef524fecec2317911320f1bfac3b1573001a0f73a4d53566748eec98310bf",
-       "download_count": 2
+       "download_count": 8
       }
      ]
     },
@@ -185,14 +284,14 @@
        "size": 104772916,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.37/Aether-Home-0.9.37.apk",
        "digest": "sha256:8578827a1952368bef6a302f43d090866c875962da87d8c33bd8fb3529341938",
-       "download_count": 4
+       "download_count": 5
       },
       {
        "name": "update.json",
        "size": 463,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.37/update.json",
        "digest": "sha256:c6adb3d7a577e587ed79645bed80f2877b78473afeb860db50aeb77f4c8ebdd4",
-       "download_count": 3
+       "download_count": 4
       }
      ]
     },
@@ -324,105 +423,6 @@
        "size": 348,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.32/update.json",
        "digest": "sha256:9a7edc1f54c8eab61f5c44b01b26cb2890a91200e186f2a32df56620328e73e3",
-       "download_count": 1
-      }
-     ]
-    },
-    {
-     "tag_name": "v0.9.31",
-     "name": "Aether Home 0.9.31",
-     "body": "**Aether Home 0.9.31** (Build 131, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.31.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.31-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
-     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.31",
-     "published_at": "2026-12-10T21:12:49Z",
-     "created_at": "2026-12-10T20:59:41Z",
-     "prerelease": false,
-     "draft": false,
-     "assets": [
-      {
-       "name": "aether-home-0.9.31-release-unsigned.apk",
-       "size": 76768004,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.31/aether-home-0.9.31-release-unsigned.apk",
-       "digest": "sha256:d43b15e273d37f9bc22eb892eb4e8f00a8d828c66d37ee77039bb083eec91353",
-       "download_count": 1
-      },
-      {
-       "name": "aether-home-0.9.31.apk",
-       "size": 104453580,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.31/aether-home-0.9.31.apk",
-       "digest": "sha256:4c924094464f563a03bc2e821ec7ab039188f55f1e1055f6b4d3c8220202fc2a",
-       "download_count": 1
-      },
-      {
-       "name": "update.json",
-       "size": 348,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.31/update.json",
-       "digest": "sha256:abd2a4d02e0070c88fb83cc69053c937369eba0f3d42f47cd9ea210fe025fac2",
-       "download_count": 2
-      }
-     ]
-    },
-    {
-     "tag_name": "v0.9.30",
-     "name": "Aether Home 0.9.30",
-     "body": "**Aether Home 0.9.30** (Build 130, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.30.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.30-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
-     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.30",
-     "published_at": "2026-12-10T16:19:30Z",
-     "created_at": "2026-12-10T16:12:19Z",
-     "prerelease": false,
-     "draft": false,
-     "assets": [
-      {
-       "name": "aether-home-0.9.30-release-unsigned.apk",
-       "size": 75960593,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.30/aether-home-0.9.30-release-unsigned.apk",
-       "digest": "sha256:42185ed4ca30794918cfcfa2de5f6fa871695e98b3317bd4d79f1fad4641737f",
-       "download_count": 1
-      },
-      {
-       "name": "aether-home-0.9.30.apk",
-       "size": 103308673,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.30/aether-home-0.9.30.apk",
-       "digest": "sha256:d0523278cee1c87433a4142976710b542bf968cf55aa402e60b408edaa191e16",
-       "download_count": 1
-      },
-      {
-       "name": "update.json",
-       "size": 348,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.30/update.json",
-       "digest": "sha256:f918e9970583e0262a63bf2162c7be4a1d951b48c4f96657ffe9f394c38e4f2d",
-       "download_count": 3
-      }
-     ]
-    },
-    {
-     "tag_name": "v0.9.29",
-     "name": "Aether Home 0.9.29",
-     "body": "**Aether Home 0.9.29** (Build 129, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.29.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.29-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
-     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.29",
-     "published_at": "2026-12-10T16:17:25Z",
-     "created_at": "2026-12-10T16:11:21Z",
-     "prerelease": false,
-     "draft": false,
-     "assets": [
-      {
-       "name": "aether-home-0.9.29-release-unsigned.apk",
-       "size": 75960529,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.29/aether-home-0.9.29-release-unsigned.apk",
-       "digest": "sha256:3a238fb7ae48751499b121232ceafc3665d97d3adec1d4cf5c8ab49796ed7148",
-       "download_count": 1
-      },
-      {
-       "name": "aether-home-0.9.29.apk",
-       "size": 103308589,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.29/aether-home-0.9.29.apk",
-       "digest": "sha256:69e1904686f1df21489b6e46f625fc2ae6a8ae2357a6d8cccdc89cc9eeb5b0c2",
-       "download_count": 1
-      },
-      {
-       "name": "update.json",
-       "size": 348,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.29/update.json",
-       "digest": "sha256:507e3c17e756ebd374b6e84e7c5432ad341131f5e6319ce2596fb9a1dbff9a80",
        "download_count": 1
       }
      ]
@@ -2103,7 +2103,7 @@
     "size": 15164851,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/Aether-Launcher-Setup.exe",
     "digest": "sha256:4e2c157f7bba88b072085acbcf1b872792fa5c5c3bd3eb2841eb2b554d5436e6",
-    "download_count": 1
+    "download_count": 2
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe",
@@ -2124,7 +2124,7 @@
     "size": 996,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/latest.json",
     "digest": "sha256:4548956be636d824337a8f8bb21a612527bc5a7684fe979e28675a3e16600372",
-    "download_count": 5
+    "download_count": 11
    }
   ]
  }
