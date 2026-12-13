@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-12T18:58:35+00:00",
+ "generated_at": "2026-12-13T07:54:12+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -95,8 +95,41 @@
    "language": "Kotlin",
    "topics": [],
    "stargazers_count": 0,
-   "pushed_at": "2026-12-12T13:46:28Z",
+   "pushed_at": "2026-12-13T01:25:46Z",
    "releases": [
+    {
+     "tag_name": "v0.9.44",
+     "name": "Aether Home 0.9.44 + Aether Studio für Windows",
+     "body": "Dieses Release enthält Aether Studio für Windows und das dazu passende Home-Update.\n\n- **Aether-Studio-Windows.zip** entpacken und Aether-Studio.exe starten.\n- **Aether-Home-0.9.44.apk** auf dem Android-Gerät als Update installieren.\n- PC und Home im selben WLAN verbinden. In Home unter **Geräte & Fast Drop** die Geräteverwaltung freigeben.\n\nIn Studio kannst du Themes, Hintergründe, Routinen und eigene Skills erstellen. Home trennt offizielle Skills von Community-Skills. Einreichungen starten mit einer Vorprüfung und einem GitHub-Entwurf.",
+     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.44",
+     "published_at": "2026-12-13T00:52:08Z",
+     "created_at": "2026-12-13T00:50:53Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "Aether-Home-0.9.44.apk",
+       "size": 105035301,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.44/Aether-Home-0.9.44.apk",
+       "digest": "sha256:4c4989769b5e469baa144ea049b6ec1f70432e30e1fd856873cad0d7db8587aa",
+       "download_count": 3
+      },
+      {
+       "name": "Aether-Studio-Windows.zip",
+       "size": 15678591,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.44/Aether-Studio-Windows.zip",
+       "digest": "sha256:7f8a311ebaa0276fb4051fb0263e1cf002e8eaf647866eb5b48740c4e4c0c5a8",
+       "download_count": 2
+      },
+      {
+       "name": "update.json",
+       "size": 427,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.44/update.json",
+       "digest": "sha256:a5a8036a7a3e8145d17732512ea2cde0b338d9bbf6c0af6d147d039eb44439a9",
+       "download_count": 210
+      }
+     ]
+    },
     {
      "tag_name": "v0.9.43",
      "name": "Aether Home 0.9.43",
@@ -119,14 +152,14 @@
        "size": 104912421,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.43/Aether-Home-0.9.43.apk",
        "digest": "sha256:d0e744fe3c2f97b6f498d03102630cd64e9dbe2c550110cd7685ed5be32bee5d",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "update.json",
        "size": 377,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.43/update.json",
        "digest": "sha256:4a2a9eb8658bb81671f6160ba011295b043a60ba0fdf036e1cca3499406ebb18",
-       "download_count": 3
+       "download_count": 27
       }
      ]
     },
@@ -391,39 +424,6 @@
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.34/update.json",
        "digest": "sha256:7ca0dc14f63a6724f7cf8befd9fec412afbbe655c1995a1cd7d9f0787a3524d7",
        "download_count": 1
-      }
-     ]
-    },
-    {
-     "tag_name": "v0.9.33",
-     "name": "Aether Home 0.9.33",
-     "body": "**Aether Home 0.9.33** (Build 133, Branch `fix/regex-closing-brace-crash`)\n\n- **aether-home-0.9.33.apk** – installierbar (mit Test-Schlüssel signiert). Diese Datei aufs Gerät laden und öffnen.\n- **aether-home-0.9.33-release-unsigned.apk** – unsignierte Release-Variante (zum späteren Signieren mit eigenem Schlüssel; so nicht installierbar).\n- **update.json** – Versionsinfo für den eingebauten Auto-Updater.\n",
-     "html_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.33",
-     "published_at": "2026-12-10T21:38:12Z",
-     "created_at": "2026-12-10T21:30:11Z",
-     "prerelease": false,
-     "draft": false,
-     "assets": [
-      {
-       "name": "aether-home-0.9.33-release-unsigned.apk",
-       "size": 76829773,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.33/aether-home-0.9.33-release-unsigned.apk",
-       "digest": "sha256:f6ada702e2c8abb8da2d30e077432687a148c0f936b8fdc142b735de01cfc074",
-       "download_count": 1
-      },
-      {
-       "name": "aether-home-0.9.33.apk",
-       "size": 104604673,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.33/aether-home-0.9.33.apk",
-       "digest": "sha256:ed3cb6a62a5bda10e7bb6b843f957a530cf1454ce1c7446c8a83e1952768d42e",
-       "download_count": 2
-      },
-      {
-       "name": "update.json",
-       "size": 348,
-       "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.33/update.json",
-       "digest": "sha256:b7c70b900a25ebba56a99bf2b7ce88d625d3dbb27cce4c0280e08a77236689c9",
-       "download_count": 3
       }
      ]
     }
@@ -1690,6 +1690,34 @@
  ],
  "apps": [
   {
+   "id": "aether-home",
+   "name": "Aether Home",
+   "tab": "aether",
+   "beschreibung": "Aether Home aus dem Aether-Universum.",
+   "version": "0.9.44",
+   "download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v0.9.44/Aether-Studio-Windows.zip",
+   "sha256": "7f8a311ebaa0276fb4051fb0263e1cf002e8eaf647866eb5b48740c4e4c0c5a8",
+   "groesse_mb": 15.0,
+   "asset_name": "Aether-Studio-Windows.zip",
+   "mac_assets": {},
+   "changelog": "## Aether Home 0.9.44 + Aether Studio für Windows\n\nDieses Release enthält Aether Studio für Windows und das dazu passende Home-Update.\n\n- **Aether-Studio-Windows.zip** entpacken und Aether-Studio.exe starten.\n- **Aether-Home-0.9.44.apk** auf dem Android-Gerät als Update installieren.\n- PC und Home im selben WLAN verbinden. In Home unter **Geräte & Fast Drop** die Geräteverwaltung freigeben.\n\nIn Studio kannst du Themes, Hintergründe, Routinen und eigene Skills erstellen. Home trennt offizielle Skills von Community-Skills. Einreichungen starten mit einer Vorprüfung und einem GitHub-Entwurf.",
+   "published_at": "2026-12-13T00:52:08Z",
+   "tag": "v0.9.44",
+   "repo": "AetherSoftwareInc/Aether-Home",
+   "repo_url": "https://github.com/AetherSoftwareInc/Aether-Home",
+   "release_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/tag/v0.9.44",
+   "homepage": "",
+   "language": "Kotlin",
+   "topics": [],
+   "stars": 0,
+   "downloads": 2,
+   "icon_emoji": "📦",
+   "shots": [],
+   "beta_only": false,
+   "prerelease": false,
+   "auto": true
+  },
+  {
    "id": "aether-lastsignal",
    "name": "Aether: Last Signal",
    "tab": "spiele",
@@ -2124,7 +2152,7 @@
     "size": 996,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/latest.json",
     "digest": "sha256:4548956be636d824337a8f8bb21a612527bc5a7684fe979e28675a3e16600372",
-    "download_count": 14
+    "download_count": 16
    }
   ]
  }
