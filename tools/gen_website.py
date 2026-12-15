@@ -85,6 +85,20 @@ def check(i):
 
 SHOTS = [("entdecken", "shots.1"), ("apps", "shots.2"), ("bibliothek", "shots.3"), ("controller", "shots.4")]
 HOME_HTML = """
+<section class="hero"><div class="wrap">
+  <div class="hero-text">
+    <h1><span data-i18n="hero.a"></span> <em data-i18n="hero.b"></em></h1>
+    <p class="lead" data-i18n="home.lead2"></p>
+    <div class="row">
+      <a class="btn primary big" href="@@DLB@@Aether-Launcher-Setup.exe">@@P1@@<span data-i18n="home.btn.win"></span></a>
+      <a class="btn big" href="@@DLB@@Aether-Launcher-mac-arm64.dmg">@@P2@@<span data-i18n="home.btn.mac"></span></a>
+    </div>
+    <p class="fine"><a href="@@DLB@@Aether-Launcher-mac-intel.dmg" data-i18n="home.intel"></a></p>
+    <p class="fine muted" id="hero-meta"></p>
+  </div>
+  <figure class="win hero-win"><img src="img/shots/launcher-entdecken.webp" alt="Aether Launcher" width="1440" height="900"></figure>
+</div></section>
+
 <section class="wr-sec"><div class="wrap">
   <div class="wr-announce">
     <div class="wr-an-text"><span class="wr-an-kicker"><i></i><span id="wr-kicker" data-i18n="wr.kicker"></span></span><h2><span data-i18n="wr.h"></span> <span id="wr-year"></span></h2>
@@ -94,6 +108,8 @@ HOME_HTML = """
   </div>
 </div></section>
 
+<section class="feat"><div class="wrap"><div class="feat-text"><h2 data-i18n="short.apps.h"></h2><p data-i18n="short.apps.p"></p></div><figure class="win"><img src="img/shots/launcher-apps.webp" alt="Aether Launcher" width="1440" height="900" loading="lazy"></figure></div></section>
+<section class="feat flip"><div class="wrap"><div class="feat-text"><h2 data-i18n="short.controller.h"></h2><p data-i18n="short.controller.p"></p></div><figure class="win"><img src="img/shots/launcher-controller.webp" alt="Aether Launcher" width="1440" height="900" loading="lazy"></figure></div></section>
 <section class="ls-sec"><div class="wrap">
   <img src="img/shots/lastsignal.webp" alt="Aether: Last Signal" width="1400" height="788">
   <div class="ls-row">
@@ -105,32 +121,7 @@ HOME_HTML = """
   </div>
 </div></section>
 
-<section class="hero3">
-  <div class="wrap">
-    <h1 data-i18n="home.h1b"></h1>
-    <p class="lead" data-i18n="home.lead2"></p>
-    <div class="row dlrow">
-      <a class="btn primary big" href="@@DLB@@Aether-Launcher-Setup.exe">@@P1@@<span data-i18n="home.btn.win"></span></a>
-      <a class="btn primary big" href="@@DLB@@Aether-Launcher-mac-arm64.dmg">@@P2@@<span data-i18n="home.btn.mac"></span></a>
-    </div>
-    <p class="fine"><a href="@@DLB@@Aether-Launcher-mac-intel.dmg" data-i18n="home.intel"></a></p>
-    <p class="fine muted" id="hero-meta"></p>
-    <div class="trust">@@TRUST@@</div>
-  </div>
-</section>
-
-<section class="shots-sec"><div class="wrap">
-  <div class="shotbar" role="tablist">@@TABS@@</div>
-  <div class="frame">
-    <div class="bar"><i></i><i></i><i></i><span>Aether Launcher</span></div>
-    @@IMGS@@
-  </div>
-  <p class="fine muted" data-i18n="shots.note"></p>
-</div></section>
-
-<section><div class="wrap">
-  @@WHY@@
-</div></section>
+<section class="feat flip"><div class="wrap"><div class="feat-text"><h2 data-i18n="short.friends.h"></h2><p data-i18n="short.friends.p"></p></div><figure class="win"><img src="img/shots/launcher-bibliothek.webp" alt="Aether Launcher" width="1440" height="900" loading="lazy"></figure></div></section>
 """
 tabs = "".join('<button type="button" role="tab" class="%s" data-shot="%s" data-i18n="%s"></button>' % ("on" if i == 0 else "", n, k) for i, (n, k) in enumerate(SHOTS))
 imgs = "".join('<img class="shot%s" id="shot-%s" src="img/shots/launcher-%s.webp" alt="Aether Launcher" width="1440" height="900"%s>' % (" on" if i == 0 else "", n, n, "" if i == 0 else ' loading="lazy"') for i, (n, k) in enumerate(SHOTS))

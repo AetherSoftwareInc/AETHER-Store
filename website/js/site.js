@@ -284,3 +284,23 @@ loadCatalog().then((c) => { CAT = c; renderPage(); });
 fetch("banner.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).then((b) => { BANNER = b; drawBanner(); }).catch(() => { /* ohne Banner */ });
 if (!["apps", "app", "news", "launcher"].includes(page)) renderPage();
 })();
+
+/* ---------- Effekte: Magnet-Knöpfe, Lichtkegel, Einblenden, schmales Menü ---------- */
+(() => {
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  addEventListener("scroll", () => document.body.classList.toggle("scrolled", scrollY > 30), { passive: true });
+  if (calm) return;
+  let magnet = null;
+  addEventListener("pointermove", (e) => {
+    if (e.pointerType !== "mouse") return;
+    const card = e.target.closest?.(".card, .dcard, .icard, .post");
+    if (card) { const r = card.getBoundingClientRect(); card.style.setProperty("--mx", e.clientX - r.left + "px"); card.style.setProperty("--my", e.clientY - r.top + "px"); }
+    const btn = e.target.closest?.(".btn.big, .wr-an-btn");
+    if (magnet && magnet !== btn) magnet.style.translate = "";
+    magnet = btn;
+    if (btn) { const r = btn.getBoundingClientRect(); btn.style.translate = `${(e.clientX - r.left - r.width / 2) * .18}px ${(e.clientY - r.top - r.height / 2) * .3}px`; }
+  }, { passive: true });
+  if (!("IntersectionObserver" in window)) return;
+  const seen = new IntersectionObserver((list) => list.forEach((x) => { if (x.isIntersecting) { x.target.classList.add("in"); seen.unobserve(x.target); } }), { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll("main section:not(.hero):not(:first-child) > .wrap").forEach((el) => { el.classList.add("rv"); seen.observe(el); });
+})();
