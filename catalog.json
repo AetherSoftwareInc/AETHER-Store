@@ -83,9 +83,22 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-14T10:52:12+00:00",
+ "generated_at": "2026-12-15T08:04:23+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
+  {
+   "name": "AETHER-LastSignal-Web",
+   "full_name": "AetherSoftwareInc/AETHER-LastSignal-Web",
+   "description": null,
+   "html_url": "https://github.com/AetherSoftwareInc/AETHER-LastSignal-Web",
+   "homepage": null,
+   "language": "JavaScript",
+   "topics": [],
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-14T20:44:21Z",
+   "releases": [],
+   "screenshots": []
+  },
   {
    "name": "Aether-Home",
    "full_name": "AetherSoftwareInc/Aether-Home",
@@ -2194,7 +2207,7 @@
     "size": 996,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/latest.json",
     "digest": "sha256:4548956be636d824337a8f8bb21a612527bc5a7684fe979e28675a3e16600372",
-    "download_count": 17
+    "download_count": 18
    }
   ]
  }
