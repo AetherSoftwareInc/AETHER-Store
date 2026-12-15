@@ -304,7 +304,7 @@ h1, h2, h3, h4 { font-family: var(--disp); font-weight: 800; letter-spacing: -.0
 
 .hero { padding: 90px 0 30px; overflow: clip; }
 .hero .wrap { display: grid; grid-template-columns: 1fr 1.15fr; gap: 56px; align-items: center; }
-.hero h1 { font-size: clamp(2.8rem, 6.6vw, 5.4rem); line-height: .98; margin: 0 0 22px; }
+.hero h1 { font-size: clamp(2.2rem, 4.2vw, 3.5rem); line-height: 1.08; margin: 0 0 22px; }
 .hero h1 em { display: block; font-style: normal; color: var(--a1l); }
 .hero .lead { font-size: 1.2rem; color: var(--muted); max-width: 30ch; }
 .hero .row { justify-content: flex-start; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
