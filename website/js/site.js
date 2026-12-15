@@ -67,7 +67,7 @@ function md(src) {
 const NAV = [["nav.apps", "apps.html", ["apps", "app"]], ["nav.launcher", "launcher.html", ["launcher"]], ["nav.party", "party.html", ["party"]], ["nav.news", "news.html", ["news"]], ["nav.images", "bilder.html", ["bilder"]], ["nav.roadmap", "roadmap.html", ["roadmap"]], ["nav.status", "status.html", ["status"]], ["nav.about", "about.html", ["about"]]];
 function buildChrome() {
   $("#chrome-top").innerHTML = `<a class="skip" href="#main" data-i18n="skip"></a>
-  <a class="newsbar" id="newsbar" href="news.html" hidden><b></b><span></span><i aria-hidden="true">→</i></a>
+  <a class="newsbar" id="newsbar" href="news.html" hidden><b></b><span></span></a>
   <header class="hdr" id="hdr"><div class="wrap">
     <a class="brand" href="index.html" aria-label="Aether Software"><img src="img/mark.png" alt=""><span>Aether Software</span></a>
     <nav class="nav" id="nav" aria-label="Menu">${NAV.map(([k, h, on]) => `<a href="${h}" class="${on.includes(page) ? "on" : ""}" data-i18n="${k}"></a>`).join("")}</nav>
@@ -177,7 +177,7 @@ function newsItems() {
   for (const n of CAT.news || []) out.push({ app: "Aether", title: n.title, body: n.body, ts: n.ts });
   return out.filter((x) => x.ts).sort((a, b) => new Date(b.ts) - new Date(a.ts));
 }
-const post = (n) => `<article class="post"><header><span class="tag ${n.launcher ? "new" : ""}">${esc(n.app)}</span><b>${esc(n.title)}</b><time datetime="${esc(new Date(n.ts).toISOString())}">${dateStr(n.ts)} · ${ago(n.ts)}</time></header>${n.body ? `<div class="md">${md(String(n.body).split("\n").slice(0, 6).join("\n"))}</div>` : ""}${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener" class="muted">GitHub →</a>` : ""}</article>`;
+const post = (n) => `<article class="post"><header><span class="tag ${n.launcher ? "new" : ""}">${esc(n.app)}</span><b>${esc(n.title)}</b><time datetime="${esc(new Date(n.ts).toISOString())}">${dateStr(n.ts)} · ${ago(n.ts)}</time></header>${n.body ? `<div class="md">${md(String(n.body).split("\n").slice(0, 6).join("\n"))}</div>` : ""}${n.url ? `<a href="${esc(n.url)}" target="_blank" rel="noopener" class="muted">GitHub</a>` : ""}</article>`;
 
 /* ---------- Seiten ---------- */
 const R = {
@@ -285,7 +285,7 @@ fetch("banner.json", { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)
 if (!["apps", "app", "news", "launcher"].includes(page)) renderPage();
 })();
 
-/* ---------- Effekte: Magnet-Knöpfe, Lichtkegel, Einblenden, schmales Menü ---------- */
+/* ---------- Effekte: Magnet-Knöpfe, schmales Menü ---------- */
 (() => {
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
   addEventListener("scroll", () => document.body.classList.toggle("scrolled", scrollY > 30), { passive: true });
@@ -300,7 +300,4 @@ if (!["apps", "app", "news", "launcher"].includes(page)) renderPage();
     magnet = btn;
     if (btn) { const r = btn.getBoundingClientRect(); btn.style.translate = `${(e.clientX - r.left - r.width / 2) * .18}px ${(e.clientY - r.top - r.height / 2) * .3}px`; }
   }, { passive: true });
-  if (!("IntersectionObserver" in window)) return;
-  const seen = new IntersectionObserver((list) => list.forEach((x) => { if (x.isIntersecting) { x.target.classList.add("in"); seen.unobserve(x.target); } }), { rootMargin: "0px 0px -8% 0px" });
-  document.querySelectorAll("main section:not(.hero):not(:first-child) > .wrap").forEach((el) => { el.classList.add("rv"); seen.observe(el); });
 })();

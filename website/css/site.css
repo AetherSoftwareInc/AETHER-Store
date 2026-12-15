@@ -289,7 +289,7 @@ body.lite .wr-announce::before, body.lite .wr-announce::after, body.lite .wr-an-
 
 /* ================= Neuer Look: große Schrift, viel Luft, echte Bilder ================= */
 :root { --bg: #07060d; --bg2: #0c0a16; --surface: #110e1f; --surface2: #191530; --border: #241f40; --border2: #352d5c;
-  --disp: "Segoe UI Variable Display", "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; }
+  --disp: "Segoe UI Variable Display", system-ui, -apple-system, "Segoe UI", sans-serif; }
 h1, h2, h3, h4 { font-family: var(--disp); font-weight: 800; letter-spacing: -.035em; }
 .btn, .chipbtn, .chip, .nav > a, .nav .dd > button, .menu b, .eyebrow, .badge { font-family: var(--disp); letter-spacing: 0; }
 .btn, .chipbtn, .chip { border-radius: 999px; border-width: 1px; box-shadow: none; }
@@ -298,9 +298,6 @@ h1, h2, h3, h4 { font-family: var(--disp); font-weight: 800; letter-spacing: -.0
 .btn.primary { background: var(--a1); border-color: var(--a1); color: #fff; }
 .card, .dcard, .icard, .post, .phone-card, .drow, .gfig { border-radius: 20px; border-width: 1px; box-shadow: none; position: relative; transition: translate .2s ease, border-color .2s; }
 .card:hover, .dcard:hover, .icard:hover, .post:hover { translate: 0 -4px; border-color: var(--a1); }
-/* Lichtkegel folgt dem Mauszeiger */
-.card::after, .dcard::after, .icard::after, .post::after { content: ""; position: absolute; inset: 0; border-radius: inherit; pointer-events: none; opacity: 0; transition: opacity .25s; background: radial-gradient(260px circle at var(--mx, 50%) var(--my, 50%), rgba(138, 60, 255, .22), transparent 70%); }
-.card:hover::after, .dcard:hover::after, .icard:hover::after, .post:hover::after { opacity: 1; }
 /* Menü aus Milchglas, wird beim Scrollen schmaler */
 .hdr { background: rgba(7, 6, 13, .62); backdrop-filter: blur(16px) saturate(1.5); -webkit-backdrop-filter: blur(16px) saturate(1.5); border-bottom: 1px solid var(--border); transition: height .2s; }
 .scrolled .hdr { height: 52px; }
@@ -311,7 +308,7 @@ h1, h2, h3, h4 { font-family: var(--disp); font-weight: 800; letter-spacing: -.0
 .hero h1 em { display: block; font-style: normal; color: var(--a1l); }
 .hero .lead { font-size: 1.2rem; color: var(--muted); max-width: 30ch; }
 .hero .row { justify-content: flex-start; flex-wrap: wrap; gap: 12px; margin-bottom: 14px; }
-.win { margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--border2); box-shadow: 0 40px 90px -30px rgba(0, 0, 0, .8), 0 0 80px -30px rgba(138, 60, 255, .55); }
+.win { margin: 0; border-radius: 16px; overflow: hidden; border: 1px solid var(--border2); box-shadow: 0 40px 90px -30px rgba(0, 0, 0, .8); }
 .win img { display: block; width: 100%; height: auto; }
 .hero-win { transform: perspective(1600px) rotateY(-9deg) rotateX(3deg); transition: transform .5s ease; }
 .hero-win:hover { transform: none; }
@@ -327,8 +324,11 @@ h1, h2, h3, h4 { font-family: var(--disp); font-weight: 800; letter-spacing: -.0
 .wr-timer > div { border-radius: 16px; border-width: 1px; }
 .wr-an-btn, .wr-an-btn:hover { border-radius: 999px; box-shadow: none; }
 
-/* Einblenden beim Scrollen (nur mit JavaScript) */
-.rv { opacity: 0; translate: 0 36px; transition: opacity .7s ease, translate .7s cubic-bezier(.2, .7, .2, 1); }
-.rv.in { opacity: 1; translate: 0 0; }
 @media (max-width: 900px) { .hero { padding-top: 46px; } .hero .wrap, .feat .wrap, .feat.flip .wrap { grid-template-columns: 1fr; gap: 28px; } .feat.flip .feat-text { order: 0; } .hero-win { transform: none; } }
-@media (prefers-reduced-motion: reduce) { .btn, .card, .rv, .hero-win { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .btn, .card, .hero-win { transition: none; } }
+/* Nach der 13-Punkte-Liste: eigene Pixel-Schrift, keine Verläufe, keine Großbuchstaben */
+h1, h2, h3, h4 { font-family: var(--px); font-weight: 700; letter-spacing: 0; }
+.wr-announce h2, .wr-timer b, .wr-an-btn, .wr-an-btn:hover { font-family: var(--px); }
+.eyebrow, .chan b, .ftr h4, .wr-an-kicker, .wr-timer small { text-transform: none; letter-spacing: 0; }
+.hero3::before { display: none; }
+.newsbar { background: var(--surface2) !important; }
