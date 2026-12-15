@@ -247,7 +247,7 @@ page("about.html", "about", "nav.about", about)
 
 # ---------------- Rechtliches ----------------
 imp = block("legal.imp.1", "legal.imp.p") + block("legal.imp.2", "legal.imp.2p") + block("legal.imp.3", "legal.imp.3p")
-pr = "".join(block("legal.pr.%d" % i, "legal.pr.%dp" % i) for i in range(1, 7))
+pr = "".join(block("legal.pr.%d" % i, "legal.pr.%dp" % i) for i in range(1, 7)) + block("legal.web.h", "legal.web.p")
 sec = "".join(block("legal.sec.%d" % i, "legal.sec.%dp" % i) for i in range(1, 4))
 legal = head("legal.h", "ftr.about") + """
 <section style="padding-top:36px"><div class="wrap legal">
@@ -257,6 +257,9 @@ legal = head("legal.h", "ftr.about") + """
   <div class="pane" id="pane-sicherheit" hidden>%s</div>
 </div></section>""" % (imp, pr, sec)
 page("legal.html", "legal", "legal.h", legal)
+
+# ---------------- Konto ----------------
+page("konto.html", "konto", "", '<section class="konto-sec"><div class="wrap"><div class="card konto" id="konto"></div></div></section>', script="konto.js")
 
 # ---------------- 404 ----------------
 nf = """<section style="min-height:60vh;display:grid;place-items:center;text-align:center"><div class="wrap"><h1 class="accent" data-i18n="e404.h"></h1><p class="muted" data-i18n="e404.p"></p><a class="btn primary big" href="index.html" data-i18n="e404.b"></a></div></section>"""

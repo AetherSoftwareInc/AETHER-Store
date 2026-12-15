@@ -72,6 +72,7 @@ function buildChrome() {
     <a class="brand" href="index.html" aria-label="Aether Software"><img src="img/mark.png" alt=""><span>Aether Software</span></a>
     <nav class="nav" id="nav" aria-label="Menu">${NAV.map(([k, h, on]) => `<a href="${h}" class="${on.includes(page) ? "on" : ""}" data-i18n="${k}"></a>`).join("")}</nav>
     <div class="tools">
+      <a class="chipbtn konto-link" href="konto.html" aria-label="Konto"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 5-6 8-6s6.500 2 8 6"/></svg></a>
       <button class="chipbtn" id="lang" type="button" title="Language" aria-label="Language">DE / EN</button>
       <a class="btn primary sm" href="launcher.html#download" data-i18n="cta.download"></a>
       <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
@@ -300,4 +301,34 @@ if (!["apps", "app", "news", "launcher"].includes(page)) renderPage();
     magnet = btn;
     if (btn) { const r = btn.getBoundingClientRect(); btn.style.translate = `${(e.clientX - r.left - r.width / 2) * .18}px ${(e.clientY - r.top - r.height / 2) * .3}px`; }
   }, { passive: true });
+})();
+
+/* ---------- Effekte aus den Videos: Schein hinter der Maus, Ring als Zeiger, sanftes Einblenden ---------- */
+(() => {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  if (matchMedia("(pointer: fine)").matches) {
+    const glow = document.createElement("div"), ring = document.createElement("div");
+    glow.className = "cur-glow"; ring.className = "cur-ring";
+    document.body.append(glow, ring);
+    let x = -999, y = -999, gx = x, gy = y, running = false;
+    const step = () => {
+      gx += (x - gx) * .12; gy += (y - gy) * .12;
+      glow.style.transform = `translate(${gx}px, ${gy}px)`;
+      running = Math.abs(x - gx) + Math.abs(y - gy) > .5;
+      if (running) requestAnimationFrame(step);
+    };
+    addEventListener("pointermove", (e) => {
+      if (e.pointerType !== "mouse") return;
+      x = e.clientX; y = e.clientY;
+      if (gx < -900) { gx = x; gy = y; }
+      document.body.classList.add("cur-on");
+      ring.style.transform = `translate(${x}px, ${y}px)`;
+      ring.classList.toggle("big", !!e.target.closest?.("a, button, input, label"));
+      if (!running) { running = true; requestAnimationFrame(step); }
+    }, { passive: true });
+    document.documentElement.addEventListener("pointerleave", () => document.body.classList.remove("cur-on"));
+  }
+  if (!("IntersectionObserver" in window)) return;
+  const seen = new IntersectionObserver((list) => list.forEach((i) => { if (i.isIntersecting) { i.target.classList.add("in"); seen.unobserve(i.target); } }), { rootMargin: "0px 0px -8% 0px" });
+  document.querySelectorAll(".feat > .wrap, .ls-sec > .wrap").forEach((el) => { el.classList.add("rv"); seen.observe(el); });
 })();
