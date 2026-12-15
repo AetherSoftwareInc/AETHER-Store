@@ -273,3 +273,16 @@ body.lite .wr-announce::before, body.lite .wr-announce::after, body.lite .wr-an-
 .wr-sec { padding: 26px 0 0; }
 .wr-timer[hidden] { display: none; }
 .wr-an-btn:hover { text-decoration: none; }
+/* Schlichter Pixel-Look: echte Spielbilder, harte Kanten, keine Verläufe */
+.ls-sec { padding: 30px 0 0; }
+.ls-sec img { display: block; width: 100%; height: auto; border: 3px solid var(--border2); box-shadow: 8px 8px 0 var(--a1d); image-rendering: pixelated; }
+.ls-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; margin-top: 24px; }
+.ls-row h2 { margin: 0 0 4px; } .ls-row p { margin: 0; color: var(--muted); }
+.wr-announce { border-radius: 0; background: var(--surface); border: 3px solid var(--border2); box-shadow: 8px 8px 0 var(--a1d); color: var(--text); }
+.wr-announce::before, .wr-announce::after { display: none; }
+.wr-announce h2 { font-family: var(--px); color: var(--text); }
+.wr-announce p, .wr-an-note, .wr-an-note a, .wr-timer small { color: var(--muted); }
+.wr-an-kicker { border-radius: 0; background: none; padding-left: 0; color: var(--a1l); }
+.wr-timer > div { border-radius: 0; background: var(--bg2); border: 2px solid var(--border2); box-shadow: none; }
+.wr-timer b { font-family: var(--px); color: var(--text); }
+.wr-an-btn, .wr-an-btn:hover { border-radius: 0; background: var(--a1); color: #fff; box-shadow: 0 4px 0 var(--a1d); font-family: var(--px); }

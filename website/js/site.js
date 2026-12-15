@@ -202,12 +202,13 @@ const R = {
     appTitle = a.name;
     const btns = [hasWin(a) ? `<a class="btn primary big" href="${esc(a.download_url)}">${t("app.win")}</a>` : "", ...Object.entries(a.mac_assets || {}).map(([k, v]) => `<a class="btn big" href="${esc(v.url)}">${t(k === "arm64" ? "app.macarm" : k === "universal" ? "app.macall" : "app.macintel")}</a>`)].join("");
     const shots = (a.shots || []).filter((s) => s.download_url).map((s) => `<img src="${esc(fixUrl(s.download_url))}" alt="${esc(a.name)}" loading="lazy" data-lb>`).join("");
+    const web = a.id === "aether-lastsignal" ? `<a class="btn primary big" href="https://aethersoftwareinc.github.io/AETHER-LastSignal-Web/">${t("ls.play")}</a>` : "";
     box.innerHTML = `<div class="detail"><div>
       <div class="row" style="align-items:center;margin-bottom:18px">${tileOf(a)}<div><h1 style="font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 6px">${esc(a.name)}</h1>${tagsOf(a)}</div></div>
       <p class="muted" style="font-size:1.1rem">${esc(a.beschreibung)}</p>
       ${shots ? `<div class="shots" style="margin-top:22px">${shots}</div>` : ""}
       ${a.changelog ? `<h3 style="margin-top:26px">${t("app.changes")}</h3><div class="card md">${md(a.changelog)}</div>` : ""}
-    </div><aside class="side"><div class="card"><div class="row" style="flex-direction:column">${btns}</div>
+    </div><aside class="side"><div class="card"><div class="row" style="flex-direction:column">${web}${btns}</div>
       <dl class="kv" style="margin-top:16px"><dt>${t("app.version")}</dt><dd>${esc(a.version)}</dd><dt>${t("app.size")}</dt><dd>${a.groesse_mb ? esc(a.groesse_mb) + " MB" : "–"}</dd><dt>${t("app.updated")}</dt><dd>${a.published_at ? dateStr(a.published_at) : "–"}</dd></dl></div></aside></div>`;
     $$("[data-lb]", box).forEach((im) => im.addEventListener("click", () => { $("#lb img").src = im.src; $("#lb").classList.add("open"); }));
     fillPix(box);

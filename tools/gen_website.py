@@ -94,6 +94,17 @@ HOME_HTML = """
   </div>
 </div></section>
 
+<section class="ls-sec"><div class="wrap">
+  <img src="img/shots/lastsignal.webp" alt="Aether: Last Signal" width="1400" height="788">
+  <div class="ls-row">
+    <div><h2>Aether: Last Signal</h2><p data-i18n="ls.p"></p></div>
+    <div class="row">
+      <a class="btn primary big" href="https://aethersoftwareinc.github.io/AETHER-LastSignal-Web/" data-i18n="ls.play"></a>
+      <a class="btn big" href="app.html?id=aether-lastsignal" data-i18n="ls.get"></a>
+    </div>
+  </div>
+</div></section>
+
 <section class="hero3">
   <div class="wrap">
     <h1 data-i18n="home.h1b"></h1>
