@@ -121,7 +121,7 @@ HOME_HTML = """
   </div>
 </div></section>
 
-<section class="feat flip"><div class="wrap"><div class="feat-text"><h2 data-i18n="short.friends.h"></h2><p data-i18n="short.friends.p"></p></div><figure class="win"><img src="img/shots/launcher-bibliothek.webp" alt="Aether Launcher" width="1440" height="900" loading="lazy"></figure></div></section>
+<section class="feat flip"><div class="wrap"><div class="feat-text"><h2 data-i18n="short.lib.h"></h2><p data-i18n="short.lib.p"></p></div><figure class="win"><img src="img/shots/launcher-bibliothek.webp" alt="Aether Launcher" width="1440" height="900" loading="lazy"></figure></div></section>
 """
 tabs = "".join('<button type="button" role="tab" class="%s" data-shot="%s" data-i18n="%s"></button>' % ("on" if i == 0 else "", n, k) for i, (n, k) in enumerate(SHOTS))
 imgs = "".join('<img class="shot%s" id="shot-%s" src="img/shots/launcher-%s.webp" alt="Aether Launcher" width="1440" height="900"%s>' % (" on" if i == 0 else "", n, n, "" if i == 0 else ' loading="lazy"') for i, (n, k) in enumerate(SHOTS))
