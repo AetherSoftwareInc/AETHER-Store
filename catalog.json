@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-19T05:57:24+00:00",
+ "generated_at": "2026-12-19T07:47:10+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -115,14 +115,14 @@
        "size": 72607605,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.8.0/Frostfleet-Royale-macOS.zip",
        "digest": "sha256:365bc7751151bdb7116123390c33a83499a0b686d4dd0fec0e7bd0d90b792779",
-       "download_count": 0
+       "download_count": 1
       },
       {
        "name": "Frostfleet-Royale-windows.zip",
        "size": 51343628,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.8.0/Frostfleet-Royale-windows.zip",
        "digest": "sha256:82cd9b83cd150dbbe4862d1ac1d8a43cf63ef98e4be9d615a3f0be00ba079edb",
-       "download_count": 0
+       "download_count": 2
       }
      ]
     },
@@ -200,7 +200,7 @@
        "size": 44080669,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.6.0/Frostfleet-Royale-windows.zip",
        "digest": "sha256:50d4e47395c860de15e0d61aaaa3daca9d3c167b06a194bed49eea307816cd32",
-       "download_count": 4
+       "download_count": 6
       }
      ]
     },
@@ -378,7 +378,7 @@
        "size": 362,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v1.0.0-beta.1/update.json",
        "digest": "sha256:fef65963ab76bda052c084ec5e1662d92a5bae8f2ef58b07bad82feba8edf9d0",
-       "download_count": 2566
+       "download_count": 2621
       }
      ]
     },
@@ -1972,7 +1972,7 @@
     "game"
    ],
    "stars": 0,
-   "downloads": 0,
+   "downloads": 2,
    "icon_emoji": "🎮",
    "shots": [],
    "beta_only": false,
@@ -2470,7 +2470,7 @@
     "size": 963,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.2.0/latest.json",
     "digest": "sha256:5e2422b86f00ac5e0cf85164e84d5c9becd97e15c8c092851fcc45696755413f",
-    "download_count": 8
+    "download_count": 13
    }
   ]
  }
