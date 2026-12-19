@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-19T02:46:36+00:00",
+ "generated_at": "2026-12-19T03:11:52+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -98,8 +98,34 @@
     "game"
    ],
    "stargazers_count": 0,
-   "pushed_at": "2026-12-19T01:55:42Z",
+   "pushed_at": "2026-12-19T03:11:34Z",
    "releases": [
+    {
+     "tag_name": "v0.6.0",
+     "name": "Frostfleet Royale – Early Access 0.6.0",
+     "body": "Arktisches Battle Royale mit Schiffen. Early Access, kostenlos, noch in Entwicklung.\n\n**Neu in 0.6.0:** Neue Lobby, Wartelobby und Ladebildschirm, neue Bewegungsanimationen, 20 Tänze mit Musik und 20 Anzüge im täglich wechselnden Shop, Spind, neue Einstellungen mit Tastenbelegung, neue Sounds und schönere Karten. Schiffe halten mehr aus und erholen sich außerhalb des Kampfes, das gerufene Schiff legt ohne Kreisen an, Gegner lassen Munition fallen, die automatisch eingesammelt wird. A-Münzen gibt es wöchentlich mit Aether Pro, sobald der neue Launcher da ist. Für das Online-Duo brauchen beide 0.6.0.\n\n**In 0.5.0:** Frost-Blitz ist größer (23 Orte mit Lagern, Frachthöfen, Festungen, Höfen und Ruinen), in beiden Modi gibt es mehr Gegner, Gegner kommen auch per Luftschiff und Fallschirm, der Sanitäter wehrt sich. Neue Klänge: Schritte der Gegner, Treffer, Wind, ferne Schüsse, Finalmusik und eigene Lautstärkeregler. Dazu Schadenszahlen und Trefferrichtung. Für das Online-Duo brauchen beide 0.5.0.\n\n**In 0.4.0:** Die Bots spielen jetzt wie Mitspieler: Sie looten, nutzen sechs Waffen, laden nach, suchen Deckung, heilen sich, hören Schüsse und lassen sich anschleichen. Oben rechts siehst du, wer wen ausschaltet. Für das Online-Duo brauchen beide 0.4.0.\n\n**In 0.3.1:** Start im Vollbild (F11 wechselt zum Fenster), 3D-Auflösung wählbar von 720p bis 4K, Anzeigen passen sich jeder Fenstergröße an, keine schwarzen Balken mehr.\n\n- **Online-Duo per Code**: Gruppe erstellen, Code schicken, zusammen landen. Windows und Mac können zusammen spielen.\n- **Neuer Modus Frost-Blitz**: eine große Landkarte, Absprung aus der Luft, und die Crew bringt ein Luftschiff.\n- **Schlauere Bots**: Deckung, Flanken, Gruppenalarm, eigene große Schiffe. Mit jedem Sieg wird es schwerer.\n- **Größere Inseln** mit Lagern, Türmen, Ruinen und Nachschub-Abwürfen.\n- **Neue Waffenmodelle und echtes Zielen**: Blick durch Kimme und Korn oder Leuchtpunktvisier, Zielfernrohr bei Späherkarabiner und Sniper-Railgun.\n- **Echte Schuss- und Schrittaufnahmen** und weichere Animationen.\n\nFür das Duo brauchen beide dieselbe Version.\n\n**Windows:** ZIP entpacken und `FrostfleetRoyale.exe` starten. Bei der Windows-Warnung: „Weitere Informationen“ → „Trotzdem ausführen“.\n\n**Mac:** ZIP entpacken, App in „Programme“ ziehen, beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ (noch nicht bei Apple beglaubigt).\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/tag/v0.6.0",
+     "published_at": "2026-12-19T03:11:35Z",
+     "created_at": "2026-12-19T00:23:12Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "Frostfleet-Royale-macOS.zip",
+       "size": 65344627,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.6.0/Frostfleet-Royale-macOS.zip",
+       "digest": "sha256:15045697db94372a44317cd42849fd28317b67fb10a940dc4c5a6b26988db6d1",
+       "download_count": 0
+      },
+      {
+       "name": "Frostfleet-Royale-windows.zip",
+       "size": 44080669,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.6.0/Frostfleet-Royale-windows.zip",
+       "digest": "sha256:50d4e47395c860de15e0d61aaaa3daca9d3c167b06a194bed49eea307816cd32",
+       "download_count": 0
+      }
+     ]
+    },
     {
      "tag_name": "v0.5.0",
      "name": "Frostfleet Royale – Early Access 0.5.0",
@@ -274,7 +300,7 @@
        "size": 362,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v1.0.0-beta.1/update.json",
        "digest": "sha256:fef65963ab76bda052c084ec5e1662d92a5bae8f2ef58b07bad82feba8edf9d0",
-       "download_count": 2472
+       "download_count": 2482
       }
      ]
     },
@@ -1842,25 +1868,25 @@
    "name": "Frostfleet Royale",
    "tab": "spiele",
    "beschreibung": "Frostfleet Royale – arktisches Battle Royale mit Schiffen, Luftschiffen und Online-Duo. Early Access, kostenlos.",
-   "version": "0.5.0",
-   "download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.5.0/Frostfleet-Royale-windows.zip",
-   "sha256": "c8528d0298cdfd51528ccc0f6e6a911ebc785e57055792489c26d44b5e4ccc9f",
-   "groesse_mb": 40.0,
+   "version": "0.6.0",
+   "download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.6.0/Frostfleet-Royale-windows.zip",
+   "sha256": "50d4e47395c860de15e0d61aaaa3daca9d3c167b06a194bed49eea307816cd32",
+   "groesse_mb": 42.0,
    "asset_name": "Frostfleet-Royale-windows.zip",
    "mac_assets": {
     "universal": {
      "name": "Frostfleet-Royale-macOS.zip",
-     "url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.5.0/Frostfleet-Royale-macOS.zip",
-     "sha256": "88c7ecc277ed17593e3355481baa076b4ffd21db7d4aca8315c724a5990bc706",
-     "size_mb": 60.3
+     "url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.6.0/Frostfleet-Royale-macOS.zip",
+     "sha256": "15045697db94372a44317cd42849fd28317b67fb10a940dc4c5a6b26988db6d1",
+     "size_mb": 62.3
     }
    },
-   "changelog": "## Frostfleet Royale – Early Access 0.5.0\n\nArktisches Battle Royale mit Schiffen. Early Access, kostenlos, noch in Entwicklung.\n\n**Neu in 0.5.0:** Frost-Blitz ist größer (23 Orte mit Lagern, Frachthöfen, Festungen, Höfen und Ruinen), in beiden Modi gibt es mehr Gegner, Gegner kommen auch per Luftschiff und Fallschirm, der Sanitäter wehrt sich. Neue Klänge: Schritte der Gegner, Treffer, Wind, ferne Schüsse, Finalmusik und eigene Lautstärkeregler. Dazu Schadenszahlen und Trefferrichtung. Für das Online-Duo brauchen beide 0.5.0.\n\n**In 0.4.0:** Die Bots spielen jetzt wie Mitspieler: Sie looten, nutzen sechs Waffen, laden nach, suchen Deckung, heilen sich, hören Schüsse und lassen sich anschleichen. Oben rechts siehst du, wer wen ausschaltet. Für das Online-Duo brauchen beide 0.4.0.\n\n**In 0.3.1:** Start im Vollbild (F11 wechselt zum Fenster), 3D-Auflösung wählbar von 720p bis 4K, Anzeigen passen sich jeder Fenstergröße an, keine schwarzen Balken mehr.\n\n- **Online-Duo per Code**: Gruppe erstellen, Code schicken, zusammen landen. Windows und Mac können zusammen spielen.\n- **Neuer Modus Frost-Blitz**: eine große Landkarte, Absprung aus der Luft, und die Crew bringt ein Luftschiff.\n- **Schlauere Bots**: Deckung, Flanken, Gruppenalarm, eigene große Schiffe. Mit jedem Sieg wird es schwerer.\n- **Größere Inseln** mit Lagern, Türmen, Ruinen und Nachschub-Abwürfen.\n- **Neue Waffenmodelle und echtes Zielen**: Blick durch Kimme und Korn oder Leuchtpunktvisier, Zielfernrohr bei Späherkarabiner und Sniper-Railgun.\n- **Echte Schuss- und Schrittaufnahmen** und weichere Animationen.\n\nFür das Duo brauchen beide dieselbe Version.\n\n**Windows:** ZIP entpacken und `FrostfleetRoyale.exe` starten. Bei der Windows-Warnung: „Weitere Informationen“ → „Trotzdem ausführen“.\n\n**Mac:** ZIP entpacken, App in „Programme“ ziehen, beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ (noch nicht bei Apple beglaubigt).",
-   "published_at": "2026-12-19T01:55:43Z",
-   "tag": "v0.5.0",
+   "changelog": "## Frostfleet Royale – Early Access 0.6.0\n\nArktisches Battle Royale mit Schiffen. Early Access, kostenlos, noch in Entwicklung.\n\n**Neu in 0.6.0:** Neue Lobby, Wartelobby und Ladebildschirm, neue Bewegungsanimationen, 20 Tänze mit Musik und 20 Anzüge im täglich wechselnden Shop, Spind, neue Einstellungen mit Tastenbelegung, neue Sounds und schönere Karten. Schiffe halten mehr aus und erholen sich außerhalb des Kampfes, das gerufene Schiff legt ohne Kreisen an, Gegner lassen Munition fallen, die automatisch eingesammelt wird. A-Münzen gibt es wöchentlich mit Aether Pro, sobald der neue Launcher da ist. Für das Online-Duo brauchen beide 0.6.0.\n\n**In 0.5.0:** Frost-Blitz ist größer (23 Orte mit Lagern, Frachthöfen, Festungen, Höfen und Ruinen), in beiden Modi gibt es mehr Gegner, Gegner kommen auch per Luftschiff und Fallschirm, der Sanitäter wehrt sich. Neue Klänge: Schritte der Gegner, Treffer, Wind, ferne Schüsse, Finalmusik und eigene Lautstärkeregler. Dazu Schadenszahlen und Trefferrichtung. Für das Online-Duo brauchen beide 0.5.0.\n\n**In 0.4.0:** Die Bots spielen jetzt wie Mitspieler: Sie looten, nutzen sechs Waffen, laden nach, suchen Deckung, heilen sich, hören Schüsse und lassen sich anschleichen. Oben rechts siehst du, wer wen ausschaltet. Für das Online-Duo brauchen beide 0.4.0.\n\n**In 0.3.1:** Start im Vollbild (F11 wechselt zum Fenster), 3D-Auflösung wählbar von 720p bis 4K, Anzeigen passen sich jeder Fenstergröße an, keine schwarzen Balken mehr.\n\n- **Online-Duo per Code**: Gruppe erstellen, Code schicken, zusammen landen. Windows und Mac können zusammen spielen.\n- **Neuer Modus Frost-Blitz**: eine große Landkarte, Absprung aus der Luft, und die Crew bringt ein Luftschiff.\n- **Schlauere Bots**: Deckung, Flanken, Gruppenalarm, eigene große Schiffe. Mit jedem Sieg wird es schwerer.\n- **Größere Inseln** mit Lagern, Türmen, Ruinen und Nachschub-Abwürfen.\n- **Neue Waffenmodelle und echtes Zielen**: Blick durch Kimme und Korn oder Leuchtpunktvisier, Zielfernrohr bei Späherkarabiner und Sniper-Railgun.\n- **Echte Schuss- und Schrittaufnahmen** und weichere Animationen.\n\nFür das Duo brauchen beide dieselbe Version.\n\n**Windows:** ZIP entpacken und `FrostfleetRoyale.exe` starten. Bei der Windows-Warnung: „Weitere Informationen“ → „Trotzdem ausführen“.\n\n**Mac:** ZIP entpacken, App in „Programme“ ziehen, beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ (noch nicht bei Apple beglaubigt).",
+   "published_at": "2026-12-19T03:11:35Z",
+   "tag": "v0.6.0",
    "repo": "AetherSoftwareInc/Frostfleet-Royale",
    "repo_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale",
-   "release_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/tag/v0.5.0",
+   "release_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/tag/v0.6.0",
    "homepage": "",
    "language": "",
    "topics": [
@@ -1868,7 +1894,7 @@
     "game"
    ],
    "stars": 0,
-   "downloads": 3,
+   "downloads": 0,
    "icon_emoji": "🎮",
    "shots": [],
    "beta_only": false,
@@ -2345,28 +2371,28 @@
     "size": 15267435,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.2.0/Aether-Launcher-Setup.exe",
     "digest": "sha256:ab8b641b65aa880a358f9d4d6f9b514817418ab7abd5b7424e8534384da45694",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe",
     "size": 13144077,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.2.0/Aether-Launcher-windows-x64-setup.exe",
     "digest": "sha256:a6d358893ffb48f193adf68cd38e33c4b7f540626a2635818cd7cf31ddd90443",
-    "download_count": 0
+    "download_count": 2
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe.sig",
     "size": 452,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.2.0/Aether-Launcher-windows-x64-setup.exe.sig",
     "digest": "sha256:7e8cbbff75b70b72f940a1e5521ddf3295e6e10981814d9eff5c260fdeec1fab",
-    "download_count": 0
+    "download_count": 1
    },
    {
     "name": "latest.json",
     "size": 963,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.2.0/latest.json",
     "digest": "sha256:5e2422b86f00ac5e0cf85164e84d5c9becd97e15c8c092851fcc45696755413f",
-    "download_count": 0
+    "download_count": 5
    }
   ]
  }
