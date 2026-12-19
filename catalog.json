@@ -83,9 +83,52 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-18T23:09:31+00:00",
+ "generated_at": "2026-12-19T00:39:08+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
+  {
+   "name": "Frostfleet-Royale",
+   "full_name": "AetherSoftwareInc/Frostfleet-Royale",
+   "description": "Frostfleet Royale – arktisches Battle Royale mit Schiffen, Luftschiffen und Online-Duo. Early Access, kostenlos.",
+   "html_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale",
+   "homepage": null,
+   "language": null,
+   "topics": [
+    "battle-royale",
+    "game"
+   ],
+   "stargazers_count": 0,
+   "pushed_at": "2026-12-19T00:23:42Z",
+   "releases": [
+    {
+     "tag_name": "v0.3.0",
+     "name": "Frostfleet Royale – Early Access 0.3.0",
+     "body": "Arktisches Battle Royale mit Schiffen. Early Access, kostenlos, noch in Entwicklung.\n\n- **Online-Duo per Code**: Gruppe erstellen, Code schicken, zusammen landen. Windows und Mac können zusammen spielen.\n- **Neuer Modus Frost-Blitz**: eine große Landkarte, Absprung aus der Luft, und die Crew bringt ein Luftschiff.\n- **Schlauere Bots**: Deckung, Flanken, Gruppenalarm, eigene große Schiffe. Mit jedem Sieg wird es schwerer.\n- **Größere Inseln** mit Lagern, Türmen, Ruinen und Nachschub-Abwürfen.\n- **Neue Waffenmodelle und echtes Zielen**: Blick durch Kimme und Korn oder Leuchtpunktvisier, Zielfernrohr bei Späherkarabiner und Sniper-Railgun.\n- **Echte Schuss- und Schrittaufnahmen** und weichere Animationen.\n\nFür das Duo brauchen beide dieselbe Version.\n\n**Windows:** ZIP entpacken und `FrostfleetRoyale.exe` starten. Bei der Windows-Warnung: „Weitere Informationen“ → „Trotzdem ausführen“.\n\n**Mac:** ZIP entpacken, App in „Programme“ ziehen, beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ (noch nicht bei Apple beglaubigt).\n",
+     "html_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/tag/v0.3.0",
+     "published_at": "2026-12-19T00:23:43Z",
+     "created_at": "2026-12-19T00:23:12Z",
+     "prerelease": false,
+     "draft": false,
+     "assets": [
+      {
+       "name": "Frostfleet-Royale-macOS.zip",
+       "size": 62902344,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.3.0/Frostfleet-Royale-macOS.zip",
+       "digest": "sha256:fafadc50ffa2c53fdf8868e45546e0de7a1ee145f83b7ea472560e093341ec96",
+       "download_count": 2
+      },
+      {
+       "name": "Frostfleet-Royale-windows.zip",
+       "size": 41637648,
+       "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.3.0/Frostfleet-Royale-windows.zip",
+       "digest": "sha256:a3c8cf08fd04a19036180e9d5fad4de5474766956ccbf227add44a513d545533",
+       "download_count": 2
+      }
+     ]
+    }
+   ],
+   "screenshots": []
+  },
   {
    "name": "AETHER-LastSignal-Web",
    "full_name": "AetherSoftwareInc/AETHER-LastSignal-Web",
@@ -153,7 +196,7 @@
        "size": 362,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v1.0.0-beta.1/update.json",
        "digest": "sha256:fef65963ab76bda052c084ec5e1662d92a5bae8f2ef58b07bad82feba8edf9d0",
-       "download_count": 2364
+       "download_count": 2407
       }
      ]
     },
@@ -1717,6 +1760,44 @@
  ],
  "apps": [
   {
+   "id": "frostfleet-royale",
+   "name": "Frostfleet Royale",
+   "tab": "spiele",
+   "beschreibung": "Frostfleet Royale – arktisches Battle Royale mit Schiffen, Luftschiffen und Online-Duo. Early Access, kostenlos.",
+   "version": "0.3.0",
+   "download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.3.0/Frostfleet-Royale-windows.zip",
+   "sha256": "a3c8cf08fd04a19036180e9d5fad4de5474766956ccbf227add44a513d545533",
+   "groesse_mb": 39.7,
+   "asset_name": "Frostfleet-Royale-windows.zip",
+   "mac_assets": {
+    "universal": {
+     "name": "Frostfleet-Royale-macOS.zip",
+     "url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.3.0/Frostfleet-Royale-macOS.zip",
+     "sha256": "fafadc50ffa2c53fdf8868e45546e0de7a1ee145f83b7ea472560e093341ec96",
+     "size_mb": 60.0
+    }
+   },
+   "changelog": "## Frostfleet Royale – Early Access 0.3.0\n\nArktisches Battle Royale mit Schiffen. Early Access, kostenlos, noch in Entwicklung.\n\n- **Online-Duo per Code**: Gruppe erstellen, Code schicken, zusammen landen. Windows und Mac können zusammen spielen.\n- **Neuer Modus Frost-Blitz**: eine große Landkarte, Absprung aus der Luft, und die Crew bringt ein Luftschiff.\n- **Schlauere Bots**: Deckung, Flanken, Gruppenalarm, eigene große Schiffe. Mit jedem Sieg wird es schwerer.\n- **Größere Inseln** mit Lagern, Türmen, Ruinen und Nachschub-Abwürfen.\n- **Neue Waffenmodelle und echtes Zielen**: Blick durch Kimme und Korn oder Leuchtpunktvisier, Zielfernrohr bei Späherkarabiner und Sniper-Railgun.\n- **Echte Schuss- und Schrittaufnahmen** und weichere Animationen.\n\nFür das Duo brauchen beide dieselbe Version.\n\n**Windows:** ZIP entpacken und `FrostfleetRoyale.exe` starten. Bei der Windows-Warnung: „Weitere Informationen“ → „Trotzdem ausführen“.\n\n**Mac:** ZIP entpacken, App in „Programme“ ziehen, beim ersten Start in den Systemeinstellungen unter „Datenschutz & Sicherheit“ auf „Dennoch öffnen“ (noch nicht bei Apple beglaubigt).",
+   "published_at": "2026-12-19T00:23:43Z",
+   "tag": "v0.3.0",
+   "repo": "AetherSoftwareInc/Frostfleet-Royale",
+   "repo_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale",
+   "release_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/tag/v0.3.0",
+   "homepage": "",
+   "language": "",
+   "topics": [
+    "battle-royale",
+    "game"
+   ],
+   "stars": 0,
+   "downloads": 2,
+   "icon_emoji": "🎮",
+   "shots": [],
+   "beta_only": false,
+   "prerelease": false,
+   "auto": true
+  },
+  {
    "id": "aether-home-aether-studio-1-0-0-beta-1-windows",
    "name": "Aether Home (Aether-Studio-1.0.0-beta.1-Windows)",
    "tab": "aether",
@@ -2207,7 +2288,7 @@
     "size": 996,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.1.0/latest.json",
     "digest": "sha256:4548956be636d824337a8f8bb21a612527bc5a7684fe979e28675a3e16600372",
-    "download_count": 35
+    "download_count": 36
    }
   ]
  }
