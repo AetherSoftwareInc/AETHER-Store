@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-19T23:32:37+00:00",
+ "generated_at": "2026-12-20T02:16:51+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -115,14 +115,14 @@
        "size": 72687807,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.9.6/Frostfleet-Royale-macOS.zip",
        "digest": "sha256:2c236f729e2cef5509db3d0a8333d7136a7fb87d9b55d622b4d2e2aaad00476c",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "Frostfleet-Royale-windows.zip",
        "size": 51422976,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.9.6/Frostfleet-Royale-windows.zip",
        "digest": "sha256:181d058cb992b1f801023140fb236ca64afc06fc3ebb9f42ac479b39b18300bd",
-       "download_count": 0
+       "download_count": 2
       }
      ]
     },
@@ -430,7 +430,7 @@
        "size": 362,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v1.0.0-beta.1/update.json",
        "digest": "sha256:fef65963ab76bda052c084ec5e1662d92a5bae8f2ef58b07bad82feba8edf9d0",
-       "download_count": 3090
+       "download_count": 3169
       }
      ]
     },
@@ -1823,7 +1823,7 @@
        "size": 41440622,
        "browser_download_url": "https://github.com/AetherSoftwareInc/VAULT-PassWord-Manager/releases/download/1.1.1.0/VAULT.exe",
        "digest": "sha256:dff323eb2537a8a7e95778ea19c57265640fcbbcf3786be20e926d7de2821614",
-       "download_count": 9
+       "download_count": 10
       }
      ]
     }
@@ -2024,7 +2024,7 @@
     "game"
    ],
    "stars": 0,
-   "downloads": 0,
+   "downloads": 2,
    "icon_emoji": "🎮",
    "shots": [],
    "beta_only": false,
@@ -2422,7 +2422,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 9,
+   "downloads": 10,
    "icon_emoji": "🛡️",
    "shots": [],
    "beta_only": false,
@@ -2550,7 +2550,7 @@
     "size": 2447,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.4.0/latest.json",
     "digest": "sha256:6fa9d45b9a68696ba0d4903cd0324c43e4c065b3995a26d40850395ef70a5aca",
-    "download_count": 23
+    "download_count": 27
    }
   ]
  }
