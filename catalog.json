@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-21T16:31:19+00:00",
+ "generated_at": "2026-12-21T23:13:34+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -122,7 +122,7 @@
        "size": 57221571,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.9.7/Frostfleet-Royale-windows.zip",
        "digest": "sha256:7a4a4ee1fb098d62e754d960b0dbd806b9a970c2d22c68d72acb6b7ccbd49610",
-       "download_count": 1
+       "download_count": 2
       }
      ]
     },
@@ -430,7 +430,7 @@
        "size": 362,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v1.0.0-beta.1/update.json",
        "digest": "sha256:fef65963ab76bda052c084ec5e1662d92a5bae8f2ef58b07bad82feba8edf9d0",
-       "download_count": 4098
+       "download_count": 4128
       }
      ]
     },
@@ -1856,7 +1856,7 @@
        "size": 109720370,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Bany-AI/releases/download/v3.3.3/JarvisAgent.exe",
        "digest": "sha256:3b537251d7d8bccdac73cc57ce6442a2438535902164e9fa95a0399b10f6df40",
-       "download_count": 23
+       "download_count": 24
       }
      ]
     },
@@ -2024,7 +2024,7 @@
     "game"
    ],
    "stars": 0,
-   "downloads": 1,
+   "downloads": 2,
    "icon_emoji": "🎮",
    "shots": [],
    "beta_only": false,
@@ -2450,7 +2450,7 @@
    "language": "",
    "topics": [],
    "stars": 0,
-   "downloads": 23,
+   "downloads": 24,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -2550,7 +2550,7 @@
     "size": 2447,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.4.0/latest.json",
     "digest": "sha256:6fa9d45b9a68696ba0d4903cd0324c43e4c065b3995a26d40850395ef70a5aca",
-    "download_count": 39
+    "download_count": 41
    }
   ]
  }
