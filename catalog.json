@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-21T06:55:40+00:00",
+ "generated_at": "2026-12-21T16:31:19+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -430,7 +430,7 @@
        "size": 362,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v1.0.0-beta.1/update.json",
        "digest": "sha256:fef65963ab76bda052c084ec5e1662d92a5bae8f2ef58b07bad82feba8edf9d0",
-       "download_count": 4019
+       "download_count": 4098
       }
      ]
     },
@@ -1717,14 +1717,14 @@
        "size": 5939379,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Navigation/releases/download/v26/AETHER-Handy-v53.apk",
        "digest": "sha256:b44f8dc54dd94967ab26a18b3d1fd1c3dea8c5ca96c0517beae19c67d2d0cbdf",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "AETHER-v26.exe",
        "size": 81500207,
        "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Navigation/releases/download/v26/AETHER-v26.exe",
        "digest": "sha256:f649dcf139919a561200d9e6e506764f78c322b189bdd7b869cad10bd793fcef",
-       "download_count": 5
+       "download_count": 6
       }
      ]
     }
@@ -2338,7 +2338,7 @@
    "language": "Kotlin",
    "topics": [],
    "stars": 0,
-   "downloads": 5,
+   "downloads": 6,
    "icon_emoji": "📦",
    "shots": [],
    "beta_only": false,
@@ -2550,7 +2550,7 @@
     "size": 2447,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.4.0/latest.json",
     "digest": "sha256:6fa9d45b9a68696ba0d4903cd0324c43e4c065b3995a26d40850395ef70a5aca",
-    "download_count": 37
+    "download_count": 39
    }
   ]
  }
