@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-22T10:58:41+00:00",
+ "generated_at": "2026-12-22T17:52:44+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -115,7 +115,7 @@
        "size": 78503593,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v0.9.8/Frostfleet-Royale-macOS.zip",
        "digest": "sha256:6de12405f394e6c967b7ccdbee033b36abc8ad9646f1262e11034865da5b6af6",
-       "download_count": 3
+       "download_count": 4
       },
       {
        "name": "Frostfleet-Royale-windows.zip",
@@ -430,7 +430,7 @@
        "size": 362,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Aether-Home/releases/download/v1.0.0-beta.1/update.json",
        "digest": "sha256:fef65963ab76bda052c084ec5e1662d92a5bae8f2ef58b07bad82feba8edf9d0",
-       "download_count": 4145
+       "download_count": 4175
       }
      ]
     },
@@ -2529,7 +2529,7 @@
     "size": 15285947,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.4.0/Aether-Launcher-Setup.exe",
     "digest": "sha256:97e29500769e0503feaef185d6ba3861f7e9dcabfa4d71fa9fedf870e7ab194c",
-    "download_count": 3
+    "download_count": 4
    },
    {
     "name": "Aether-Launcher-windows-x64-setup.exe",
@@ -2550,7 +2550,7 @@
     "size": 2447,
     "browser_download_url": "https://github.com/AetherSoftwareInc/AETHER-Store/releases/download/v10.4.0/latest.json",
     "digest": "sha256:6fa9d45b9a68696ba0d4903cd0324c43e4c065b3995a26d40850395ef70a5aca",
-    "download_count": 46
+    "download_count": 51
    }
   ]
  }
