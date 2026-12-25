@@ -83,7 +83,7 @@
    "body": "Neuer Name, neues Overlay: Mit Alt + Leertaste hast du Apps, Freunde, KI und Musik jetzt über jedem Spiel."
   }
  ],
- "generated_at": "2026-12-25T22:48:06+00:00",
+ "generated_at": "2026-12-25T23:58:49+00:00",
  "user": "AetherSoftwareInc",
  "repos": [
   {
@@ -115,14 +115,14 @@
        "size": 130365031,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v2.2.0/Frostfleet-Royale-macOS.zip",
        "digest": "sha256:393666fe1479b916f0f7a04176a3a6b5beb14bc6b26e55d4d35f891dee086e4e",
-       "download_count": 0
+       "download_count": 2
       },
       {
        "name": "Frostfleet-Royale-windows.zip",
        "size": 108838866,
        "browser_download_url": "https://github.com/AetherSoftwareInc/Frostfleet-Royale/releases/download/v2.2.0/Frostfleet-Royale-windows.zip",
        "digest": "sha256:8dbf48e9f9f8c747de38ef0d55eec7c5a581dd672671cfee448f8ba35b2746f6",
-       "download_count": 0
+       "download_count": 2
       }
      ]
     },
@@ -2024,7 +2024,7 @@
     "game"
    ],
    "stars": 0,
-   "downloads": 0,
+   "downloads": 2,
    "icon_emoji": "🎮",
    "shots": [],
    "beta_only": false,
